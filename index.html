@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-course="hrm">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>PIM MBA Exam Mastery Studio — HRM &amp; MRS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-group">
+      <div class="brand-mark">PIM · A+</div>
+      <div class="brand-text">
+        <div class="brand-title">MBA Exam Mastery Studio</div>
+        <div class="brand-sub">Plain-English Concepts · Interactive Labs · Active Recall</div>
+      </div>
+    </div>
+
+    <div class="course-switch" role="tablist" aria-label="Course Switcher">
+      <button id="btn-course-hrm" class="course-btn active" data-course-pick="hrm">
+        <span class="dot-course hrm"></span> HRM · MBA 510
+      </button>
+      <button id="btn-course-mrs" class="course-btn" data-course-pick="mrs">
+        <span class="dot-course mrs"></span> MRS · MBA 511
+      </button>
+    </div>
+
+    <nav class="mode-nav" role="tablist" aria-label="Studio Mode">
+      <button class="mode-btn active" data-mode="chapters">1. Study Chapters</button>
+      <button class="mode-btn" data-mode="labs">2. Interactive Labs</button>
+      <button class="mode-btn" data-mode="flashcards">3. Flashcard Drill</button>
+      <button class="mode-btn" data-mode="clock">4. Exam Clock</button>
+    </nav>
+
+    <div class="topbar-right">
+      <div class="xp-pill" title="Mastery Progress &amp; Recall Streak">
+        <span id="xp-mastered">0/24 Mastered</span>
+        <span class="sep">·</span>
+        <span id="xp-streak">0 Streak</span>
+      </div>
+      <button id="btn-theme" class="icon-btn" title="Switch Light / Dark Mode" aria-label="Toggle color theme">☀️</button>
+    </div>
+  </header>
+
+  <main id="app-shell" class="app-shell">
+    <!-- CHAPTERS MODE -->
+    <section id="view-chapters" class="view active">
+      <aside class="sidebar">
+        <div class="sidebar-head">
+          <div class="sidebar-title" id="sidebar-course-name">HRM · MBA 510</div>
+          <div class="progress-wrap">
+            <div class="progress-bar"><div id="course-progress-fill" class="progress-fill"></div></div>
+            <div id="course-progress-label" class="progress-label">0 of 12 chapters mastered</div>
+          </div>
+          <input id="chapter-search" class="search-input" type="search" placeholder="Filter topic, model, or case..." />
+        </div>
+        <div id="chapter-list" class="chapter-list"></div>
+      </aside>
+
+      <div class="stage">
+        <div class="stage-header">
+          <div class="stage-meta">
+            <span id="chap-badge" class="pill pill-accent">PROLOGUE</span>
+            <span id="chap-status-pill" class="pill pill-muted">Not started</span>
+          </div>
+          <h1 id="chap-title" class="chap-title">Loading...</h1>
+          <p id="chap-tagline" class="chap-tagline"></p>
+
+          <div class="audio-strip">
+            <span class="audio-label">🎧 Chapter Voice Walkthrough:</span>
+            <audio id="chap-audio" controls preload="none"></audio>
+          </div>
+        </div>
+
+        <div class="step-tabs" role="tablist">
+          <button class="step-tab active" data-step="story">1. Plain-English Story</button>
+          <button class="step-tab" data-step="model">2. Explore the Model <span id="model-explored-badge" class="mini-badge">0/0</span></button>
+          <button class="step-tab" data-step="upgrade">3. B- vs 91+ A+ Edge</button>
+          <button class="step-tab" data-step="quiz">4. Quick Recall Check <span id="quiz-score-badge" class="mini-badge">0/2</span></button>
+        </div>
+
+        <div id="step-content" class="step-content"></div>
+
+        <div class="stage-footer">
+          <button id="btn-prev-step" class="btn btn-secondary">← Previous Step</button>
+          <div class="footer-center">
+            <button id="btn-mark-mastered" class="btn btn-outline">Mark Chapter Mastered ✓</button>
+          </div>
+          <button id="btn-next-step" class="btn btn-primary">Next Step →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE LABS MODE -->
+    <section id="view-labs" class="view">
+      <div class="labs-header">
+        <div>
+          <span class="pill pill-accent">HANDS-ON VISUAL LABS</span>
+          <h2 class="labs-title">Learn by Playing With the Exam Mechanics</h2>
+          <p class="labs-sub">Test formulas live, catch examiner traps before Friday, and wire frameworks directly into exam-ready paragraphs.</p>
+        </div>
+        <div class="labs-selector" id="labs-selector"></div>
+      </div>
+      <div id="lab-stage" class="lab-stage"></div>
+    </section>
+
+    <!-- FLASHCARDS MODE -->
+    <section id="view-flashcards" class="view">
+      <div class="fc-topbar">
+        <div>
+          <span class="pill pill-accent">ACTIVE RECALL</span>
+          <h2 class="labs-title">48 High-Yield Exam Flashcards</h2>
+        </div>
+        <div class="fc-filters">
+          <button class="filter-btn active" data-fc-filter="all">All (48)</button>
+          <button class="filter-btn" data-fc-filter="hrm">HRM (24)</button>
+          <button class="filter-btn" data-fc-filter="mrs">MRS (24)</button>
+          <button class="filter-btn" data-fc-filter="review">Still Fuzzy (<span id="fuzzy-count">0</span>)</button>
+        </div>
+      </div>
+      <div id="fc-stage" class="fc-stage"></div>
+    </section>
+
+    <!-- EXAM CLOCK MODE -->
+    <section id="view-clock" class="view">
+      <div id="clock-stage" class="clock-stage"></div>
+    </section>
+  </main>
+
+  <script src="data/hrm_data.js"></script>
+  <script src="data/mrs_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
