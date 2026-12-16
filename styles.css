@@ -546,3 +546,146 @@ details.deep-drawer[open] summary { margin-bottom: 10px; color: var(--ink); }
   padding: 22px;
   box-shadow: var(--shadow);
 }
+
+/* V4 48-HOUR WAR ROOM: SPRINT PLAN, PAST PAPER DOJO, MASTER VAULT & BLUR RECALL */
+.sprint-banner {
+  margin-top: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px 20px;
+  box-shadow: var(--shadow);
+}
+.sprint-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.sprint-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+}
+.sprint-item.done {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+.sprint-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--accent-ink);
+}
+.sprint-check {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--green);
+  cursor: pointer;
+}
+
+/* BLUR-TO-TEST ACTIVE RECALL */
+.blur-term {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-weight: 800;
+  transition: filter 0.18s ease, background 0.18s ease;
+  cursor: pointer;
+}
+.blur-active .blur-term:not(.unblurred) {
+  filter: blur(6px);
+  background: var(--border);
+  user-select: none;
+}
+.blur-active .blur-term:hover,
+.blur-term.unblurred {
+  filter: none;
+}
+
+/* PAST PAPER DOJO */
+.pp-part {
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: 18px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.pp-prompt {
+  font-size: 17px;
+  font-weight: 800;
+  margin: 6px 0 14px;
+}
+.pp-blocks {
+  display: grid;
+  gap: 10px;
+}
+.pp-row {
+  background: var(--surface);
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  font-size: 15px;
+}
+.pp-row.row-challenge { border-left-color: var(--red); }
+.pp-row.row-action { border-left-color: var(--green); }
+.pp-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+/* MASTER VAULT */
+.vault-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.vault-search {
+  flex: 1;
+  min-width: 220px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.vault-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+.vault-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.vault-card.excl {
+  border-color: var(--red);
+  background: var(--red-soft);
+}

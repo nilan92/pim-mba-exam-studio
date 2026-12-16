@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "pim_exam_studio_v3";
+  const STORAGE_KEY = "pim_exam_studio_v4";
   const LAB_MAP = {
     "hrm-07": { id: "12s", label: "🧪 12S Chain" },
     "hrm-08": { id: "amrd", label: "🧪 A×M×R×D Sim" },
@@ -33,12 +33,14 @@
   function defaultState() {
     return {
       course: "hrm",
-      mode: "map", // "map" | "cram" | "mission" | "lab" | "drill" | "sim"
+      mode: "map", // "map" | "cram" | "mission" | "lab" | "papers" | "vault" | "drill"
       theme: "light",
       soundOn: true,
       xp: 0,
       streak: 0,
       awardedKeys: {},
+      sprintDone: {},
+      sprintOpen: true,
       activeMissionId: { hrm: "hrm-01", mrs: "mrs-01" },
       beatIdx: 0,
       showAudio: false,
@@ -59,7 +61,12 @@
       noirAnswered: {},
       activeSpssIdx: 0,
       spssGuesses: {},
-      drillSub: "cards",
+      paperQIdx: { hrm: 0, mrs: 0 },
+      paperMastered: {},
+      blurMode: false,
+      vaultTab: "models", // "models" | "cases" | "scholars" | "exclusions"
+      vaultQuery: "",
+      drillSub: "cards", // "cards" | "blitz" | "clock"
       fcFilter: "all",
       fcPos: 0,
       fcFlipped: false,
@@ -87,7 +94,10 @@
 
   function loadState() {
     try {
-      const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("pim_exam_studio_v2");
+      const raw =
+        localStorage.getItem(STORAGE_KEY) ||
+        localStorage.getItem("pim_exam_studio_v3") ||
+        localStorage.getItem("pim_exam_studio_v2");
       if (!raw) return defaultState();
       return { ...defaultState(), ...JSON.parse(raw), timerRunning: false, blitzActive: false };
     } catch (_) {
@@ -109,8 +119,29 @@
       .replace(/"/g, "&quot;");
   }
 
+  function highlightTerms(text, keyTerms) {
+    let html = esc(text);
+    if (!Array.isArray(keyTerms) || !keyTerms.length) return html;
+    const sorted = [...keyTerms].filter(Boolean).sort((a, b) => b.length - a.length);
+    for (const term of sorted) {
+      const safeTerm = esc(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      if (!safeTerm) continue;
+      // Avoid replacing inside existing span tags by splitting on tags
+      const re = new RegExp(`(${safeTerm})`, "gi");
+      html = html
+        .split(/(<[^>]+>)/g)
+        .map((chunk) => (chunk.startsWith("<") ? chunk : chunk.replace(re, '<span class="blur-term" title="Tap to reveal">$1</span>')))
+        .join("");
+    }
+    return html;
+  }
+
   function getSimple(chapId) {
     return (window.SIMPLE_HRM && window.SIMPLE_HRM[chapId]) || (window.SIMPLE_MRS && window.SIMPLE_MRS[chapId]) || null;
+  }
+
+  function getVault(c) {
+    return (c || state.course) === "mrs" ? window.VAULT_MRS : window.VAULT_HRM;
   }
 
   function getVisual(chapId) {
@@ -225,7 +256,13 @@
     return `<div class="m-stars">${[0, 1, 2].map((i) => `<span class="${i < count ? "lit" : ""}">★</span>`).join("")}</div>`;
   }
 
-  // ================= 1. QUEST MAP HOME =================
+  function bindBlurClicks(root) {
+    root.querySelectorAll(".blur-term").forEach((sp) => {
+      sp.addEventListener("click", () => sp.classList.toggle("unblurred"));
+    });
+  }
+
+  // ================= 1. QUEST MAP + 48-HOUR SPRINT =================
   function renderMap() {
     const data = getCourseData();
     const chaps = data.chapters || [];
@@ -235,6 +272,42 @@
     const completed = starsList.filter((s) => s === 3).length;
     const nextMission = chaps.find((c, idx) => starsList[idx] < 3) || chaps[0];
     const rank = getRankInfo();
+
+    const allBlocks = [...(window.VAULT_HRM?.sprintBlocks || []), ...(window.VAULT_MRS?.sprintBlocks || [])];
+    const doneBlocks = allBlocks.filter((b) => state.sprintDone[b.id]).length;
+
+    const sprintHtml = `
+      <div class="sprint-banner">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+          <div>
+            <span class="hero-eyebrow">🚀 48-HOUR EXAM SPRINT PLAN</span>
+            <span style="font-size:14px;font-weight:800;margin-left:8px;">${doneBlocks}/${allBlocks.length} Study Blocks Done</span>
+          </div>
+          <button class="btn btn-secondary" style="padding:6px 12px;font-size:12px;" id="btn-toggle-sprint">${state.sprintOpen ? "Hide Plan ▲" : "Show 2-Day Plan ▼"}</button>
+        </div>
+        ${
+          state.sprintOpen
+            ? `<div class="sprint-grid">
+                ${allBlocks
+                  .map(
+                    (b) => `<div class="sprint-item ${state.sprintDone[b.id] ? "done" : ""}">
+                      <div>
+                        <div class="sprint-head">
+                          <span>${esc(b.day)}</span>
+                          <input type="checkbox" class="sprint-check" data-sprint-chk="${esc(b.id)}" ${state.sprintDone[b.id] ? "checked" : ""} aria-label="Mark ${esc(b.title)} complete"/>
+                        </div>
+                        <div style="font-size:14px;font-weight:800;margin-top:4px;">${esc(b.title)}</div>
+                        <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc(b.items)}</div>
+                      </div>
+                      <button class="chip-btn" style="align-self:flex-start;padding:5px 11px;font-size:12px;" data-sprint-go="${esc(b.jumpType)}:${esc(b.jumpTarget)}">Start Block →</button>
+                    </div>`
+                  )
+                  .join("")}
+              </div>`
+            : ""
+        }
+      </div>
+    `;
 
     const acts = [
       { title: "Act 1 · Start Here (Foundations)", slice: chaps.slice(0, 4) },
@@ -287,6 +360,7 @@
           <button class="btn btn-primary" id="btn-hero-continue">▶ Mission ${esc(nextMission.num)}: ${esc(nextMission.title.slice(0, 22))}${nextMission.title.length > 22 ? "…" : ""}</button>
         </div>
       </div>
+      ${sprintHtml}
       ${actsHtml}
       <div class="sim-strip">
         <div class="sim-strip-title">⚡ Jump Straight Into an Interactive Game / Simulator</div>
@@ -296,6 +370,30 @@
 
     document.getElementById("btn-hero-continue").addEventListener("click", () => startMission(nextMission.id));
     document.getElementById("btn-open-cram").addEventListener("click", () => { state.mode = "cram"; saveState(); renderAll(); });
+    document.getElementById("btn-toggle-sprint").addEventListener("click", () => { state.sprintOpen = !state.sprintOpen; saveState(); renderMap(); });
+    document.querySelectorAll("[data-sprint-chk]").forEach((cb) =>
+      cb.addEventListener("change", () => {
+        const id = cb.dataset.sprintChk;
+        state.sprintDone[id] = cb.checked;
+        if (cb.checked) { awardXP(`sprint_${id}`, 50); playChime("good"); }
+        saveState();
+        renderMap();
+      })
+    );
+    document.querySelectorAll("[data-sprint-go]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        const [jType, jTarget] = btn.dataset.sprintGo.split(":");
+        if (jType === "papers") {
+          state.course = jTarget;
+          state.mode = "papers";
+          saveState();
+          renderAll();
+        } else {
+          state.course = jTarget.startsWith("mrs") ? "mrs" : "hrm";
+          startMission(jTarget);
+        }
+      })
+    );
     document.querySelectorAll("[data-open-mission]").forEach((b) => b.addEventListener("click", () => startMission(b.dataset.openMission)));
     document.querySelectorAll("[data-open-lab]").forEach((b) => b.addEventListener("click", () => {
       state.course = b.dataset.labCourse;
@@ -341,6 +439,202 @@
     document.querySelectorAll("[data-cram-go]").forEach((b) => b.addEventListener("click", () => startMission(b.dataset.cramGo)));
   }
 
+  // ================= 2. PAST PAPER DOJO (250-WORD A+ MODEL ANSWERS) =================
+  function renderPapers() {
+    const vault = getVault();
+    const pp = vault?.pastPaper;
+    if (!pp) return;
+    const qs = pp.questions || [];
+    const qIdx = Math.min(state.paperQIdx[state.course] || 0, qs.length - 1);
+    const curQ = qs[qIdx];
+    const qKey = `${state.course}_q${qIdx}`;
+    const isMastered = !!state.paperMastered[qKey];
+
+    const partsHtml = (curQ?.parts || [])
+      .map(
+        (pt) => `
+      <div class="pp-part">
+        <span class="hero-eyebrow">${esc(pt.partLabel)} · 10 Marks (250–300w A+ Blueprint)</span>
+        <div class="pp-prompt">${esc(pt.prompt)}</div>
+        <div class="pp-blocks">
+          <div class="pp-row"><div class="pp-label">🎯 1. Sharp Aim &amp; Stance</div><div>${highlightTerms(pt.aim, pt.keyTerms)}</div></div>
+          <div class="pp-row"><div class="pp-label">📐 2. Named Model / Theory</div><div>${highlightTerms(pt.theory, pt.keyTerms)}</div></div>
+          <div class="pp-row"><div class="pp-label">🏢 3. Case / Local Proof</div><div>${highlightTerms(pt.example, pt.keyTerms)}</div></div>
+          <div class="pp-row row-challenge"><div class="pp-label" style="color:var(--red-ink);">⚡ 4. Challenge the Theory (91+ Edge!)</div><div>${highlightTerms(pt.challenge, pt.keyTerms)}</div></div>
+          <div class="pp-row row-action"><div class="pp-label" style="color:var(--green-ink);">🔧 5. Concrete Action / IRTOO Fix</div><div>${highlightTerms(pt.action, pt.keyTerms)}</div></div>
+        </div>
+      </div>`
+      )
+      .join("");
+
+    const main = document.getElementById("app-main");
+    main.innerHTML = `
+      <div class="focus-shell ${state.blurMode ? "blur-active" : ""}">
+        <div class="player-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
+            <div>
+              <span class="hero-eyebrow">📝 REAL EXAM ANSWER DOJO</span>
+              <h1 class="beat-h1" style="margin-top:8px;">${esc(pp.title)}</h1>
+              <p class="beat-sub">${esc(pp.subtitle)}</p>
+            </div>
+            <button class="btn ${state.blurMode ? "btn-primary" : "btn-secondary"}" id="btn-pp-blur">
+              ${state.blurMode ? "👀 Show Key Terms" : "🙈 Blur Key Terms to Self-Test"}
+            </button>
+          </div>
+
+          <details class="deep-drawer" open>
+            <summary>📄 Read the Case Facts (15-Second Cheat Brief)</summary>
+            <ul style="padding-left:20px;display:grid;gap:6px;">
+              ${(pp.caseBrief || []).map((b) => `<li>${esc(b)}</li>`).join("")}
+            </ul>
+          </details>
+
+          <div class="concept-pills" style="margin-top:18px;">
+            ${qs
+              .map(
+                (q, i) =>
+                  `<button class="c-pill ${i === qIdx ? "active" : state.paperMastered[`${state.course}_q${i}`] ? "seen" : ""}" data-pp-q="${i}">${state.paperMastered[`${state.course}_q${i}`] ? "✓ " : ""}Q${i + 1}: ${esc(q.shortTitle || `Question ${i + 1}`)}</button>`
+              )
+              .join("")}
+          </div>
+
+          ${partsHtml}
+
+          <div class="btn-row">
+            <button class="btn ${isMastered ? "btn-green" : "btn-primary"}" id="btn-pp-master">
+              ${isMastered ? "✅ Question Mastered (+40 XP Earned)" : "✅ Mark Question Mastered (+40 XP)"}
+            </button>
+            ${qIdx < qs.length - 1 ? `<button class="btn btn-secondary" id="btn-pp-next">Next Question (Q${qIdx + 2}) →</button>` : ""}
+          </div>
+        </div>
+      </div>
+    `;
+
+    bindBlurClicks(main);
+    document.getElementById("btn-pp-blur").addEventListener("click", () => { state.blurMode = !state.blurMode; saveState(); renderPapers(); });
+    document.querySelectorAll("[data-pp-q]").forEach((b) => b.addEventListener("click", () => { state.paperQIdx[state.course] = Number(b.dataset.ppQ); saveState(); renderPapers(); }));
+    document.getElementById("btn-pp-master").addEventListener("click", () => {
+      state.paperMastered[qKey] = true;
+      awardXP(`pp_${qKey}`, 40);
+      playChime("win");
+      saveState();
+      renderPapers();
+    });
+    const nx = document.getElementById("btn-pp-next");
+    if (nx) nx.addEventListener("click", () => { state.paperQIdx[state.course] = qIdx + 1; saveState(); renderPapers(); });
+  }
+
+  // ================= 3. MASTER REFERENCE VAULT =================
+  function renderVault() {
+    const vault = getVault();
+    const courseData = getCourseData();
+    const q = (state.vaultQuery || "").trim().toLowerCase();
+
+    let gridHtml = "";
+    if (state.vaultTab === "models") {
+      const list = (vault?.models || []).filter((m) => !q || `${m.name} ${m.formula} ${m.simpleMeaning} ${m.mnemonic} ${m.examDropIn}`.toLowerCase().includes(q));
+      gridHtml = list
+        .map(
+          (m) => `<div class="vault-card">
+            <span class="hero-eyebrow">${esc(m.formula)}</span>
+            <h3 style="font-size:17px;font-weight:900;">${esc(m.name)}</h3>
+            <p style="font-size:14px;">${highlightTerms(m.simpleMeaning, m.keyTerms)}</p>
+            <div class="callout-accent" style="padding:10px 12px;font-size:13px;"><strong>🧠 Hook:</strong> ${highlightTerms(m.mnemonic, m.keyTerms)}</div>
+            <div class="insp-tile" style="padding:10px 12px;font-size:13px;border-left:3px solid var(--green);"><strong>✍️ Exam Line:</strong> "${highlightTerms(m.examDropIn, m.keyTerms)}"</div>
+          </div>`
+        )
+        .join("");
+    } else if (state.vaultTab === "cases") {
+      let caseCards = [];
+      if (state.course === "hrm") {
+        caseCards = (courseData?.cases || []).map((c) => ({
+          name: c.name,
+          tag: c.chapter,
+          story: c.symptomClue,
+          use: `Model: ${c.bestModel} · Fix: ${c.irtooSkeleton?.O2 || c.diagnosis}`,
+        }));
+        caseCards.push({
+          name: "Telekom Malaysia Berhad (2020 Past Paper)",
+          tag: "Past Exam Case",
+          story: "Former state telecom monopoly hit by rivals + Khazanah GLC Transformation; 80% MAPS2 KPIs + 20% 360° behavior; weak past leadership buy-in.",
+          use: "Apply 7G (strong GLOW/GUARD, weak GLUE), Ulrich Change Agent, 9-Box potential trap, and Appraisal Biases.",
+        });
+      } else {
+        caseCards = (vault?.cases || []).map((c) => ({ name: c.name, tag: c.chapter, story: c.story, use: c.examUse }));
+      }
+      const filtered = caseCards.filter((c) => !q || `${c.name} ${c.tag} ${c.story} ${c.use}`.toLowerCase().includes(q));
+      gridHtml = filtered
+        .map(
+          (c) => `<div class="vault-card">
+            <span class="hero-eyebrow">${esc(c.tag)}</span>
+            <h3 style="font-size:17px;font-weight:900;">${esc(c.name)}</h3>
+            <p style="font-size:14px;">${esc(c.story)}</p>
+            <div class="callout-green" style="margin-top:auto;padding:10px 12px;font-size:13px;">🎯 ${esc(c.use)}</div>
+          </div>`
+        )
+        .join("");
+    } else if (state.vaultTab === "scholars") {
+      const list = (vault?.scholars || []).filter((s) => !q || `${s.name} ${s.whatTheySaid} ${s.whenToDrop}`.toLowerCase().includes(q));
+      gridHtml = list
+        .map(
+          (s) => `<div class="vault-card">
+            <h3 style="font-size:17px;font-weight:900;color:var(--accent-ink);">${esc(s.name)}</h3>
+            <p style="font-size:14px;font-weight:600;">${highlightTerms(s.whatTheySaid, [s.name])}</p>
+            <div class="insp-tile" style="margin-top:auto;padding:9px 12px;font-size:13px;"><strong>Drop when:</strong> ${esc(s.whenToDrop)}</div>
+          </div>`
+        )
+        .join("");
+    } else {
+      const list = (vault?.exclusions || []).filter((e) => !q || `${e.topic} ${e.rule}`.toLowerCase().includes(q));
+      gridHtml = list
+        .map(
+          (e) => `<div class="vault-card excl">
+            <span class="insp-tag" style="color:var(--red-ink);">🚫 DO NOT WASTE TIME STUDYING</span>
+            <h3 style="font-size:17px;font-weight:900;color:var(--red-ink);">${esc(e.topic)}</h3>
+            <p style="font-size:14px;font-weight:600;color:var(--ink);">${esc(e.rule)}</p>
+          </div>`
+        )
+        .join("");
+    }
+
+    const main = document.getElementById("app-main");
+    main.innerHTML = `
+      <div class="${state.blurMode ? "blur-active" : ""}">
+        <div class="hero-card" style="margin-bottom:18px;">
+          <div>
+            <span class="hero-eyebrow">📚 100% SYLLABUS MASTER VAULT · ${esc(courseData.courseTitle)}</span>
+            <h1 class="hero-title">Everything You Need in One Searchable Place</h1>
+          </div>
+          <button class="btn ${state.blurMode ? "btn-primary" : "btn-secondary"}" id="btn-vault-blur">
+            ${state.blurMode ? "👀 Unblur Terms" : "🙈 Blur Keywords to Self-Test"}
+          </button>
+        </div>
+
+        <div class="vault-controls">
+          <input id="inp-vault-search" class="vault-search" type="search" value="${esc(state.vaultQuery)}" placeholder="Search any model, scholar, case, or formula..." />
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            ${[
+              ["models", "📐 Models & Formulas"],
+              ["cases", "🏢 All Exam Cases"],
+              ["scholars", "🎓 Scholars"],
+              ["exclusions", "🚫 Do NOT Study"],
+            ]
+              .map(([k, lbl]) => `<button class="c-pill ${state.vaultTab === k ? "active" : ""}" data-vtab="${k}">${lbl}</button>`)
+              .join("")}
+          </div>
+        </div>
+
+        <div class="vault-grid">${gridHtml || `<div class="vault-card">No matches found for "${esc(state.vaultQuery)}".</div>`}</div>
+      </div>
+    `;
+
+    bindBlurClicks(main);
+    document.getElementById("btn-vault-blur").addEventListener("click", () => { state.blurMode = !state.blurMode; saveState(); renderVault(); });
+    const inp = document.getElementById("inp-vault-search");
+    inp.addEventListener("input", () => { state.vaultQuery = inp.value; renderVault(); document.getElementById("inp-vault-search")?.focus(); });
+    document.querySelectorAll("[data-vtab]").forEach((b) => b.addEventListener("click", () => { state.vaultTab = b.dataset.vtab; saveState(); renderVault(); }));
+  }
+
   function startMission(chapId) {
     state.activeMissionId[state.course] = chapId;
     state.beatIdx = 0;
@@ -351,7 +645,7 @@
     renderAll();
   }
 
-  // ================= 2. VISUAL-FIRST MISSION PLAYER =================
+  // ================= 4. VISUAL-FIRST MISSION PLAYER =================
   function renderMission() {
     const data = getCourseData();
     const chaps = data.chapters || [];
@@ -569,9 +863,7 @@
         state.quizAnswers[chap.id][qi] = oi;
         if (oi === q.correctIdx) { state.streak += 1; awardXP(`quiz_${chap.id}_${qi}`, 30); playChime("good"); }
         else { state.streak = 0; playChime("bad"); }
-        saveState();
-        updateHUD();
-        renderMission();
+        saveState(); updateHUD(); renderMission();
       }));
       document.getElementById("btn-q-prev").addEventListener("click", () => { state.beatIdx -= 1; saveState(); renderMission(); });
       const qNext = document.getElementById("btn-q-next");
@@ -579,7 +871,7 @@
     }
   }
 
-  // ================= 3. STANDALONE LAB CONTAINER & LABS =================
+  // ================= 5. STANDALONE LABS =================
   function renderStandaloneLab() {
     document.getElementById("app-main").innerHTML = `
       <div class="focus-shell">
@@ -608,9 +900,7 @@
     const { a, m, r, d } = state.amrd;
     const score = Math.round((a * m * r * d) / 100);
     const zeros = [["Ability (A)", a], ["Motivation (M)", m], ["Role Clarity (R)", r], ["Direction (D)", d]].filter((x) => x[1] === 0);
-    const diag = zeros.length
-      ? `ZERO WIPEOUT! ${zeros[0][0]} = 0 drops total performance to 0%. Paying for training never fixes missing clarity or boss support!`
-      : score < 25 ? "One weak link slows the whole machine down. Fix the lowest bar first." : "All 4 gears spinning together nicely!";
+    const diag = zeros.length ? `ZERO WIPEOUT! ${zeros[0][0]} = 0 drops total performance to 0%. Paying for training never fixes missing clarity or boss support!` : score < 25 ? "One weak link slows the whole machine down. Fix the lowest bar first." : "All 4 gears spinning together nicely!";
     const circ = 2 * Math.PI * 56, off = circ - (score / 100) * circ;
     el.innerHTML = `
       <h2 class="beat-h1" style="font-size:22px;">Why P = A × M × R × D Breaks on One Zero</h2>
@@ -638,22 +928,16 @@
       </div>
     `;
     el.querySelectorAll("[data-amrd]").forEach((i) => i.addEventListener("input", () => { state.amrd[i.dataset.amrd] = Number(i.value); saveState(); renderLabAMRD(el); }));
-    el.querySelectorAll("[data-pre]").forEach((b) => b.addEventListener("click", () => {
-      const [pa, pm, pr, pd] = b.dataset.pre.split(",").map(Number);
-      state.amrd = { a: pa, m: pm, r: pr, d: pd }; saveState(); renderLabAMRD(el);
-    }));
+    el.querySelectorAll("[data-pre]").forEach((b) => b.addEventListener("click", () => { const [pa, pm, pr, pd] = b.dataset.pre.split(",").map(Number); state.amrd = { a: pa, m: pm, r: pr, d: pd }; saveState(); renderLabAMRD(el); }));
   }
 
   function renderLab12S(el) {
     const t = window.HRM_DATA.twelveS;
-    const dr = t.drivers[state.twelveS.driverIdx] || t.drivers[0];
-    const out = t.outcomes[state.twelveS.outcomeIdx] || t.outcomes[0];
-    const bsc = t.bsc[state.twelveS.bscIdx] || t.bsc[0];
+    const dr = t.drivers[state.twelveS.driverIdx] || t.drivers[0], out = t.outcomes[state.twelveS.outcomeIdx] || t.outcomes[0], bsc = t.bsc[state.twelveS.bscIdx] || t.bsc[0];
     el.innerHTML = `
       <h2 class="beat-h1" style="font-size:22px;">12S Chain Builder (Go Left → Right!)</h2>
-      <p class="beat-sub">Tap 1 Driver → 1 Outcome → 1 Scorecard win to build an easy exam sentence.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:14px;">
-        <div class="insp-tile"><div class="insp-tag">1. Driver (Pick 1)</div>${t.drivers.map((d, i) => `<button class="opt-btn ${i === state.twelveS.driverIdx ? "correct" : ""}" style="width:100%;padding:8px 10px;font-size:13px;margin-top:6px;" data-d12="${i}">${esc(d.code)}: ${esc(d.title)}</button>`).join("")}</div>
+        <div class="insp-tile"><div class="insp-tag">1. Driver</div>${t.drivers.map((d, i) => `<button class="opt-btn ${i === state.twelveS.driverIdx ? "correct" : ""}" style="width:100%;padding:8px 10px;font-size:13px;margin-top:6px;" data-d12="${i}">${esc(d.code)}: ${esc(d.title)}</button>`).join("")}</div>
         <div class="insp-tile"><div class="insp-tag">2. Engagement</div>${t.outcomes.map((o, i) => `<button class="opt-btn ${i === state.twelveS.outcomeIdx ? "correct" : ""}" style="width:100%;padding:8px 10px;font-size:13px;margin-top:6px;" data-o12="${i}">${esc(o.code)}: ${esc(o.title)}</button>`).join("")}</div>
         <div class="insp-tile"><div class="insp-tag">3. Scorecard</div>${t.bsc.map((b, i) => `<button class="opt-btn ${i === state.twelveS.bscIdx ? "correct" : ""}" style="width:100%;padding:8px 10px;font-size:13px;margin-top:6px;" data-b12="${i}">${esc(b.title)}</button>`).join("")}</div>
       </div>
@@ -665,15 +949,10 @@
   }
 
   function renderLabCases(el) {
-    const cases = window.HRM_DATA.cases;
-    const c = cases[state.activeCaseIdx] || cases[0];
-    const guess = state.caseGuesses[c.id];
+    const cases = window.HRM_DATA.cases, c = cases[state.activeCaseIdx] || cases[0], guess = state.caseGuesses[c.id];
     const opts = [c.bestModel, ...(c.distractorModels || [])].sort();
     el.innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
-        <h2 class="beat-h1" style="font-size:22px;">First 7 Guaranteed Exam Cases</h2>
-        <button class="btn btn-primary" style="padding:8px 14px;" id="btn-case-rand">Random Case 🎲</button>
-      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;"><h2 class="beat-h1" style="font-size:22px;">First 7 Guaranteed Exam Cases</h2><button class="btn btn-primary" style="padding:8px 14px;" id="btn-case-rand">Random Case 🎲</button></div>
       <div class="concept-pills">${cases.map((cs, i) => `<button class="c-pill ${i === state.activeCaseIdx ? "active" : state.caseGuesses[cs.id] === cs.bestModel ? "seen" : ""}" data-cs-pick="${i}">${i + 1}. ${esc(cs.name.split(" ")[0])}</button>`).join("")}</div>
       <div class="callout-accent"><strong>${esc(c.name)} (${esc(c.chapter)}):</strong> ${esc(c.symptomClue)}</div>
       <div class="opt-list">${opts.map((o) => `<button class="opt-btn ${guess ? (o === c.bestModel ? "correct" : o === guess ? "wrong" : "") : ""}" data-cs-guess="${esc(o)}">${esc(o)}</button>`).join("")}</div>
@@ -685,67 +964,49 @@
   }
 
   function renderLabConcept(el) {
-    const { hasMed, modTarget } = state.concept;
-    const ok = modTarget === "wire";
+    const { hasMed, modTarget } = state.concept, ok = modTarget === "wire";
     el.innerHTML = `
       <h2 class="beat-h1" style="font-size:22px;">Where Does the Moderator Arrow Go? (20 Marks!)</h2>
-      <p class="beat-sub">Test touching the box vs touching the line.</p>
       <div class="lab-split">
         <div>
-          <label style="display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin-bottom:12px;cursor:pointer;">
-            <input type="checkbox" id="chk-med-v3" ${hasMed ? "checked" : ""}/> Show Mediator (H atop box)
-          </label>
+          <label style="display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin-bottom:12px;cursor:pointer;"><input type="checkbox" id="chk-med-v4" ${hasMed ? "checked" : ""}/> Show Mediator (H atop box)</label>
           <div class="opt-list">
             <button class="opt-btn ${modTarget === "box" ? "wrong" : ""}" data-mod2="box">❌ Point to the DV Box</button>
             <button class="opt-btn ${modTarget === "wire" ? "correct" : ""}" data-mod2="wire">✅ Point ONTO the Connecting Line</button>
           </div>
-          <div class="${ok ? "callout-green" : "callout-red"}" style="margin-top:14px;">${ok ? "✅ 20/20 Marks! Moderator changes how strong the link is, so it MUST hit the wire." : "🚨 0 Marks! Touching the box turns it into an IV. Aim at the line!"}</div>
+          <div class="${ok ? "callout-green" : "callout-red"}" style="margin-top:14px;">${ok ? "✅ 20/20 Marks! Moderator changes link strength, so it MUST hit the wire." : "🚨 0 Marks! Touching the box turns it into an IV. Aim at the line!"}</div>
         </div>
         <div class="gauge-card">
           <svg viewBox="0 0 620 320" width="100%" xmlns="http://www.w3.org/2000/svg">
-            <rect x="16" y="130" width="136" height="66" rx="12" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.5"/>
-            <text x="84" y="168" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="800">Ease of Use (IV)</text>
+            <rect x="16" y="130" width="136" height="66" rx="12" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.5"/><text x="84" y="168" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="800">Ease of Use (IV)</text>
             ${hasMed ? `<line x1="152" y1="163" x2="220" y2="163" stroke="var(--accent)" stroke-width="3"/><polygon points="224,163 212,156 212,170" fill="var(--accent)"/><rect x="226" y="130" width="144" height="66" rx="12" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.5"/><text x="298" y="120" text-anchor="middle" fill="var(--green)" font-size="13" font-weight="800">H2 (H atop box)</text><text x="298" y="168" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="800">Attitude (MED)</text><line x1="370" y1="163" x2="454" y2="163" stroke="var(--accent)" stroke-width="3"/>` : `<line x1="152" y1="163" x2="454" y2="163" stroke="var(--accent)" stroke-width="3"/>`}
-            <polygon points="458,163 446,156 446,170" fill="var(--accent)"/>
-            <rect x="460" y="130" width="142" height="66" rx="12" fill="var(--green-soft)" stroke="var(--green)" stroke-width="2.5"/>
-            <text x="531" y="168" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="800">Usage (DV)</text>
-            <rect x="338" y="20" width="152" height="58" rx="12" fill="${ok ? "var(--accent-soft)" : "var(--red-soft)"}" stroke="${ok ? "var(--green)" : "var(--red)"}" stroke-width="2.5"/>
-            <text x="414" y="54" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="800">Age (MODERATOR)</text>
+            <polygon points="458,163 446,156 446,170" fill="var(--accent)"/><rect x="460" y="130" width="142" height="66" rx="12" fill="var(--green-soft)" stroke="var(--green)" stroke-width="2.5"/><text x="531" y="168" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="800">Usage (DV)</text>
+            <rect x="338" y="20" width="152" height="58" rx="12" fill="${ok ? "var(--accent-soft)" : "var(--red-soft)"}" stroke="${ok ? "var(--green)" : "var(--red)"}" stroke-width="2.5"/><text x="414" y="54" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="800">Age (MODERATOR)</text>
             ${ok ? `<line x1="414" y1="78" x2="414" y2="156" stroke="var(--green)" stroke-width="3" stroke-dasharray="6 4"/><circle cx="414" cy="163" r="6" fill="var(--green)"/>` : `<line x1="435" y1="78" x2="515" y2="128" stroke="var(--red)" stroke-width="3" stroke-dasharray="6 4"/><polygon points="518,130 504,128 511,117" fill="var(--red)"/>`}
           </svg>
         </div>
       </div>
     `;
-    document.getElementById("chk-med-v3").addEventListener("change", (e) => { state.concept.hasMed = e.target.checked; saveState(); renderLabConcept(el); });
+    document.getElementById("chk-med-v4").addEventListener("change", (e) => { state.concept.hasMed = e.target.checked; saveState(); renderLabConcept(el); });
     el.querySelectorAll("[data-mod2]").forEach((b) => b.addEventListener("click", () => { state.concept.modTarget = b.dataset.mod2; playChime(state.concept.modTarget === "wire" ? "good" : "bad"); saveState(); renderLabConcept(el); }));
   }
 
   function renderLabNOIR(el) {
-    const items = window.MRS_DATA.noirItems || [];
-    const it = items[state.noirIdx % items.length];
-    const g = state.noirAnswered[it.id];
+    const items = window.MRS_DATA.noirItems || [], it = items[state.noirIdx % items.length], g = state.noirAnswered[it.id];
     el.innerHTML = `
       <div style="display:flex;justify-content:space-between;align-items:center;"><h2 class="beat-h1" style="font-size:22px;">NOIR Scale Game</h2><span class="hud-pill">${state.noirScore}/${items.length} Score</span></div>
-      <div class="callout-accent" style="margin-top:14px;font-size:18px;font-weight:800;">"${esc(it.prompt)}"</div>
-      <p class="beat-sub">Clue: ${esc(it.hint)}</p>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;">
-        ${["Nominal", "Ordinal", "Interval", "Ratio"].map((sc) => `<button class="opt-btn ${g ? (sc === it.scale ? "correct" : sc === g ? "wrong" : "") : ""}" ${g ? "disabled" : ""} data-n2="${sc}">${sc}</button>`).join("")}
-      </div>
+      <div class="callout-accent" style="margin-top:14px;font-size:18px;font-weight:800;">"${esc(it.prompt)}"</div><p class="beat-sub">Clue: ${esc(it.hint)}</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;">${["Nominal", "Ordinal", "Interval", "Ratio"].map((sc) => `<button class="opt-btn ${g ? (sc === it.scale ? "correct" : sc === g ? "wrong" : "") : ""}" ${g ? "disabled" : ""} data-n2="${sc}">${sc}</button>`).join("")}</div>
       ${g ? `<div class="callout-green" style="margin-top:14px;"><strong>${g === it.scale ? "✅ Right!" : "💡 Note:"}</strong> ${esc(it.explanation)}</div><button class="btn btn-primary" style="margin-top:12px;" id="btn-n2-next">Next Item →</button>` : ""}
     `;
-    el.querySelectorAll("[data-n2]").forEach((b) => b.addEventListener("click", () => {
-      const sc = b.dataset.n2; state.noirAnswered[it.id] = sc;
-      if (sc === it.scale) { state.noirScore += 1; awardXP(`noir_${it.id}`, 10); playChime("good"); } else playChime("bad");
-      saveState(); renderLabNOIR(el);
-    }));
-    const nx = document.getElementById("btn-n2-next");
-    if (nx) nx.addEventListener("click", () => { state.noirIdx = (state.noirIdx + 1) % items.length; saveState(); renderLabNOIR(el); });
+    el.querySelectorAll("[data-n2]").forEach((b) => b.addEventListener("click", () => { const sc = b.dataset.n2; state.noirAnswered[it.id] = sc; if (sc === it.scale) { state.noirScore += 1; awardXP(`noir_${it.id}`, 10); playChime("good"); } else playChime("bad"); saveState(); renderLabNOIR(el); }));
+    const nx = document.getElementById("btn-n2-next"); if (nx) nx.addEventListener("click", () => { state.noirIdx = (state.noirIdx + 1) % items.length; saveState(); renderLabNOIR(el); });
   }
 
   function renderLabDartboard(el) {
     const qMap = {
       hh: { t: "Bullseye! Reliable AND Valid", d: "Same steady score AND true answer (α ≥ 0.70).", dots: [[0,0],[5,-5],[-6,4],[4,6],[-4,-6]] },
-      hl: { t: "37°C Broken Thermometer Trap!", d: "Gives the exact same 37°C every morning even if you have a fever—consistent, but WRONG!", dots: [[34,-30],[40,-26],[30,-36],[38,-34],[32,-24]] },
+      hl: { t: "37°C Broken Thermometer Trap!", d: "Same 37°C every morning even with a fever—consistent, but WRONG!", dots: [[34,-30],[40,-26],[30,-36],[38,-34],[32,-24]] },
       lh: { t: "Wobbly Average", d: "Hits around the center on average, too messy to trust.", dots: [[-16,-12],[20,-8],[-18,16],[12,22],[2,-24]] },
       ll: { t: "Pure Guesswork", d: "All over the board—useless data.", dots: [[-42,-26],[44,-20],[-28,40],[34,42],[4,-48]] },
     };
@@ -753,25 +1014,15 @@
     el.innerHTML = `
       <h2 class="beat-h1" style="font-size:22px;">Broken Thermometer Dartboard &amp; α ≥ 0.70</h2>
       <div class="concept-pills">${[["hh", "Good Both"], ["hl", "37°C Thermometer"], ["lh", "Wobbly"], ["ll", "Trash"]].map(([k, lbl]) => `<button class="c-pill ${state.dartQuadrant === k ? "active" : ""}" data-d2="${k}">${lbl}</button>`).join("")}</div>
-      <div class="gauge-card">
-        <svg viewBox="0 0 220 170" width="210" height="162">
-          <circle cx="110" cy="85" r="68" fill="none" stroke="var(--border)" stroke-width="3"/><circle cx="110" cy="85" r="44" fill="none" stroke="var(--border)" stroke-width="3"/><circle cx="110" cy="85" r="20" fill="none" stroke="var(--accent)" stroke-width="3"/>
-          ${q.dots.map(([dx, dy]) => `<circle cx="${110 + dx}" cy="${85 + dy}" r="6" fill="${state.dartQuadrant === "hh" ? "var(--green)" : "var(--red)"}"/>`).join("")}
-        </svg>
-        <div style="font-weight:800;font-size:16px;">${esc(q.t)}</div><p class="beat-sub">${esc(q.d)}</p>
-      </div>
-      <div class="slider-box" style="margin-top:16px;">
-        <div class="slider-lbl"><span>Cronbach's Alpha (α)</span><span style="font-family:var(--font-mono);color:${al >= 0.7 ? "var(--green)" : "var(--red)"};">α = ${al.toFixed(2)} (${al >= 0.7 ? "PASS ≥ 0.70" : "FAIL < 0.70"})</span></div>
-        <input type="range" min="0.40" max="0.95" step="0.01" value="${al}" id="sl-al3"/>
-      </div>
+      <div class="gauge-card"><svg viewBox="0 0 220 170" width="210" height="162"><circle cx="110" cy="85" r="68" fill="none" stroke="var(--border)" stroke-width="3"/><circle cx="110" cy="85" r="44" fill="none" stroke="var(--border)" stroke-width="3"/><circle cx="110" cy="85" r="20" fill="none" stroke="var(--accent)" stroke-width="3"/>${q.dots.map(([dx, dy]) => `<circle cx="${110 + dx}" cy="${85 + dy}" r="6" fill="${state.dartQuadrant === "hh" ? "var(--green)" : "var(--red)"}"/>`).join("")}</svg><div style="font-weight:800;font-size:16px;">${esc(q.t)}</div><p class="beat-sub">${esc(q.d)}</p></div>
+      <div class="slider-box" style="margin-top:16px;"><div class="slider-lbl"><span>Cronbach's Alpha (α)</span><span style="font-family:var(--font-mono);color:${al >= 0.7 ? "var(--green)" : "var(--red)"};">α = ${al.toFixed(2)} (${al >= 0.7 ? "PASS ≥ 0.70" : "FAIL < 0.70"})</span></div><input type="range" min="0.40" max="0.95" step="0.01" value="${al}" id="sl-al4"/></div>
     `;
     el.querySelectorAll("[data-d2]").forEach((b) => b.addEventListener("click", () => { state.dartQuadrant = b.dataset.d2; saveState(); renderLabDartboard(el); }));
-    document.getElementById("sl-al3").addEventListener("input", (e) => { state.cronbachAlpha = Number(e.target.value); saveState(); renderLabDartboard(el); });
+    document.getElementById("sl-al4").addEventListener("input", (e) => { state.cronbachAlpha = Number(e.target.value); saveState(); renderLabDartboard(el); });
   }
 
   function renderLabSPSS(el) {
-    const cards = window.MRS_DATA.spssCards || [];
-    const sc = cards[state.activeSpssIdx] || cards[0], g = state.spssGuesses[sc.id];
+    const cards = window.MRS_DATA.spssCards || [], sc = cards[state.activeSpssIdx] || cards[0], g = state.spssGuesses[sc.id];
     el.innerHTML = `
       <h2 class="beat-h1" style="font-size:22px;">NDA Plant SPSS Detective</h2>
       <div class="concept-pills">${cards.map((c, i) => `<button class="c-pill ${i === state.activeSpssIdx ? "active" : state.spssGuesses[c.id] === c.correctIdx ? "seen" : ""}" data-sp2="${i}">${esc(c.highlightStat)}</button>`).join("")}</div>
@@ -781,16 +1032,18 @@
       ${g !== undefined ? `<div class="callout-green" style="margin-top:14px;"><strong>Simple Meaning:</strong> ${esc(sc.takeaway)}<br/><strong>🔧 Fix:</strong> ${esc(sc.acFix)}</div>` : ""}
     `;
     el.querySelectorAll("[data-sp2]").forEach((b) => b.addEventListener("click", () => { state.activeSpssIdx = Number(b.dataset.sp2); saveState(); renderLabSPSS(el); }));
-    el.querySelectorAll("[data-spa2]").forEach((b) => b.addEventListener("click", () => {
-      const idx = Number(b.dataset.spa2); state.spssGuesses[sc.id] = idx;
-      if (idx === sc.correctIdx) { awardXP(`spss_${sc.id}`, 15); playChime("good"); } else playChime("bad");
-      saveState(); renderLabSPSS(el);
-    }));
+    el.querySelectorAll("[data-spa2]").forEach((b) => b.addEventListener("click", () => { const idx = Number(b.dataset.spa2); state.spssGuesses[sc.id] = idx; if (idx === sc.correctIdx) { awardXP(`spss_${sc.id}`, 15); playChime("good"); } else playChime("bad"); saveState(); renderLabSPSS(el); }));
   }
 
-  // ================= 4. RAPID DRILL & 5. EXAM SIM =================
+  // ================= 6. DRILL & EXAM CLOCK =================
   function renderDrill() {
-    const header = `<div class="drill-tabs"><button class="chip-btn" style="${state.drillSub === "cards" ? "background:var(--accent);color:#fff;border-color:var(--accent);" : ""}" data-dsub="cards">🃏 Flashcards (48)</button><button class="chip-btn" style="${state.drillSub === "blitz" ? "background:var(--accent);color:#fff;border-color:var(--accent);" : ""}" data-dsub="blitz">🔥 60s Boss Blitz</button></div>`;
+    const header = `
+      <div class="drill-tabs">
+        ${[["cards", "🃏 Flashcards (48)"], ["blitz", "🔥 60s Boss Blitz"], ["clock", "⏱️ 15m Exam Clock"]]
+          .map(([k, lbl]) => `<button class="chip-btn" style="${state.drillSub === k ? "background:var(--accent);color:#fff;border-color:var(--accent);" : ""}" data-dsub="${k}">${lbl}</button>`)
+          .join("")}
+      </div>
+    `;
     let inner = "";
     if (state.drillSub === "cards") {
       const hrm = (window.HRM_DATA.flashcards || []).map((c) => ({ ...c, course: "HRM" }));
@@ -802,7 +1055,7 @@
         <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:16px;">${[["all", `All (${all.length})`], ["hrm", `HRM (${hrm.length})`], ["mrs", `MRS (${mrs.length})`], ["review", `Fuzzy (${fuzzy.length})`]].map(([k, lbl]) => `<button class="c-pill ${state.fcFilter === k ? "active" : ""}" data-fcf="${k}">${lbl}</button>`).join("")}</div>
         ${!card ? `<div class="player-card" style="text-align:center;"><h3>Zero Fuzzy Cards! 🎉</h3></div>` : `<div style="display:flex;justify-content:space-between;margin-bottom:8px;font-size:13px;font-weight:700;"><span class="hero-eyebrow">${esc(card.course)} · ${esc(card.tag)}</span><span>${idx + 1} / ${deck.length}</span></div><div class="flip-wrap" id="fc-flip"><div class="flip-card ${state.fcFlipped ? "flipped" : ""}"><div class="flip-face"><div class="insp-tag">CLICK OR SPACE TO FLIP</div><h2 style="font-size:22px;margin-top:8px;">${esc(card.front)}</h2></div><div class="flip-face flip-back"><div class="insp-tag" style="color:var(--accent-ink);">ANSWER</div><p style="font-size:18px;font-weight:700;margin-top:8px;">${esc(card.back)}</p></div></div></div><div class="btn-row" style="justify-content:center;"><button class="btn btn-secondary" id="fc-prev">←</button><button class="btn" style="background:var(--red-soft);color:var(--red-ink);" id="fc-fuzz">🔁 Fuzzy (1)</button><button class="btn" style="background:var(--green-soft);color:var(--green-ink);" id="fc-know">✅ Got It +15 XP (2)</button><button class="btn btn-secondary" id="fc-next">→</button></div>`}
       `;
-    } else {
+    } else if (state.drillSub === "blitz") {
       if (!state.blitzActive && !state.blitzOver) {
         inner = `<div class="player-card" style="text-align:center;"><span class="hero-eyebrow">BEST: ${state.blitzBest} PTS</span><h1 class="beat-h1" style="margin-top:10px;">60-Second Boss Blitz</h1><p class="beat-sub">Fast recall game. Combos multiply points. 3 Hearts!</p><div class="concept-pills" style="justify-content:center;margin:20px 0;">${[["all", "All 48 Qs"], ["hrm", "HRM"], ["mrs", "MRS"]].map(([k, lbl]) => `<button class="c-pill ${state.blitzScope === k ? "active" : ""}" data-bscope="${k}">${lbl}</button>`).join("")}</div><button class="btn btn-primary" style="padding:14px 28px;font-size:16px;" id="btn-blitz-start">▶ Start 60s Blitz</button></div>`;
       } else if (state.blitzOver) {
@@ -811,7 +1064,31 @@
         const q = state.blitzDeck[state.blitzIdx % state.blitzDeck.length];
         inner = `<div class="player-card"><div class="blitz-hud"><span>❤️ ${"●".repeat(state.blitzHearts)}${"○".repeat(3 - state.blitzHearts)}</span><span>🔥 ×${state.blitzCombo}</span><span>🏆 ${state.blitzScore}</span><span id="blitz-clock" style="color:${state.blitzTime <= 10 ? "var(--red)" : "var(--accent)"};">⏱ ${state.blitzTime}s</span></div><h2 style="font-size:19px;font-weight:800;">${esc(q.question)}</h2><div class="opt-list">${q.options.map((o, oi) => `<button class="opt-btn" data-blitz-opt="${oi}">${String.fromCharCode(65 + oi)}. ${esc(o)}</button>`).join("")}</div>${state.blitzLastResult ? `<div class="callout-accent" style="margin-top:12px;">${state.blitzLastResult.ok ? "✅ +Points!" : "❌ Missed!"} ${esc(state.blitzLastResult.explanation)}</div>` : ""}</div>`;
       }
+    } else {
+      const m = Math.floor(state.timerSeconds / 60), s = state.timerSeconds % 60;
+      const fmt = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      const col = state.timerSeconds <= 60 ? "var(--red)" : state.timerSeconds <= 300 ? "var(--accent)" : "var(--ink)";
+      inner = `<div class="player-card">
+        <span class="hero-eyebrow">180-MINUTE BATTLE PLAN</span>
+        <h1 class="beat-h1" style="margin-top:8px;">Never Leave Question 5 Blank</h1>
+        <div style="margin-top:18px;">
+          <div style="font-weight:800;font-size:13px;">HRM 510: 5m Scan + 5 × 35m</div>
+          <div class="timeline-bar"><div class="t-seg" style="width:5%;background:#57534e;">5m</div><div class="t-seg" style="width:19%;background:#d97706;">Q1</div><div class="t-seg" style="width:19%;background:#b45309;">Q2</div><div class="t-seg" style="width:19%;background:#d97706;">Q3</div><div class="t-seg" style="width:19%;background:#b45309;">Q4</div><div class="t-seg" style="width:19%;background:#059669;">Q5</div></div>
+          <div style="font-weight:800;font-size:13px;">MRS 511: 20-Mk Wire + Q4 HOW + 3 Questions</div>
+          <div class="timeline-bar"><div class="t-seg" style="width:5%;background:#57534e;">Scan</div><div class="t-seg" style="width:20%;background:#0284c7;">20-Mk</div><div class="t-seg" style="width:20%;background:#0369a1;">Q4</div><div class="t-seg" style="width:18.3%;background:#0284c7;">Q</div><div class="t-seg" style="width:18.3%;background:#0369a1;">Q</div><div class="t-seg" style="width:18.4%;background:#059669;">Final</div></div>
+        </div>
+        <div class="gauge-card" style="margin-top:18px;">
+          <div class="insp-tag">15-MINUTE PART SPRINT TIMER</div>
+          <div class="timer-digits" id="sim-digits" style="color:${col};">${fmt}</div>
+          <div class="btn-row" style="justify-content:center;margin-top:6px;">
+            <button class="btn btn-primary" id="btn-sim-go">${state.timerRunning ? "Pause ⏸" : "Start 15m Sprint ▶"}</button>
+            <button class="btn btn-secondary" id="btn-sim-rst">Reset 15:00</button>
+            <button class="btn btn-secondary" id="btn-sim-5m">Jump 5:00</button>
+          </div>
+        </div>
+      </div>`;
     }
+
     document.getElementById("app-main").innerHTML = `<div class="focus-shell">${header}${inner}</div>`;
     document.querySelectorAll("[data-dsub]").forEach((b) => b.addEventListener("click", () => { clearInterval(blitzTimerId); state.blitzActive = false; state.blitzOver = false; state.drillSub = b.dataset.dsub; saveState(); renderDrill(); }));
     if (state.drillSub === "cards") {
@@ -829,7 +1106,7 @@
         document.getElementById("fc-fuzz").addEventListener("click", () => { const c = getCurCard(); if (c) state.fcStatus[c.id] = "fuzzy"; state.fcPos += 1; state.fcFlipped = false; saveState(); renderDrill(); });
         document.getElementById("fc-know").addEventListener("click", () => { const c = getCurCard(); if (c) { state.fcStatus[c.id] = "known"; awardXP(`fc_${c.id}`, 15); playChime("good"); } state.fcPos += 1; state.fcFlipped = false; saveState(); renderDrill(); });
       }
-    } else {
+    } else if (state.drillSub === "blitz") {
       document.querySelectorAll("[data-bscope]").forEach((b) => b.addEventListener("click", () => { state.blitzScope = b.dataset.bscope; saveState(); renderDrill(); }));
       const startBtn = document.getElementById("btn-blitz-start");
       if (startBtn) startBtn.addEventListener("click", startBlitz);
@@ -840,6 +1117,19 @@
         state.blitzIdx += 1;
         if (state.blitzHearts <= 0) finishBlitz(); else { saveState(); updateHUD(); renderDrill(); }
       }));
+    } else {
+      document.getElementById("btn-sim-go").addEventListener("click", () => {
+        state.timerRunning = !state.timerRunning; clearInterval(simTimerId);
+        if (state.timerRunning) {
+          simTimerId = setInterval(() => {
+            if (state.timerSeconds > 0) { state.timerSeconds -= 1; const d = document.getElementById("sim-digits"); if (d) { const mm = Math.floor(state.timerSeconds / 60), ss = state.timerSeconds % 60; d.textContent = `${String(mm).padStart(2, "0")}:${String(ss).padStart(2, "0")}`; d.style.color = state.timerSeconds <= 60 ? "var(--red)" : state.timerSeconds <= 300 ? "var(--accent)" : "var(--ink)"; } }
+            else { state.timerRunning = false; clearInterval(simTimerId); }
+          }, 1000);
+        }
+        renderDrill();
+      });
+      document.getElementById("btn-sim-rst").addEventListener("click", () => { clearInterval(simTimerId); state.timerRunning = false; state.timerSeconds = 900; renderDrill(); });
+      document.getElementById("btn-sim-5m").addEventListener("click", () => { clearInterval(simTimerId); state.timerRunning = false; state.timerSeconds = 300; renderDrill(); });
     }
   }
 
@@ -867,45 +1157,6 @@
     awardXP(null, Math.round(state.blitzScore / 10)); playChime("win"); launchConfetti(); saveState(); renderDrill();
   }
 
-  function renderSim() {
-    const m = Math.floor(state.timerSeconds / 60), s = state.timerSeconds % 60;
-    const fmt = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-    const col = state.timerSeconds <= 60 ? "var(--red)" : state.timerSeconds <= 300 ? "var(--accent)" : "var(--ink)";
-    document.getElementById("app-main").innerHTML = `
-      <div class="focus-shell"><div class="player-card">
-        <span class="hero-eyebrow">180-MINUTE BATTLE PLAN</span>
-        <h1 class="beat-h1" style="margin-top:8px;">Never Leave Question 5 Blank</h1>
-        <div style="margin-top:18px;">
-          <div style="font-weight:800;font-size:13px;">HRM 510: 5m Scan + 5 × 35m</div>
-          <div class="timeline-bar"><div class="t-seg" style="width:5%;background:#57534e;">5m</div><div class="t-seg" style="width:19%;background:#d97706;">Q1</div><div class="t-seg" style="width:19%;background:#b45309;">Q2</div><div class="t-seg" style="width:19%;background:#d97706;">Q3</div><div class="t-seg" style="width:19%;background:#b45309;">Q4</div><div class="t-seg" style="width:19%;background:#059669;">Q5</div></div>
-          <div style="font-weight:800;font-size:13px;">MRS 511: 20-Mk Wire + Q4 HOW + 3 Questions</div>
-          <div class="timeline-bar"><div class="t-seg" style="width:5%;background:#57534e;">Scan</div><div class="t-seg" style="width:20%;background:#0284c7;">20-Mk</div><div class="t-seg" style="width:20%;background:#0369a1;">Q4</div><div class="t-seg" style="width:18.3%;background:#0284c7;">Q</div><div class="t-seg" style="width:18.3%;background:#0369a1;">Q</div><div class="t-seg" style="width:18.4%;background:#059669;">Final</div></div>
-        </div>
-        <div class="gauge-card" style="margin-top:18px;">
-          <div class="insp-tag">15-MINUTE PART SPRINT TIMER</div>
-          <div class="timer-digits" id="sim-digits" style="color:${col};">${fmt}</div>
-          <div class="btn-row" style="justify-content:center;margin-top:6px;">
-            <button class="btn btn-primary" id="btn-sim-go">${state.timerRunning ? "Pause ⏸" : "Start 15m Sprint ▶"}</button>
-            <button class="btn btn-secondary" id="btn-sim-rst">Reset 15:00</button>
-            <button class="btn btn-secondary" id="btn-sim-5m">Jump 5:00</button>
-          </div>
-        </div>
-      </div></div>
-    `;
-    document.getElementById("btn-sim-go").addEventListener("click", () => {
-      state.timerRunning = !state.timerRunning; clearInterval(simTimerId);
-      if (state.timerRunning) {
-        simTimerId = setInterval(() => {
-          if (state.timerSeconds > 0) { state.timerSeconds -= 1; const d = document.getElementById("sim-digits"); if (d) { const mm = Math.floor(state.timerSeconds / 60), ss = state.timerSeconds % 60; d.textContent = `${String(mm).padStart(2, "0")}:${String(ss).padStart(2, "0")}`; d.style.color = state.timerSeconds <= 60 ? "var(--red)" : state.timerSeconds <= 300 ? "var(--accent)" : "var(--ink)"; } }
-          else { state.timerRunning = false; clearInterval(simTimerId); }
-        }, 1000);
-      }
-      renderSim();
-    });
-    document.getElementById("btn-sim-rst").addEventListener("click", () => { clearInterval(simTimerId); state.timerRunning = false; state.timerSeconds = 900; renderSim(); });
-    document.getElementById("btn-sim-5m").addEventListener("click", () => { clearInterval(simTimerId); state.timerRunning = false; state.timerSeconds = 300; renderSim(); });
-  }
-
   function bindTopEvents() {
     document.querySelectorAll("[data-course-pick]").forEach((b) => b.addEventListener("click", () => {
       state.course = b.dataset.coursePick;
@@ -929,10 +1180,11 @@
     updateHUD();
     if (state.mode === "map") renderMap();
     else if (state.mode === "cram") renderCram();
+    else if (state.mode === "papers") renderPapers();
+    else if (state.mode === "vault") renderVault();
     else if (state.mode === "mission") renderMission();
     else if (state.mode === "lab") renderStandaloneLab();
-    else if (state.mode === "drill") renderDrill();
-    else renderSim();
+    else renderDrill();
   }
 
   bindTopEvents();
