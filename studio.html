@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-course="hrm">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>PIM MBA Exam Studio — 48-Hour War Room</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="course-switch" role="tablist" aria-label="Course Switcher">
+        <button id="btn-course-hrm" class="seg-btn active" data-course-pick="hrm">
+          <span class="course-dot hrm"></span> HRM 510
+        </button>
+        <button id="btn-course-mrs" class="seg-btn" data-course-pick="mrs">
+          <span class="course-dot mrs"></span> MRS 511
+        </button>
+      </div>
+
+      <nav class="mode-nav" role="tablist" aria-label="Primary Navigation">
+        <a class="nav-btn" href="index.html" style="text-decoration:none;">📱 Reels</a>
+        <button class="nav-btn active" data-mode="map">🗺️ Quest Map</button>
+        <button class="nav-btn" data-mode="papers">📝 Past Papers</button>
+        <button class="nav-btn" data-mode="vault">📚 Master Vault</button>
+        <button class="nav-btn" data-mode="drill">⚡ Drill &amp; Clock</button>
+      </nav>
+
+      <div class="hud-group">
+        <div class="hud-pill rank-pill" title="Your Rank &amp; XP">
+          <span id="hud-rank">Lv.1</span>
+          <span class="sep">·</span>
+          <span id="hud-xp">0 XP</span>
+        </div>
+        <div class="hud-pill streak-pill" title="Current Correct Streak">
+          🔥 <span id="hud-streak">0</span>
+        </div>
+        <button id="btn-sound" class="icon-btn" title="Toggle Sound Effects" aria-label="Toggle Sound Effects">🔊</button>
+        <button id="btn-theme" class="icon-btn" title="Toggle Light / Dark Theme" aria-label="Toggle Theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-main" class="app-main"></main>
+
+  <script src="data/hrm_data.js"></script>
+  <script src="data/mrs_data.js"></script>
+  <script src="data/simple_hrm.js"></script>
+  <script src="data/simple_mrs.js"></script>
+  <script src="data/vault_hrm.js"></script>
+  <script src="data/vault_mrs.js"></script>
+  <script src="visuals.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,57 +1,83 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light" data-course="hrm">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>PIM MBA Exam Studio — 48-Hour War Room</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>PIM Exam Reels — Swipe to Master HRM &amp; MRS</title>
+  <link rel="stylesheet" href="reels.css" />
 </head>
 <body>
   <canvas id="confetti-canvas" aria-hidden="true"></canvas>
 
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="course-switch" role="tablist" aria-label="Course Switcher">
-        <button id="btn-course-hrm" class="seg-btn active" data-course-pick="hrm">
-          <span class="course-dot hrm"></span> HRM 510
-        </button>
-        <button id="btn-course-mrs" class="seg-btn" data-course-pick="mrs">
-          <span class="course-dot mrs"></span> MRS 511
-        </button>
+  <div class="theater-bg">
+    <!-- Left Desktop Context Rail (hidden on mobile) -->
+    <aside class="desktop-side desktop-left">
+      <div class="brand-badge">PIM · 91+ REELS</div>
+      <h1 class="side-title">Swipe to Lock In Both Exams</h1>
+      <p class="side-sub">60 bite-sized vertical Reels covering 100% of HRM 510 &amp; MRS 511 — stories, traps, live games &amp; pop quizzes.</p>
+      <div class="side-stats">
+        <div class="stat-box"><span id="side-seen">0/60</span><small>Watched</small></div>
+        <div class="stat-box"><span id="side-xp">0 XP</span><small>Total XP</small></div>
+        <div class="stat-box"><span id="side-streak">🔥 0</span><small>Streak</small></div>
       </div>
+      <div class="side-keys">
+        <div><kbd>↓</kbd> / <kbd>↑</kbd> Next / Prev Reel</div>
+        <div><kbd>Space</kbd> Play Voiceover</div>
+        <div><kbd>L</kbd> Save Reel · <kbd>A</kbd> A+ Secret</div>
+      </div>
+      <a class="studio-link-big" href="studio.html">📚 Open Full Vault &amp; Past Papers ↗</a>
+    </aside>
 
-      <nav class="mode-nav" role="tablist" aria-label="Primary Navigation">
-        <button class="nav-btn active" data-mode="map">🗺️ Quest Map</button>
-        <button class="nav-btn" data-mode="papers">📝 Past Papers</button>
-        <button class="nav-btn" data-mode="vault">📚 Master Vault</button>
-        <button class="nav-btn" data-mode="drill">⚡ Drill &amp; Clock</button>
-      </nav>
+    <!-- Center TikTok Vertical Phone Stage -->
+    <div class="phone-shell" id="phone-shell">
+      <div class="top-progress"><div class="top-progress-fill" id="top-progress-fill"></div></div>
 
-      <div class="hud-group">
-        <div class="hud-pill rank-pill" title="Your Rank &amp; XP">
-          <span id="hud-rank">Lv.1</span>
-          <span class="sep">·</span>
-          <span id="hud-xp">0 XP</span>
+      <!-- Floating TikTok Top Feed Switcher -->
+      <header class="reel-topbar">
+        <div class="feed-pills" role="tablist">
+          <button class="feed-pill active" data-feed="all">🔥 For You</button>
+          <button class="feed-pill" data-feed="hrm">🟠 HRM</button>
+          <button class="feed-pill" data-feed="mrs">🔵 MRS</button>
+          <button class="feed-pill" data-feed="quiz">🎯 Play</button>
+          <button class="feed-pill" data-feed="saved">❤️ <span id="saved-count">0</span></button>
         </div>
-        <div class="hud-pill streak-pill" title="Current Correct Streak">
-          🔥 <span id="hud-streak">0</span>
+        <a class="vault-mini-btn" href="studio.html" title="Open Full Vault &amp; Past Papers">📚 Vault</a>
+      </header>
+
+      <!-- Vertical Snap Scroll Container -->
+      <main id="reels-feed" class="reels-feed" aria-live="polite"></main>
+
+      <!-- Floating Counter Pill -->
+      <div class="reel-counter" id="reel-counter">1 / 60</div>
+
+      <!-- TikTok Slide-Up Bottom Sheet ("A+ Secret Drawer") -->
+      <div id="sheet-backdrop" class="sheet-backdrop hidden"></div>
+      <div id="aplus-sheet" class="aplus-sheet hidden" role="dialog" aria-modal="true" aria-label="91+ A+ Exam Secret">
+        <div class="sheet-handle"></div>
+        <div class="sheet-head">
+          <span class="sheet-title">🧠 91+ A+ Exam Secret</span>
+          <button id="btn-close-sheet" class="sheet-close" aria-label="Close">✕</button>
         </div>
-        <button id="btn-sound" class="icon-btn" title="Toggle Sound Effects" aria-label="Toggle Sound Effects">🔊</button>
-        <button id="btn-theme" class="icon-btn" title="Toggle Light / Dark Theme" aria-label="Toggle Theme">☀️</button>
+        <div id="sheet-body" class="sheet-body"></div>
       </div>
     </div>
-  </header>
 
-  <main id="app-main" class="app-main"></main>
+    <!-- Right Desktop Controls (hidden on mobile) -->
+    <aside class="desktop-side desktop-right">
+      <button id="btn-desk-up" class="desk-nav-btn" aria-label="Previous Reel">▲</button>
+      <button id="btn-desk-down" class="desk-nav-btn" aria-label="Next Reel">▼</button>
+      <button id="btn-desk-voice" class="desk-nav-btn" title="Auto-Speak toggle">🔊</button>
+      <button id="btn-desk-blur" class="desk-nav-btn" title="Blur Key Terms to Self-Test">🙈</button>
+    </aside>
+  </div>
 
+  <!-- Shared Data & Custom Visuals -->
   <script src="data/hrm_data.js"></script>
   <script src="data/mrs_data.js"></script>
-  <script src="data/simple_hrm.js"></script>
-  <script src="data/simple_mrs.js"></script>
-  <script src="data/vault_hrm.js"></script>
-  <script src="data/vault_mrs.js"></script>
+  <script src="data/reels_hrm.js"></script>
+  <script src="data/reels_mrs.js"></script>
   <script src="visuals.js"></script>
-  <script src="app.js"></script>
+  <script src="reels.js"></script>
 </body>
 </html>
