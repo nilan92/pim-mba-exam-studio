@@ -5,22 +5,19 @@ window.REELS_HRM = [
     type: "concept",
     tag: "#ExamClock",
     accent: "amber",
-    hook: "Beat the 180-Minute Closed-Book Clock!",
+    hook: "Beat the 180-Minute Closed-Book Clock",
     bigStat: "5-15-15",
     visualChapId: "hrm-01",
-    beats: [
-      "Spend five minutes reading the case, scanning six questions, and spotting clues.",
-      "Lock thirty-five minutes per question: five outlining, fifteen Part A, fifteen Part B.",
-      "Finish with Aim, Model plus Diagram, Case Proof, Challenge, and IRTOO."
-    ],
-    examPunchline: "✍️ Protect 5-15-15 pacing on all five questions so Question 5 shines cleanly.",
-    spokenScript: "Three hours, one pen, zero notes! Spend five minutes scanning the case and all six questions. Then lock five minutes outlining and fifteen minutes each for Part A and Part B across five questions. Finish every answer with Challenge and I R T O O!",
-    keyTerms: ["five minutes", "fifteen Part A", "Challenge", "IRTOO"],
+    explain: "You face one 3-hour handwritten exam worth 50% of your grade, built around one case from Chapters 1 to 7 and five two-part questions. Spend the first 5 minutes reading the case and all 6 questions, then give each question 35 minutes: 5 minutes to plan, 15 for Part A, and 15 for Part B.",
+    picture: "Think of cooking five dishes on five separate timers so Dish 5 looks just as sharp as Dish 1 instead of getting burnt at the end.",
+    examPunchline: "Protect a strict 5-15-15 timer on all five questions and answer each part with Aim, Diagram, Case Proof, Challenge, and an Action Table.",
+    spokenScript: "You have three hours and zero notes, so protect your clock first. Spend five minutes reading the case and scanning all six questions. Then give each chosen question thirty-five minutes: five minutes to sketch a plan, fifteen for Part A, and fifteen for Part B so Question Five shines.",
+    keyTerms: ["5-15-15", "first 5 minutes", "Action Table"],
     deepSheet: {
-      scholar: "Prof. Ajantha S. Dharmasiri (Session 10 Exam Blueprint)",
-      caseProof: "One central case comes strictly from Chapters 1–7, interrogated across five 20-mark two-part questions.",
-      challengeEdge: "Add 'chutney, salad, and vegetables'—contextual Theory Challenges—rather than dumping plain textbook definitions.",
-      radarWarning: "Never leave Question 5 half-blank by spending 55 minutes showing off on Question 1."
+      scholar: "Senior Prof. Ajantha S. Dharmasiri (Session 10 Exam Blueprint)",
+      caseProof: "All six two-part questions (20 marks each) interrogate one central case taken strictly from Chapters 1–7, tested across Chapters 1–10.",
+      challengeEdge: "Plain textbook definitions score a B-; adding 'chutney, salad, and vegetables'—real case evidence plus contextual limits—pushes answers past 91.",
+      radarWarning: "Never spend 55 minutes showing off on Question 1, never write unreadable 'radiography' handwriting, and never hedge between two answers."
     }
   },
   {
@@ -29,403 +26,348 @@ window.REELS_HRM = [
     type: "concept",
     tag: "#7GOrchestra",
     accent: "teal",
-    hook: "Only One Resource Walks Out at Five",
+    hook: "Only People Walk Out at Five",
     bigStat: "🎸 7G",
     visualChapId: "hrm-02",
-    beats: [
-      "Humans are a-rational—needing both head structure and warm heart care.",
-      "GOAL feeds five strings—GET, GROW, GIVE, GLUE, GLOW—guarded by GUARD.",
-      "Pair Ulrich's four roles with CARE and MBCA to beat 61% bias."
-    ],
-    examPunchline: "✍️ Diagnose which single 7G string or Ulrich role snapped first in the case.",
-    spokenScript: "Factories fall silent without people—the only resource walking out the front gate nightly. Tune Dharmasiri's seven G orchestra: GOAL at center, feeding GET, GROW, GIVE, GLUE, GLOW, guarded by GUARD. Add Ulrich's roles and M B C A check-ins to beat hybrid bias!",
-    keyTerms: ["GOAL", "GUARD", "Ulrich's four roles", "61% bias"],
+    explain: "Machines and money sit idle without human beings, the only company resource that feels glad, sad, and mad and walks out the gate every evening. Prof. Dharmasiri compares HR to a seven-string orchestra where company Goal sits at the center guiding Hiring, Training, Pay, Engagement, and Performance inside a fence of fair Rules.",
+    picture: "Think of a concert hall stacked with expensive violins—until living musicians lift them and tune every string together, the room stays dead silent.",
+    examPunchline: "Diagnose which single string of the seven-part HR orchestra broke first in the case before suggesting any fix.",
+    spokenScript: "Only one company resource walks out the front gate every night: your people. Because humans bring both brains and feelings, treat HR like a seven G orchestra. Put business goal in the center, tune hiring, training, pay, engagement, and performance together, and protect them with clear rules.",
+    keyTerms: ["seven-string orchestra", "Goal", "fair Rules"],
     deepSheet: {
-      scholar: "Dharmasiri et al. (2014); Ulrich (1997/1998); Hill (2024)",
-      caseProof: "Dialog's Dr. Hans Wijayasuriya delegated everything except key people decisions, while Rao's Climate differs from Schein's deep Culture.",
-      challengeEdge: "Expose Ulrich's Partner–Champion paradox: firing staff as Strategic Partner wrecks Employee Champion trust.",
-      radarWarning: "Connect HR 3 Ps (Policies, Practices, Processes) to the Quadruple Bottom Line (Profit, People, Planet, Purpose)."
+      scholar: "Dharmasiri et al. (2014); Dave Ulrich (1997/1998); Linda Hill (2024)",
+      caseProof: "Dialog CEO Dr. Hans Wijayasuriya delegated almost everything except key people decisions, showing HR belongs at the strategy table.",
+      challengeEdge: "Expose Ulrich's Partner–Champion paradox: when HR cuts jobs as a Strategic Partner while claiming to care as an Employee Champion, trust collapses.",
+      radarWarning: "Link HR's Policies, Practices, and Processes to the Quadruple Bottom Line (Profit, People, Planet, Purpose) and use 10-minute video check-ins to fight 61% remote-work bias."
     }
   },
   {
     id: "hr-03",
     course: "hrm",
     type: "case",
-    tag: "#Case1and2",
+    tag: "#Case1Toyota",
     accent: "emerald",
-    hook: "Toyota and Zappos: Culture Cracks Fast",
-    bigStat: "14% EXIT",
-    beats: [
-      "Toyota's cost KPIs hid recalls while male HQ stalled global leaders.",
-      "Zappos paid $2,000 to quit, yet cutting titles sparked a 14% exit.",
-      "Warm culture collapses quickly without clear GUARD rules and safety metrics."
-    ],
-    examPunchline: "✍️ Toyota cracked on GIVE and GUARD; Zappos broke when self-management erased accountability.",
-    spokenScript: "Case one and two warning! Toyota loved kaizen coaching, yet harsh cost K P I s silenced defect recalls inside a male headquarters. Meanwhile Zappos offered two thousand dollars to quit, yet dropping job titles sparked a fourteen percent exit of two hundred twenty staff!",
-    keyTerms: ["cost KPIs", "GUARD rules", "$2,000 to quit", "14% exit"],
+    hook: "Toyota: When Cost Bonuses Silence Safety",
+    bigStat: "CASE 1",
+    explain: "Toyota excels at lifetime shop-floor coaching and deep mutual respect, yet two quiet cracks hurt the automaker during its shift to electric cars and AI. Its uniform, male-led Japanese headquarters shut out global and female talent, while aggressive cost-cutting targets made engineers scared to report safety defects.",
+    picture: "Think of a brilliant pit crew trained to polish every bolt, yet fined whenever anyone yells that the brakes look faulty.",
+    examPunchline: "Credit Toyota's shop-floor training, then expose how cost-cutting pay rules and silent reporting broke its safety fence and stalled global diversity.",
+    spokenScript: "Case one, Toyota. Toyota shines at hands-on coaching and continuous improvement on the factory floor. Yet a male-dominated headquarters slowed global diversity during its electric shift, and harsh cost-cutting bonuses discouraged workers from reporting safety defects. Great training collapses when reward rules punish bad news.",
+    keyTerms: ["cost-cutting targets", "safety defects", "diversity"],
     deepSheet: {
-      scholar: "Dharmasiri (7G); Schein (2010) Culture vs. Rao (1990) Climate",
-      caseProof: "Toyota (Ch. 1, pp. 13–15) struggles on EV/AI diversity; Zappos (Ch. 2, pp. 27–29) lost 220 staff after Amazon's $807M+ buyout.",
-      challengeEdge: "Respect and fun rhetoric collapse whenever bonus rules punish bad news or remove role clarity.",
-      radarWarning: "Both Toyota and Zappos sit squarely inside the guaranteed Ch. 1–7 exam case pool."
+      scholar: "Dharmasiri 7G Orchestra; Dave Ulrich (Change Agent role)",
+      caseProof: "Toyota (Ch. 1, pp. 13–15) built world-class monozukuri (pride in careful craftsmanship) yet faced recall delays and slow female global leadership progression.",
+      challengeEdge: "Respect and continuous-improvement slogans fail instantly when financial targets punish workers who escalate bad news upward.",
+      radarWarning: "Toyota is a guaranteed Chapter 1–7 exam case—add safety-escalation behavioral indicators, anonymous hotlines, and diverse global talent pipelines."
     }
   },
   {
     id: "hr-04",
     course: "hrm",
-    type: "trap",
-    tag: "#FamilyTrap",
-    accent: "crimson",
-    hook: "Stop Praising the Happy Family Myth!",
-    bigStat: "NO FAMILY",
-    beats: [
-      "Richard Branson calls companies families, yet relatives cannot be fired easily.",
-      "Spouse-directors overriding boards alienate professionals inside Sri Lankan family firms.",
-      "Fun without GUARD rules turns fast into lazy CTB-style idleness."
-    ],
-    examPunchline: "✍️ Challenge Branson's non-hierarchical family ideal by pairing warmth with firm GUARD accountability.",
-    spokenScript: "Exam trap alert! Never blindly praise Richard Branson's family-style office slogan. You can fire an employee, never your cousin! In Sri Lankan family businesses, spouse-directors overriding boards ruin trust, and fun without GUARD accountability turns into lazy C T B idleness.",
-    keyTerms: ["GUARD", "family", "GUARD accountability"],
+    type: "case",
+    tag: "#Case2Zappos",
+    accent: "cobalt",
+    hook: "Zappos: Why Deleting Titles Sparked Exits",
+    bigStat: "14% EXIT",
+    explain: "After Amazon bought Zappos for over 807 million dollars, Zappos protected its famous service values by offering newcomers 2,000 dollars to quit if they did not fit the culture. Yet when leadership suddenly erased all job titles for title-free self-management, 220 employees—about 14% of the company—walked out.",
+    picture: "Think of taking every traffic light and lane marker off a busy highway—even great drivers start crashing or leaving the road.",
+    examPunchline: "Show that Zappos nailed values-based hiring, yet removing job titles erased clear accountability rules and drove 14% of staff away.",
+    spokenScript: "Case two, Zappos. After Amazon bought Zappos, leaders offered newcomers two thousand dollars to quit if they disliked the culture, keeping shared values strong. But when they erased all job titles for total self-management, two hundred twenty staff—fourteen percent—resigned because culture still needs clear structure.",
+    keyTerms: ["2,000 dollars to quit", "14%", "accountability rules"],
     deepSheet: {
-      scholar: "Branson (critiqued by Prof. Dharmasiri); Ulrich (1997/1998)",
-      caseProof: "Contrast CTB's 'fun of idleness' till 4:30 PM against Payagala baker Sugala's warm service discipline.",
-      challengeEdge: "Total flatness ('director to driver') is fiction; high-trust startups still need explicit decision rights.",
-      radarWarning: "Prof. Dharmasiri explicitly penalizes uncritical 'happy family' essays that ignore accountability."
-    },
-    wrongLine: "Copying Branson's non-hierarchical happy family culture guarantees zero turnover and instant harmony.",
-    rightLine: "Total flatness is fiction; family firms fail without GUARD accountability and clean governance."
+      scholar: "Schein (2010) Deep Culture vs. Rao (1990) Surface Climate; 7G Orchestra",
+      caseProof: "Zappos (Ch. 2, pp. 27–29) kept over 84% energized via its 10 core values and Zappos Insiders hiring, yet lost 220 staff after dropping titles.",
+      challengeEdge: "Even deeply shared values cannot replace clear decision rights; total structureless equality creates confusion and role drift.",
+      radarWarning: "Zappos sits inside the Chapter 1–7 case pool—pair its values-based hiring with written team accountability charters so energy stays focused."
+    }
   },
   {
     id: "hr-05",
     course: "hrm",
-    type: "concept",
-    tag: "#SOMCompass",
-    accent: "cobalt",
-    hook: "Are You a Co-Pilot or Mute Passenger?",
-    bigStat: "4P × 3O",
-    visualChapId: "hrm-03",
-    beats: [
-      "Dharmasiri's SOM crosses four personal skills against three company support factors.",
-      "High personal plus low backing equals Opportunity Deficit; reverse means Competency Deficit.",
-      "Pair Dual Fit, Value Propositions, the 24-bullet Canvas, and Six Bs."
-    ],
-    examPunchline: "✍️ Apply SOM strictly to senior HR leaders—never payroll clerks or non-HR heads.",
-    spokenScript: "Ninety percent of Sri Lankan bosses say H R lacks business sense! Draw Dharmasiri's S O M grid: four personal times three company factors. Separate Opportunity Deficit from Competency Deficit, check S I Q, and apply S O M strictly to senior H R!",
-    keyTerms: ["Opportunity Deficit", "Competency Deficit", "senior HR"],
+    type: "trap",
+    tag: "#FamilyTrap",
+    accent: "crimson",
+    hook: "Stop Praising the Happy Family Myth",
+    bigStat: "NO FAMILY",
+    explain: "Average students praise Richard Branson's 'we are a non-hierarchical family' slogan as the secret to zero turnover. In real organizations, you can fire an underperforming employee, never your cousin—and warm fun without firm accountability quickly slides into laziness.",
+    picture: "Think of letting relatives run a commercial restaurant kitchen with zero head chef and zero food-safety rules just because everyone loves each other.",
+    examPunchline: "Challenge the 'flat happy family' ideal by explaining why even warm cultures need clear decision rights and accountability rules.",
+    spokenScript: "Here is a classic exam trap. Never blindly praise Richard Branson's slogan that companies should act like a flat family. You can fire an employee, never your relative! In local family firms, spouse-directors overriding boards ruin trust, and fun without clear accountability turns into lazy idleness.",
+    keyTerms: ["accountability", "flat", "family"],
     deepSheet: {
-      scholar: "Dharmasiri (2007) SOM; Schuler & Jackson (1987); Chanda & Shen (2007) SIQ",
-      caseProof: "A Colombo conglomerate trained tea staff six months while HQ quietly sold the division; a mute HR chief lost his board seat.",
-      challengeEdge: "Pair SOM with SIQ (Sec. 1–2 Formulation vs. 3–7 Implementation) because line bosses tick lazy 'tik-tik' boxes.",
-      radarWarning: "SOM applies ONLY to senior HR individuals—never clerks or Finance heads—and Porter Cost Leadership Quality stays HIGH."
-    }
+      scholar: "Richard Branson (critiqued by Prof. Dharmasiri); Schein (2010) Culture",
+      caseProof: "Contrast state bus clerks idling until 4:30 PM ('fun of idleness') with Payagala baker Sugala, whose warm smile came with sharp daily discipline.",
+      challengeEdge: "Total flatness from director to driver is pure fiction; high-trust startups still need explicit reporting lines and fair governance.",
+      radarWarning: "Prof. Dharmasiri explicitly docks marks when students gush about 'happy family' cultures without adding firm accountability fences."
+    },
+    wrongLine: "Copying Richard Branson's flat, family-like culture removes hierarchy and guarantees instant workplace harmony.",
+    rightLine: "Total flatness is fiction: companies are not families, and warm culture collapses without clear accountability rules.",
+    whyItWorks: "Examiners reward you for exposing real governance cracks—like relatives overriding boards or friendly fun breeding lazy habits."
   },
   {
     id: "hr-06",
     course: "hrm",
-    type: "case",
-    tag: "#BestBuyCase",
-    accent: "violet",
-    hook: "Best Buy: Customer Care Meets Outsourcing Risk",
-    bigStat: "90K+ BPO",
-    beats: [
-      "Best Buy pivoted 90,000 store staff toward tailored Customer Intimacy care.",
-      "VP Randal Ross won SOM Involvement and renamed hiring 'talent discovery.'",
-      "Handing HR to Accenture saved cost yet risked lock-in and cold stores."
-    ],
-    examPunchline: "✍️ Weigh Best Buy's Accenture scale against vendor lock-in, strategy leaks, and lost climate.",
-    spokenScript: "Best Buy, Case three! Vice President Randal Ross steered seven hundred fifty stores toward Customer Intimacy and called hiring talent discovery. Shifting over one hundred H R staff to Accenture proved S O M strategic power, yet created vendor lock-in and cold store climate risks.",
-    keyTerms: ["Customer Intimacy", "Randal Ross", "Accenture", "vendor lock-in"],
+    type: "concept",
+    tag: "#SOMGrid",
+    accent: "cobalt",
+    hook: "Senior HR: Co-Pilot or Mute Passenger",
+    bigStat: "4P × 3O",
+    visualChapId: "hrm-03",
+    explain: "In one Colombo firm, HR trained tea-division recruits for six months without knowing top bosses had already sold the division—proving HR needs a real strategy seat. Prof. Dharmasiri's Strategic Orientation Model tests whether a senior HR leader has both strong personal business skills and strong executive backing to act as a true co-pilot.",
+    picture: "Think of a skilled flight navigator locked outside the cockpit door versus an untrained passenger sitting silently inside the cockpit seat.",
+    examPunchline: "Draw the 2-by-2 Strategic Orientation grid, diagnose Opportunity Deficit versus Competency Deficit, and apply it strictly to senior HR leaders.",
+    spokenScript: "Ninety percent of Sri Lankan bosses say HR lacks business sense! Draw Dharmasiri's Strategic Orientation Model: four personal skills crossed with three company support factors. High skill without boss backing means Opportunity Deficit; boss backing without business skill means Competency Deficit. Apply this strictly to senior HR!",
+    keyTerms: ["Strategic Orientation Model", "Opportunity Deficit", "Competency Deficit"],
     deepSheet: {
-      scholar: "Treacy & Wiersema (1995); Dharmasiri (2007) SOM; Rao (1990)",
-      caseProof: "Best Buy (Ch. 3, pp. 55–57: 750+ stores, 90,000+ staff) shifted payroll, staffing, rewards, and ER to Accenture HR.",
-      challengeEdge: "Near-total BPO fits mature US SLAs yet leaves firms hostage to vendor fees and stripped of local Climate.",
-      radarWarning: "Always evaluate Best Buy symmetrically with 3 BPO wins and 3 strategic risks—never 100% cheerleading."
+      scholar: "Dharmasiri (2007) Strategic Orientation Model; Schuler & Jackson (1987) Dual Fit",
+      caseProof: "MTI (2013) found 90% of Sri Lankan CEOs view HR heads as lacking financial fluency, and one mute HR chief lost his boardroom invitation after two silent meetings.",
+      challengeEdge: "Even when senior HR writes brilliant plans, rushed line managers ticking lazy checklist boxes can block real implementation on the floor.",
+      radarWarning: "MANDATORY EXAM MODEL: Apply the Strategic Orientation Model strictly to senior HR individuals—NEVER to junior payroll clerks or Finance heads!"
     }
   },
   {
     id: "hr-07",
     course: "hrm",
-    type: "quiz",
-    tag: "#SOMQuiz",
-    accent: "amber",
-    hook: "Spot the Boardroom Deficit in 10 Seconds",
-    bigStat: "SOM CHECK",
-    beats: [
-      "CEO backs HR fully and gives an ExCo seat every week.",
-      "HR Director stays silent on margins, cash flow, and competitor moves.",
-      "Also remember Porter's Cost Leadership never excuses sloppy low quality."
-    ],
-    examPunchline: "✍️ Diagnose Competency Deficit when the CEO opens doors yet HR lacks business fluency.",
-    spokenScript: "Pop quiz! Your C E O invites H R onto the executive board, yet the H R Director freezes whenever finance charts pop up. Which S O M quadrant fits best, and what happens to quality under Cost Leadership? Tap your answer!",
-    keyTerms: ["Competency Deficit", "business fluency", "Cost Leadership"],
+    type: "case",
+    tag: "#Case3BestBuy",
+    accent: "violet",
+    hook: "Best Buy: Outsourcing HR Cuts Both Ways",
+    bigStat: "90K STAFF",
+    explain: "Electronics giant Best Buy rewired its 750-plus stores around personalized customer care, and HR Vice President Randal Ross moved routine payroll, staffing, and rewards to outside vendor Accenture. That bold move gave HR a real strategic seat, yet handing almost everything to one vendor creates vendor lock-in and cools local store spirit.",
+    picture: "Think of hiring an outside caterer for your restaurant's daily menu—it frees the chef for big strategy, until the caterer controls your recipes and raises prices.",
+    examPunchline: "Evaluate Best Buy symmetrically: praise HR's strategic shift toward customer care, then warn of vendor lock-in, leaked secrets, and lost store warmth.",
+    spokenScript: "Case three, Best Buy. HR Vice President Randal Ross pivoted over seven hundred fifty stores toward personalized customer care and outsourced routine HR work to Accenture. That freed HR for strategy, yet handing everything over creates vendor lock-in, possible strategy leaks, and colder local store vibes.",
+    keyTerms: ["Randal Ross", "Accenture", "vendor lock-in"],
     deepSheet: {
-      scholar: "Dharmasiri (2007) SOM; Michael Porter Generic Strategies",
-      caseProof: "MTI (2013) found 90% of Sri Lankan CEOs see HR lacking business acumen, while Alan Kaye's Mattel pendulum swung 75% Buy to 90% Build.",
-      challengeEdge: "Competency gaps cannot be fixed by louder HR titles; leaders must build business awareness and conceptual skills.",
-      radarWarning: "Remember: in Porter's Grid, Cost Leadership Quality is STILL HIGH (to spec!), never cheap junk."
-    },
-    question: "A CEO respects HR and opens an ExCo seat, yet the HR Director cannot interpret P&L margins. Which SOM quadrant and Porter rule apply?",
-    options: [
-      "Opportunity Deficit; Cost Leadership means Low Quality.",
-      "Competency Deficit; Cost Leadership Quality is still HIGH (to spec).",
-      "Operational Involvement; apply SOM equally to payroll clerks.",
-      "Strategic Involvement; 100% external Buy fixes Competency gaps."
-    ],
-    correctIdx: 1,
-    explanation: "High Organizational support paired with Low Personal business awareness is Competency Deficit—and Porter's Cost Leadership still demands High Quality to spec."
+      scholar: "Treacy & Wiersema (1995) Customer Intimacy; Dharmasiri (2007); Rao (1990) Climate",
+      caseProof: "Best Buy (Ch. 3, pp. 55–57: 750+ stores, 90,000+ staff) shifted 100+ HR roles to Accenture HR and renamed hiring 'talent discovery and acquisition.'",
+      challengeEdge: "Near-total outsourcing works smoothly in mature US contract markets, yet strips away local store pulse and makes switching vendors painful later.",
+      radarWarning: "Best Buy sits in the Chapter 1–7 pool—always list 3 outsourcing benefits AND 3 risks, never 100% cheerleading, and advise keeping store-level HR partners in-house."
+    }
   },
   {
     id: "hr-08",
     course: "hrm",
-    type: "concept",
-    tag: "#GETMatch",
-    accent: "emerald",
-    hook: "Matchmaker Rules: Attitude First, 7 Hurdles",
-    bigStat: "24 → 1",
-    visualChapId: "hrm-04",
-    beats: [
-      "Hire for Attitude and I–I culture fit; bad hires cost 5× pay.",
-      "Sketch Dessler's seven hurdles using Ovals, Rectangles, and Yes/No Diamonds.",
-      "Check valid bullseyes, five-to-eight ACs, and probe past-tense 'I' actions."
-    ],
-    examPunchline: "✍️ Protect I–I Fit via Townley's rule, exact flowchart shapes, and 24–48 hour Gen Z replies.",
-    spokenScript: "Hiring works like a matchmaker, because bad hires cost five times salary! Check Task, Personality, and hardest I to I culture fit. Draw Dessler's seven hurdles using Ovals, Rectangles, and Diamonds, hit valid bullseyes, run five-to-eight Assessment Centres, and reply within forty-eight hours!",
-    keyTerms: ["5× pay", "I–I culture fit", "Ovals, Rectangles", "past-tense 'I'"],
+    type: "quiz",
+    tag: "#SOMQuiz",
+    accent: "amber",
+    hook: "Diagnose This Silent Boardroom HR Chief",
+    bigStat: "SOM TEST",
+    explain: "Before trusting a senior HR leader with corporate strategy, check two halves: does the CEO genuinely support HR, and can the HR leader actually read profit statements? Also watch out for a classic competitive-strategy mistake: low-cost companies still demand high product quality.",
+    picture: "Think of winning a seat right beside the CEO at dinner, then freezing silent because you cannot read the restaurant menu's prices.",
+    examPunchline: "Pinpoint Competency Deficit whenever leadership opens the boardroom door yet HR lacks financial fluency—and remember Cost Leaders never sell sloppy goods.",
+    spokenScript: "Pop quiz time! Your CEO welcomes HR onto the executive board and respects performance, yet the HR Director goes silent whenever profit margins or cash flow come up. Which Strategic Orientation quadrant fits, and what happens to quality in a low-cost company? Tap your answer!",
+    keyTerms: ["Competency Deficit", "financial fluency", "high product quality"],
     deepSheet: {
-      scholar: "Townley (1989); Hacker (1998); Dessler (2011); Armstrong (2012)",
-      caseProof: "MAS hired ex-STF Prasan Hettiarachchi for I–I Attitude, while Nestlé's police-cleared guard still robbed a Vietnamese manager.",
-      challengeEdge: "Rigid AI CV filters screen out 'exceptional deviants,' and tight off-center test clusters are reliable yet invalid.",
-      radarWarning: "Stress interviews suit police or grievance roles only (Opatha, 2009); never skip accessibility in Assessment Centres."
-    }
+      scholar: "Dharmasiri (2007) Strategic Orientation Model; Michael Porter Generic Strategies",
+      caseProof: "Just like the Colombo HR chief who sat silent thanking directors for 'letting him learn,' titles cannot hide missing business awareness.",
+      challengeEdge: "Buying outside talent 100% of the time fails too—Alan Kaye's Mattel pendulum swung from 75% outside hiring to 90% internal promotion, starving fresh thinking.",
+      radarWarning: "Remember Porter's exam trap: Cost Leadership firms still maintain HIGH quality built cleanly to specification—never cheap junk!"
+    },
+    question: "A CEO genuinely backs HR and gives the HR Director an executive seat, yet the HR Director cannot read profit statements or speak about market strategy. Which quadrant and rule apply?",
+    options: [
+      "Opportunity Deficit; Cost Leadership firms accept Low Quality.",
+      "Competency Deficit; Cost Leadership still demands High Quality to spec.",
+      "Operational Involvement; apply the grid equally to payroll clerks.",
+      "Strategic Involvement; outsourcing all HR fixes Competency gaps."
+    ],
+    correctIdx: 1,
+    explanation: "High company backing paired with weak personal business skill is Competency Deficit—and in Porter's strategy grid, Cost Leaders still keep Quality high to specification."
   },
   {
     id: "hr-09",
     course: "hrm",
-    type: "case",
-    tag: "#MOLGroup",
-    accent: "teal",
-    hook: "MOL Group: Win Talent Five Years Early",
-    bigStat: "€374k",
-    beats: [
-      "Facing 34,000 aging workers, MOL spent €374,000 on Freshhh and GROWWW.",
-      "Applications jumped 30× with 92% retention and €50,000+ agency savings.",
-      "Add four-rule behavioral interviews because technical games miss ethical I–I fit."
-    ],
-    examPunchline: "✍️ Pair MOL's €374k upstream funnel with past-tense 'I' integrity checks and SME cash caution.",
-    spokenScript: "Case four, M O L Group! Facing thirty-four thousand aging oil workers, M O L spent three hundred seventy-four thousand euros on Freshhh school games five years early. They got thirty times applications, ninety-two percent retention, and fifty thousand saved—yet still need ethics screening!",
-    keyTerms: ["Freshhh", "30×", "92% retention", "behavioral interviews"],
+    type: "concept",
+    tag: "#HiringMatch",
+    accent: "emerald",
+    hook: "Hire Like a Matchmaker: Attitude First",
+    bigStat: "24 → 1",
+    visualChapId: "hrm-04",
+    explain: "Because a bad hire costs up to five times annual pay and paper certificates never reveal character, great hiring works like a careful matchmaker checking three fits: job skills, personality, and company values. Follow Townley's rule—hire for Attitude first, train skills later—using Gary Dessler's seven-step flowchart and tests that accurately predict performance and score consistently.",
+    picture: "Think of seven airport security gates shaped as Ovals, Rectangles, and Yes-No Diamonds—one honest mismatch turns the wrong person back before boarding.",
+    examPunchline: "Screen for Attitude and values fit first, sketch Dessler's 7-step flowchart with proper shapes, and reply to young applicants within 48 hours.",
+    spokenScript: "Hiring works like a careful matchmaker, because one wrong hire costs five times salary! Check job skills, personality, and company values fit first—hire for attitude, train for skill. Sketch Dessler's seven hiring hurdles with exact oval, rectangle, and diamond shapes, and reply within forty-eight hours.",
+    keyTerms: ["five times annual pay", "hire for Attitude", "seven-step flowchart"],
     deepSheet: {
-      scholar: "Recruiting Yield Pyramid; Triple Fits; 4 Behavioral Interview Rules",
-      caseProof: "MOL Group (Ch. 4, pp. 84–85) spent €14/pupil across 900 school teams and 60 nations, promoting 25% within 4 years.",
-      challengeEdge: "Multi-year pipelines bleed SME cash upfront, fail to screen ethical character, and leave grads exposed to competitor poaching.",
-      radarWarning: "Always quote MOL's exact numbers (€374k, 30× apps, 92% retention, €50k+ saved) before adding the I–I critique."
+      scholar: "Townley (1989); Hacker (1998); Gary Dessler (2011); Michael Armstrong (2012)",
+      caseProof: "MAS Holdings hired ex-commando Prasan Hettiarachchi despite missing paper credentials because his attitude shone, while Nestlé's police-cleared guard still robbed a manager.",
+      challengeEdge: "Rigid AI resume filters screen out talented misfits, and a test that gives consistent scores off-center is reliable yet completely invalid.",
+      radarWarning: "Keep Assessment Centres (realistic work-sample test days) at 5–8 people in accessible venues, use stress interviews only for police or grievance roles (Opatha, 2009), and answer young applicants in 24–48 hours."
     }
   },
   {
     id: "hr-10",
     course: "hrm",
-    type: "quiz",
-    tag: "#HiringPeeves",
-    accent: "cobalt",
-    hook: "Candidate Says 'We Fixed It'—Now What?",
-    bigStat: "HIDE HAND",
-    beats: [
-      "Flashy Mark bragged smoothly then blamed Finance; quiet Kate fixed crashes.",
-      "Never read CVs inside rooms, parrot clichés, or say 'overqualified.'",
-      "Break 'we' into 'I', hide hints, and tough out awkward silences."
-    ],
-    examPunchline: "✍️ Replace hypothetical 'what would you do?' questions with past-tense 'I' behavioral probing.",
-    spokenScript: "Interview trap time! A smooth candidate boasts, we saved the launch under pressure. Remember Prof's pet peeves: never read resumes inside the room, never label anyone overqualified, ask what I did—and hold that awkward silence!",
-    keyTerms: ["'I'", "awkward silences", "past-tense 'I'"],
+    type: "case",
+    tag: "#Case4MOL",
+    accent: "teal",
+    hook: "MOL Group: Win Talent Five Years Early",
+    bigStat: "€374k",
+    explain: "Facing 34,000 aging oil-and-gas workers and scarce engineering graduates, MOL Group spent 374,000 euros launching high-school and university science contests five years before hiring. That widened the top of their hiring funnel—bringing 30 times more applicants, 92% retention, and over 50,000 euros in saved agency fees.",
+    picture: "Think of planting a wide orchard five years before harvest instead of fighting rivals at an empty fruit market on opening morning.",
+    examPunchline: "Quote MOL Group's exact results (374k euros, 30x applicants, 92% stay), then add behavioral interviews because science games miss ethical fit.",
+    spokenScript: "Case four, M O L Group. Facing thirty-four thousand aging workers, M O L spent three hundred seventy-four thousand euros running school science games five years ahead of hiring. Applications jumped thirty times with ninety-two percent retention—yet technical games still miss personal honesty and strain small budgets.",
+    keyTerms: ["374,000 euros", "30 times", "92% retention"],
     deepSheet: {
-      scholar: "4 Behavioral Interview Rules; Kandula's 13 Interview Errors; Opatha (2009)",
-      caseProof: "Probing past 'I' ownership exposed flashy Mark Wallingford's excuses versus Kate Gardner's calm crash recovery.",
-      challengeEdge: "Even structured behavioral interviews fail when rushed managers rescue nervous silences or drop leading hints.",
-      radarWarning: "Prof. Dharmasiri hates CV-reading in interview rooms, parrot clichés, 'overqualified' labels, and abusive stress stunts."
-    },
-    question: "A candidate says, 'We rescued the broken launch under huge pressure.' Which move obeys all four Behavioral Interviewing Rules?",
-    options: [
-      "Ask, 'So do you enjoy working under tight deadlines in general?'",
-      "Stage a loud mock confrontation to test stress tolerance.",
-      "Ask, 'What exact step did YOU personally take, and how did others react?'—then sit quietly.",
-      "Read their CV line-by-line inside the room and label them 'overqualified.'"
-    ],
-    correctIdx: 2,
-    explanation: "Rule 2 probes specific past-tense 'I' actions instead of 'we', Rule 3 hides leading clues, and Rule 4 waits silently so vague talkers cannot coast."
+      scholar: "Recruiting Yield Pyramid; Triple Fits; 4 Behavioral Interviewing Rules",
+      caseProof: "MOL Group (Ch. 4, pp. 84–85) spent just €14 per pupil across 900 school teams and 60 nations, promoting 25% of recruits within 4 years.",
+      challengeEdge: "Multi-year talent games burn cash small companies lack, leave ethics untested, and leave freshly trained grads exposed to rival poaching.",
+      radarWarning: "MOL Group is a confirmed past exam case—always quote €374k, 30× applications, 92% retention, and €50k+ savings, then recommend 4-rule behavioral screening."
+    }
   },
   {
     id: "hr-11",
     course: "hrm",
-    type: "concept",
-    tag: "#Kirkpatrick",
-    accent: "amber",
-    hook: "Water the Chinese Bamboo, Not Buffets",
-    bigStat: "4 LEVELS",
-    visualChapId: "hrm-05",
-    beats: [
-      "Run Org, Task, and Person TNA before blending 70-20-10 and Table 5.1.",
-      "Kirkpatrick climbs Feel (L1), Know (L2), Do (L3), and Get ROTI (L4).",
-      "Target budgets via Charan's 9-Box; escalate personal crises to trained pros."
-    ],
-    examPunchline: "✍️ Verify Level 3 on-job Do and Phillips controls rather than stopping at Level 1.",
-    spokenScript: "Real training grows like Chinese bamboo—quiet roots before shooting eighty feet! Run three-level T N A, blend seventy-twenty-ten learning, and climb Kirkpatrick: Feel, Know, Do, Get R O T I. Target Charan's nine-box stars, and escalate personal crises to Sumithrayo pros!",
-    keyTerms: ["TNA", "70-20-10", "Level 3", "9-Box"],
+    type: "quiz",
+    tag: "#InterviewQuiz",
+    accent: "cobalt",
+    hook: "Candidate Says We Saved It—Now What",
+    bigStat: "ASK 'I'",
+    explain: "Smooth talkers hide behind 'we' in interviews—like flashy Mark Wallingford, who dazzled interviewers then blamed Finance when his launch ran six weeks late. Great interviewers follow four behavioral rules: target deal breakers, probe past-tense 'I' actions, hide leading hints, and wait silently instead of rescuing vague pauses.",
+    picture: "Think of a calm detective letting the silence stretch across the table until a vague storyteller admits who actually wrote the code.",
+    examPunchline: "Replace vague 'what would you do?' questions with specific past-tense 'I' probing while hiding clues and holding uncomfortable silences.",
+    spokenScript: "Interview quiz! A smooth applicant boasts, we turned that failing launch around under huge pressure. Remember Prof's pet peeves: never read resumes inside the room, never call anyone overqualified, ask what I personally did in the past, hide your preferred answer, and wait through the silence!",
+    keyTerms: ["past-tense 'I'", "hide leading hints", "wait silently"],
     deepSheet: {
-      scholar: "Donald Kirkpatrick (1987); Jack Phillips; Charan et al. (2011) 9-Box",
-      caseProof: "AIA delivered 17 IT automations with zero layoffs and grew 5 of 6 internal directors; Deepal trained on SriLankan's A320 simulator.",
-      challengeEdge: "AIA's zero-layoff reskilling relied on non-union agility that rigid state-owned enterprises cannot easily copy.",
-      radarWarning: "Say 'sessions' (never 'lectures'), use SMART action verbs, and separate Training (DO) from Development (BE)."
-    }
+      scholar: "4 Behavioral Interview Rules; Kandula's 13 Errors; Opatha (2009)",
+      caseProof: "Probing specific past 'I' actions exposed Mark Wallingford's blame-shifting while revealing plain-CV Kate Gardner's calm crisis ownership.",
+      challengeEdge: "Even structured interview rubrics collapse when impatient managers rescue awkward pauses or signal what answer earns points.",
+      radarWarning: "Prof's interview pet peeves: NEVER read CVs during the talk, never use cliché 'what is your weakness?' questions, never say 'overqualified,' and never stage abusive stunts."
+    },
+    question: "A polished candidate boasts, 'We saved the failing software launch under intense pressure.' Which interviewer move obeys all four Behavioral Interviewing Rules?",
+    options: [
+      "Ask, 'So do you generally enjoy working under tight deadlines?'",
+      "Stage a loud mock argument to test how fast they panic.",
+      "Ask, 'What exact step did YOU personally take first, and how did Finance react?'—then sit quietly.",
+      "Read their resume line-by-line during the talk and label them 'overqualified.'"
+    ],
+    correctIdx: 2,
+    explanation: "Probing past 'I' actions breaks up vague 'we' credit-stealing, avoiding hints hides your hand, and sitting calmly through silence forces genuine evidence."
   },
   {
     id: "hr-12",
     course: "hrm",
-    type: "trap",
-    tag: "#SmileTrap",
-    accent: "crimson",
-    hook: "95% Smile Sheets Are Academic Fraud!",
-    bigStat: "L1 ≠ L4",
-    beats: [
-      "Five-star hotel buffets and Vevey winter jackets inflate happy Level 1 scores.",
-      "Sneaky trainers save their best jokes for 4:45 PM before handing forms.",
-      "Seasonal holiday sales jumps break ceteris paribus unless Phillips controls isolate impact."
-    ],
-    examPunchline: "✍️ Warn markers explicitly that Level 1 Reaction measures Feel, never training effectiveness.",
-    spokenScript: "Mandatory model trap! Ninety percent of firms stop at smile sheets and claim ninety-five percent effectiveness. Free jackets in Vevey and jokes at four forty-five buy happy faces, never behavior change! Warn markers: Level one is Feel—only Level three and Phillips controls prove impact!",
-    keyTerms: ["Level 1", "ceteris paribus", "Reaction", "effectiveness"],
+    type: "concept",
+    tag: "#Kirkpatrick",
+    accent: "amber",
+    hook: "Water the Bamboo: Kirkpatrick's 4 Levels",
+    bigStat: "4 LEVELS",
+    visualChapId: "hrm-05",
+    explain: "Real learning grows like Chinese bamboo—quiet underground roots for years before shooting skyward. Start by checking company, task, and person skill gaps, blend 70% live stretch jobs with 20% coaching and 10% classes, and evaluate across Donald Kirkpatrick's four levels: how trainees Felt, what they now Know, what they actually Do at work, and whether business profits Improved.",
+    picture: "Think of watching a cooking show, passing a recipe quiz, actually cooking dinner at home, and checking whether takeout bills dropped next month.",
+    examPunchline: "Anchor every training plan in a three-level needs check first, then climb all four Kirkpatrick levels cleanly to real job behavior and return.",
+    spokenScript: "Real training works like Chinese bamboo—building quiet roots before shooting skyward. Check company, task, and person skill gaps first, then climb Donald Kirkpatrick's four levels: how trainees felt, what they learned, what they actually do back at work, and real business return.",
+    keyTerms: ["skill gaps", "Kirkpatrick's four levels", "Do at work"],
     deepSheet: {
-      scholar: "Kirkpatrick (1987) Level 1–4; Jack Phillips ROI Control Groups",
-      caseProof: "Nestlé Vevey (LKR 500k/wk) crushed Colombo on L1 purely from free winter gear and shopping, proving zero job transfer.",
-      challengeEdge: "Local power distance makes staff tick polite 'all good' scores, while New Year demand spikes fake Level 4 sales gains.",
-      radarWarning: "NEVER write that Level 1 Reaction or smile sheets measure training effectiveness—automatic mark killer!"
-    },
-    wrongLine: "A 95% Level 1 smile sheet plus January revenue growth proves the workshop was effective.",
-    rightLine: "Level 1 only shows Feel; effectiveness needs Level 3 transfer plus Phillips ceteris paribus controls."
+      scholar: "Donald Kirkpatrick (1987); Jack Phillips; Charan et al. (2011) 9-Box Matrix",
+      caseProof: "AIA Insurance protected 30 learning hours yearly to go from #4 to #1, running 17 IT automations with zero layoffs and growing 5 of 6 directors inside.",
+      challengeEdge: "AIA's zero-layoff reskilling worked smoothly in a non-union office, whereas rigid state organizations cannot easily copy that flexibility.",
+      radarWarning: "MANDATORY MODEL: Always say 'sessions' (never 'lectures'), separate Training (do today's job) from Development (become a leader), and send personal crises to trained pros like Sumithrayo."
+    }
   },
   {
     id: "hr-13",
     course: "hrm",
-    type: "case",
-    tag: "#MercuryHotel",
-    accent: "cobalt",
-    hook: "Mercury Hotel: Fixing 35% Staff Churn",
-    bigStat: "35%→25%",
-    beats: [
-      "A 300-room UK hotel with one-third casuals sits at 35% churn.",
-      "Missing Realistic Job Previews shock newbies; long classes waste casual ROI.",
-      "Pair honest RJP previews with 20-minute modular JIT cards and skill pay."
-    ],
-    examPunchline: "✍️ Cure Mercury's 35% churn by linking RJP previews (GET) to 20-minute JIT training (GROW).",
-    spokenScript: "Case five, The Mercury Hotel! Three hundred rooms, one-third casuals, and thirty-five percent turnover despite a general manager forum. Long classes waste cash on casuals and live errors upset guests—so pair honest R J P previews with twenty-minute J I T cards!",
-    keyTerms: ["35% churn", "RJP", "20-minute", "JIT"],
+    type: "trap",
+    tag: "#SmileSheetTrap",
+    accent: "crimson",
+    hook: "Why 95% Smile Sheets Fool Everyone",
+    bigStat: "FEEL ≠ ROI",
+    explain: "Too many companies skip gap checks, book five-star hotel buffets, hand out 95% happy feedback forms, and declare the training a success. Happy end-of-day forms only prove trainees enjoyed the food, jokes, or free winter jackets—and December holiday sales jumps do not prove training caused the profit.",
+    picture: "Think of cheering at a flashy restaurant buffet and giving five stars on the card, then walking home and cooking the exact same burnt rice.",
+    examPunchline: "Warn examiners explicitly that Level 1 happy forms measure enjoyment—never effectiveness—and demand on-the-job checks plus control groups.",
+    spokenScript: "Massive exam warning! Ninety percent of companies stop at happy feedback forms and boast ninety-five percent effectiveness. Free hotel buffets and end-of-day jokes buy smiling faces, never changed work habits! Warn markers that Level One only measures feeling—real proof takes on-the-job checks and control groups.",
+    keyTerms: ["enjoyment", "on-the-job checks", "control groups"],
     deepSheet: {
-      scholar: "Kirkpatrick Level 3; Table 5.1 JIT (GROW) + Realistic Job Previews (GET)",
-      caseProof: "The Mercury Hotel (Ch. 5, pp. 118–120) avoids temp agencies via cross-training yet misses its 25% turnover goal.",
-      challengeEdge: "Listening forums fail when late-night hospitality shock hits rookies and casual shifts undercut consistent four-star standards.",
-      radarWarning: "Remember the live 'cashier/front-desk OJT trap': never train raw rookies directly on paying four-star guests."
-    }
+      scholar: "Kirkpatrick (1987); Jack Phillips (Ceteris Paribus Control Groups)",
+      caseProof: "Nestlé's overseas Vevey trip beat Colombo on smile sheets purely thanks to winter jackets and shopping—with zero proof of changed factory habits.",
+      challengeEdge: "Polite Asian respect biases smile sheets upward, while seasonal New Year demand spikes break 'all else equal' and fake training revenue wins.",
+      radarWarning: "NEVER write that Level 1 Reaction or smile sheets measure training effectiveness—Prof. Dharmasiri marks that wrong immediately!"
+    },
+    wrongLine: "A 95% positive Level 1 feedback score plus a 20% January sales rise proves the workshop was effective.",
+    rightLine: "Level 1 only shows how trainees felt; effectiveness needs Level 3 job-behavior checks plus control groups isolating seasonal spikes.",
+    whyItWorks: "Markers love seeing you spot both inflated smile-sheet bias and seasonal swings that fake training return on investment."
   },
   {
     id: "hr-14",
     course: "hrm",
-    type: "concept",
-    tag: "#LepakSnell",
-    accent: "violet",
-    hook: "Pay Peanuts, Get Monkeys: Rewards 2×2",
-    bigStat: "L&S 2×2",
-    visualChapId: "hrm-06",
-    beats: [
-      "Always route Business Strategy through HR Strategy before picking Reward Strategy.",
-      "Sort roles across Value × Uniqueness: Develop, Acquire, Contract, or Alliance.",
-      "Pair copied Cash with VOI2C2E care, non-consolidated bonuses, Equity, and E×I×V."
-    ],
-    examPunchline: "✍️ Insert HR Strategy before Reward Strategy and blend Cash with sticky VOI2C2E care.",
-    spokenScript: "Pay peanuts, get monkeys! Fix the textbook's missing link: Business Strategy flows through H R Strategy into Reward Strategy. Sort roles across Lepak and Snell's four boxes, then pair cash with sticky V O I two C two E care, protecting Adams Equity!",
-    keyTerms: ["HR Strategy", "Value × Uniqueness", "VOI2C2E", "Equity"],
+    type: "case",
+    tag: "#Case5Mercury",
+    accent: "cobalt",
+    hook: "Mercury Hotel: Curing 35% Staff Turnover",
+    bigStat: "35%→25%",
+    explain: "A 300-room four-star UK hotel with 200 staff—one-third casual students—cross-trains teams and listens in manager forums, yet turnover sits at 35% instead of 25%. Long workshops waste money on part-timers while raw beginners upset guests, so the cure is honest job previews before hiring plus 20-minute step-by-step training cards.",
+    picture: "Think of handing a busy weekend waiter a pocket checklist card in twenty minutes instead of locking them in a three-day hotel lecture hall.",
+    examPunchline: "Fix Mercury Hotel's 35% churn by pairing honest job previews upfront with 20-minute modular job cards and skill-step pay.",
+    spokenScript: "Case five, The Mercury Hotel. A three-hundred-room four-star hotel faces thirty-five percent turnover, especially among casual student staff. Long classes waste cash on short-timers, while learning live on paying guests hurts service. Fix both with honest job previews upfront and twenty-minute step cards.",
+    keyTerms: ["35%", "honest job previews", "20-minute"],
     deepSheet: {
-      scholar: "Lepak & Snell (1999); Armstrong (2009); Stacy Adams; Vroom",
-      caseProof: "Unilever Grandpass traded a slice of a 9–10% machine gain for a Staggered Meal Break Allowance, ending tea-break gridlock overnight.",
-      challengeEdge: "Automatic service-related increments breed inertia and can price loyal staff out, as happened to a Middle East SL accountant.",
-      radarWarning: "Memorize the missing link (Business → HR → Reward) and know ZERO payroll math calculations are tested."
+      scholar: "Kirkpatrick Level 3 Transfer; Table 5.1 Just-in-Time Training + Realistic Job Previews",
+      caseProof: "The Mercury Hotel (Ch. 5, pp. 118–120) avoids temp agencies yet misses its 25% turnover goal because late-shift reality shocks new recruits.",
+      challengeEdge: "General Manager listening forums cannot fix unrealistic shift expectations or inconsistent weekend guest service from under-trained casuals.",
+      radarWarning: "Remember the live front-desk trap: never train raw beginners directly on paying four-star guests without modular practice first."
     }
   },
   {
     id: "hr-15",
     course: "hrm",
-    type: "case",
-    tag: "#TheFitFab",
-    accent: "emerald",
-    hook: "The Fit Fab: Four Roles, Zero Sharks",
-    bigStat: "4 ROLES",
-    beats: [
-      "Put Q4 Physio on hourly coaching pay—never unethical equipment commissions.",
-      "Grow Q1 Sports Expert with contribution pay; buy Q2 Manager with equity.",
-      "Reward Sales with skill-step raises plus team bonus, beating discounter pay."
-    ],
-    examPunchline: "✍️ Map all four Fit Fab roles across Lepak & Snell with Cash plus VOI2C2E care.",
-    spokenScript: "High-alert Case six, The Fit Fab! Founder Sera opens seven-day mall fitness stores with a one-to-two-year pre-profit runway. Never copy discounter pay or give the Q four Physio sales commissions! Map all four roles on Lepak and Snell, using skill raises and team bonuses!",
-    keyTerms: ["Q4 Physio", "Q1 Sports Expert", "skill-step", "four Fit Fab roles"],
+    type: "concept",
+    tag: "#LepakSnell",
+    accent: "violet",
+    hook: "Four Pay Buckets & The Missing Bridge",
+    bigStat: "4 BOXES",
+    visualChapId: "hrm-06",
+    explain: "First fix a missing step in the textbook: Business Strategy must flow through HR Strategy before shaping Reward Strategy. Then sort jobs by Strategic Value and Uniqueness across Lepak and Snell's four boxes—growing rare core stars, buying market pros, contracting routine work, and partnering hourly with outside experts—pairing cash with non-cash care.",
+    picture: "Think of paying a team captain, a league striker, a stadium cleaner, and a visiting heart doctor using four smart contracts—not one clumsy paycheck.",
+    examPunchline: "Put HR Strategy between Business and Reward Strategy, sort roles into Lepak and Snell's four quadrants, and mix cash with non-cash growth care.",
+    spokenScript: "Pay peanuts and you get monkeys! First fix the textbook's missing link: Business Strategy must pass through HR Strategy before Reward Strategy. Then sort jobs by value and rarity across Lepak and Snell's four buckets, pairing fair cash with sticky growth and praise competitors cannot copy.",
+    keyTerms: ["HR Strategy", "Lepak and Snell", "four boxes"],
     deepSheet: {
-      scholar: "Lepak & Snell (1999) 4-Role Fit Fab Rubric; Armstrong Total Reward",
-      caseProof: "The Fit Fab Ltd. (Ch. 6, pp. 137–139): Q4 Physio, Q1 B.Sc. Sports Expert, Q2 B.Com Store Manager, and Q2→Q1 Sales Staff.",
-      challengeEdge: "Pure individual PRP creates pushy shark selling, while startup cash burns fast against rigid Wages Boards or 10× Gulf poaching.",
-      radarWarning: "Session 6 rubric requires ALL 3 steps: list ALL 4 roles, place in Lepak & Snell 2×2, prescribe Transactional + Relational pay."
+      scholar: "Lepak & Snell (1999); Michael Armstrong (2009); Stacy Adams; Victor Vroom",
+      caseProof: "Unilever Grandpass shared a slice of a 9–10% machine gain as a Staggered Meal Break Allowance, ending tea-break factory stoppages overnight.",
+      challengeEdge: "Automatic years-of-service pay raises make loyal workers too expensive over time and trap promoted supervisors below unionized peers.",
+      radarWarning: "Honor Adams' Equity (fairness ≠ identical pay), protect pension bases with non-consolidated awards, and skip all payroll arithmetic math!"
     }
   },
   {
     id: "hr-16",
     course: "hrm",
-    type: "quiz",
-    tag: "#RewardQuiz",
-    accent: "teal",
-    hook: "Spot the Missing Link & Math Exclusion!",
-    bigStat: "NO MATH",
-    beats: [
-      "Business Strategy cannot jump straight into Reward Strategy without HR Strategy.",
-      "Plateaued loyalists near band ceilings need non-consolidated awards to protect EPF.",
-      "The exam tests strategic pay logic, never arithmetic OT or EPF math."
-    ],
-    examPunchline: "✍️ Put HR Strategy between Business and Reward, and protect EPF via non-consolidated pay.",
-    spokenScript: "Reward trap quiz! Prof Dharmasiri spotted a missing box on the original textbook slide, and he ruled out one big study waste in Session seven. Which step sits before Reward Strategy, and what pay topic can you safely skip?",
-    keyTerms: ["HR Strategy", "non-consolidated", "strategic pay"],
+    type: "case",
+    tag: "#Case6FitFab",
+    accent: "emerald",
+    hook: "The Fit Fab: Four Roles, Zero Sharks",
+    bigStat: "4 ROLES",
+    explain: "Founder Sera opens seven-day mall fitness stores offering free tailored advice, yet faces two pre-profit years and is tempted to copy discount-store wages. Copying cheap retail pay or paying individual sales commissions ruins her caring brand—especially if the Physiotherapist gets paid to push gym machines.",
+    picture: "Think of a doctor earning a bonus every time you buy expensive pills—patients stop trusting their health advice overnight.",
+    examPunchline: "Map all four Fit Fab roles on Lepak and Snell: hourly coaching pay for the Physio, never commissions, plus skill raises and team bonuses for sales.",
+    spokenScript: "High-alert Case six, The Fit Fab! Founder Sera opens seven-day mall fitness stores offering free expert help, with two pre-profit years ahead. Never copy discount wages or pay the physiotherapist sales commissions! Map all four roles on Lepak and Snell using skill raises and team bonuses.",
+    keyTerms: ["four Fit Fab roles", "Lepak and Snell", "hourly coaching pay"],
     deepSheet: {
-      scholar: "Armstrong (2009); Point-Factor & Hay Classification; Session 7 Exclusion",
-      caseProof: "Five MNCs including Nestlé, Unilever, and BAT pooled a joint Hay India survey, while Nestlé capped top-to-bottom pay gaps near 40%.",
-      challengeEdge: "Pure Competency pay risks paying for unused qualifications, while service-related pay traps union supervisors below unionized peers.",
-      radarWarning: "EXPLICIT EXCLUSION (Session 7 `[00:16:35]`): Zero payroll or compensation arithmetic math will be tested!"
-    },
-    question: "Which statement captures both Prof. Dharmasiri's Reward Chain fix and his Session 7 exam exclusion?",
-    options: [
-      "Business Strategy flows straight to Reward Strategy; memorize EPF and OT math formulas.",
-      "Insert HR Strategy between Business and Reward Strategy; skip payroll math calculations.",
-      "Always pay Q4 specialists pure sales commissions; memorize Wages Board tables.",
-      "Use Point-Factor math calculations instead of Stacy Adams Equity."
-    ],
-    correctIdx: 1,
-    explanation: "Business Strategy must flow through HR Strategy before Reward Strategy (`[00:43:16]`), and payroll arithmetic calculations are explicitly excluded (`[00:16:35]`)."
+      scholar: "Lepak & Snell (1999) 4-Role Rubric; Armstrong Total Reward (Transactional + Relational)",
+      caseProof: "Fit Fab (Ch. 6, pp. 137–139): Physiotherapist (Alliance), Sports Expert (Internal Dev), Store Manager (Acquire + deferred equity), Sales Staff (Acquire → Dev).",
+      challengeEdge: "Individual commissions turn friendly advisors into pushy sharks, while startup cash burns fast against rigid Wages Boards and overseas pay gaps.",
+      radarWarning: "Session 6 rubric requires ALL 3 steps: list all 4 roles, place each in Lepak & Snell's 2×2 with reasons, and combine cash with relational care."
+    }
   },
   {
     id: "hr-17",
     course: "hrm",
     type: "concept",
-    tag: "#12SFramework",
+    tag: "#12STrain",
     accent: "amber",
-    hook: "12S Engagement: Pick ONE Driver, Move Right",
-    bigStat: "12S LAW",
+    hook: "12S Engagement: Pick ONE Driver Only",
+    bigStat: "1 DRIVER",
     visualChapId: "hrm-07",
-    beats: [
-      "Engagement unites Head, Heart, and Hands—yet 64% of global workers sleepwalk.",
-      "Pick ONE priority 12S driver, then trace Say, Stay, and Strive separately.",
-      "Drive four BSC wins via Ten Cs, Q12 basics, and Clay Lamp ethics."
-    ],
-    examPunchline: "✍️ Obey the 12S Single-Driver Law and trace Say, Stay, Strive into four BSC wins.",
-    spokenScript: "Mandatory model alert! Sixty-four percent of workers sleepwalk globally. On Dharmasiri's twelve S framework, pick ONE priority driver—never all five! Trace Say, Stay, and Strive separately into all four B S C wins, fixing Q twelve basics before mission slogans!",
-    keyTerms: ["Head, Heart, and Hands", "ONE priority 12S", "Say, Stay, and Strive", "four BSC wins"],
+    explain: "True engagement unites Head, Heart, and Hands—like off-duty Sirasa TV staff running into studio flames without overtime to save master tapes. Prof. Dharmasiri's 12S train moves left to right: pick ONE top Driver out of five (like Supportive Leadership), trace how it lifts Say, Stay, and Strive separately, and link each to four Balanced Scorecard wins.",
+    picture: "Think of one strong locomotive pulling three separate passenger coaches—Say, Stay, and Strive—straight into four big profit and customer stations.",
+    examPunchline: "Obey the Single-Driver Law: choose ONE top 12S driver, trace Say, Stay, and Strive individually, and wire each to four Balanced Scorecard outcomes.",
+    spokenScript: "Mandatory model alert! Sixty-four percent of global workers sleepwalk. On Dharmasiri's twelve S framework, pick ONE priority driver—never blame all five! Show how that single driver lifts Say, Stay, and Strive separately, feeding people, process, customer, and financial wins after fixing basic work tools.",
+    keyTerms: ["ONE top Driver", "Say, Stay, and Strive", "Balanced Scorecard"],
     deepSheet: {
-      scholar: "Dharmasiri 12S (PIM n=10,412); Macey & Schneider (2008); Seijts & Crim (2006)",
-      caseProof: "Sirasa/MBC off-duty staff rushed into Sunday flames without OT (Strive); PIM found SL Apparel at 40% and IT/BPO at 31%.",
-      challengeEdge: "Over-engagement without Q1–Q2 tools sparks Sakam Karma greed and Lewis & Cooper (2005) work-family burnout.",
-      radarWarning: "Fix Federman's Q1–Q2 baseline tools before launching Q12 slogans; pick ONE sharpest Ten C lever too."
+      scholar: "Dharmasiri 12S (PIM n=10,412); Macey & Schneider (2008); Seijts & Crim (2006) Ten Cs",
+      caseProof: "PIM's local baseline showed Apparel engagement at 40% and IT/BPO at 31%, while Katunayake's transparent half-pay deal kept 100% of 150 workers loyal.",
+      challengeEdge: "Over-hyped engagement without working daily tools sparks greedy rivalry ('Sakam Karma') and work-family burnout (Lewis & Cooper, 2005).",
+      radarWarning: "Fix Federman's basic tools and clarity before preaching Gallup slogans, pick ONE sharpest habit from Seijts & Crim's Ten Cs, and remember Clay Lamp ethics (Values → Value)."
     }
   },
   {
@@ -434,45 +376,39 @@ window.REELS_HRM = [
     type: "lab",
     tag: "#12SLab",
     accent: "emerald",
-    hook: "Play Lab: Build the 12S Train Now!",
+    hook: "Play Lab: Build the 12S Train Now",
     bigStat: "🧪 12S",
     labId: "12s",
-    beats: [
-      "Lock ONE priority driver engine first—never try pulling five broken cars.",
-      "Connect Say, Stay, and Strive separately as three distinct passenger coaches.",
-      "Check all four Balanced Scorecard profit, customer, process, and skill tanks."
-    ],
-    examPunchline: "✍️ Draw the 12S train left-to-right: 1 Driver → 3 Results → 4 BSC Outcomes.",
-    spokenScript: "Time to build! Open the interactive twelve S Chain Lab right here. Pick one single priority driver—like Supportive Leadership—link Say, Stay, and Strive separately, and watch all four Balanced Scorecard outcomes light up cleanly from left to right!",
-    keyTerms: ["ONE priority driver", "Say, Stay, and Strive", "Balanced Scorecard"],
+    explain: "Practice Dharmasiri's left-to-right 12S chain interactively right here before the exam hall. Lock ONE single Driver first—such as Supportive Leadership or Significance—connect Say, Stay, and Strive as three separate coaches, and check how they deliver all four Balanced Scorecard wins.",
+    picture: "Think of assembling a model train set where clicking the right front engine sends power cleanly through three cars into four victory stations.",
+    examPunchline: "Draw the 12S chain strictly left-to-right on paper: 1 Priority Driver → Say, Stay, and Strive separately → 4 Balanced Scorecard outcomes.",
+    spokenScript: "Hands-on practice time! Open the interactive twelve S train builder right below. Pick one single priority driver, click Say, Stay, and Strive one by one, and watch all four Balanced Scorecard wins light up cleanly from left to right. Never pull backwards!",
+    keyTerms: ["left-to-right", "Say, Stay, and Strive", "1 Priority Driver"],
     deepSheet: {
       scholar: "Dharmasiri 12S Framework; Kaplan & Norton Balanced Scorecard",
-      caseProof: "Molson Coors cut safety incident costs from $392 to $63 ($1.72M saved) and Marriott lifted margins 9% via engaged teams.",
-      challengeEdge: "Gen Z rejects 3-year Stay locks, while gossip around Q10 'best friend' ties can backfire unless values stay ethical.",
-      radarWarning: "Never loop 12S arrows backwards or lump Say, Stay, and Strive into a single bullet point."
+      caseProof: "Molson Coors cut safety incident costs from $392 to $63 ($1.72M saved), and Marriott lifted profit margins 9% via engaged teams.",
+      challengeEdge: "Gen Z staff refuse old three-year Stay locks, and workplace gossip around 'best friend at work' ties can backfire without ethical values.",
+      radarWarning: "Never lump Say, Stay, and Strive into a single fuzzy sentence or claim all five drivers broke equally."
     }
   },
   {
     id: "hr-19",
     course: "hrm",
     type: "case",
-    tag: "#XeroxCase",
+    tag: "#Case7Xerox",
     accent: "cobalt",
-    hook: "Xerox: How Mulcahy Saved a $17B Wreck",
+    hook: "Xerox: Honest Leadership Saved $17B",
     bigStat: "$17B",
-    beats: [
-      "Facing $17B debt and an SEC probe, Anne Mulcahy launched 'eXpress yourself.'",
-      "She let near-retirees stay unpaid one year to save their pensions.",
-      "That Supportive Leadership revived Say, Stay, and Strive across four BSC wins."
-    ],
-    examPunchline: "✍️ Trace Xerox's Supportive Leadership and Credibility through Say, Stay, Strive into 4 BSC wins.",
-    spokenScript: "Case seven, Xerox in Transition! Under seventeen billion dollars debt and an S E C probe, C E O Anne Mulcahy protected veteran pensions with an unpaid bridge and listened candidly. That Supportive Leadership restored Say, Stay, Strive—watch out for three-bench burnout!",
-    keyTerms: ["$17B debt", "Anne Mulcahy", "Supportive Leadership", "Say, Stay, Strive"],
+    explain: "Drowning under 17 billion dollars in debt and an SEC investigation in 2000, Xerox CEO Anne Mulcahy restored Supportive Leadership through candid 'eXpress yourself' surveys and a one-year unpaid bridge saving veterans' pensions. That single leadership shift revived advocacy, loyalty, and extra effort across all four business outcomes.",
+    picture: "Think of a ship captain standing honestly on deck during a storm and protecting older crew pensions—suddenly the whole crew fights to save the ship.",
+    examPunchline: "Trace Xerox through ONE 12S driver (Supportive Leadership), separate Say, Stay, and Strive, then warn against burnout inside three-person succession races.",
+    spokenScript: "Case seven, Xerox in Transition. Under seventeen billion dollars debt, CEO Anne Mulcahy repaired Supportive Leadership by listening honestly and protecting veteran pensions with a one-year unpaid bridge. That revived Say, Stay, and Strive—just watch out for burnout inside fierce three-candidate succession races.",
+    keyTerms: ["17 billion dollars", "Supportive Leadership", "three-person succession"],
     deepSheet: {
-      scholar: "Dharmasiri 12S Framework; Seijts & Crim (2006) Ten Cs; Chakraborty (2006)",
-      caseProof: "Xerox (Ch. 7, pp. 178–180) paired annual attitude surveys and a 2-month MDP with a 3-candidate succession bench.",
-      challengeEdge: "Fierce 3-candidate succession races spark Sakam Karma peer rivalry and Lewis & Cooper work-family exhaustion unless balanced.",
-      radarWarning: "Xerox is explicitly confirmed in the Ch. 1–7 exam pool—use ONE 12S driver, never all five."
+      scholar: "Dharmasiri 12S Framework; Seijts & Crim (2006) Credibility & Connect; Chakraborty (2006)",
+      caseProof: "Xerox (Ch. 7, pp. 178–180) ran annual attitude surveys, a 2-month management academy, and a 3-candidate succession bench for every post.",
+      challengeEdge: "Intense 3-candidate succession races breed anxious rivalry ('Sakam Karma') and work-family exhaustion unless paired with team rewards.",
+      radarWarning: "Xerox is confirmed inside the Chapter 1–7 exam case pool—strictly obey the 12S Single-Driver Law here!"
     }
   },
   {
@@ -481,24 +417,22 @@ window.REELS_HRM = [
     type: "trap",
     tag: "#BadGlueTrap",
     accent: "crimson",
-    hook: "Staying on Payroll Is Not Engagement!",
+    hook: "Staying for a Loan Is Not Engagement",
     bigStat: "BAD GLUE",
-    beats: [
-      "Subsidized five-year housing loans trap miserable workers in high Stay, zero Strive.",
-      "Claiming all five 12S drivers failed equally signals weak analytical focus.",
-      "Buddhist non-attachment reframes Western 'attachment' locally into healthy association."
-    ],
-    examPunchline: "✍️ Expose loan-trapped 'bad glue' and commit strictly to ONE priority 12S engagement driver.",
-    spokenScript: "Engagement trap alert! A banker with a five-year housing loan who ignores emails after five P M isn't engaged—that's bad glue! High Stay with zero Say or Strive! And never claim all five twelve S drivers broke equally—pick ONE priority driver!",
-    keyTerms: ["bad glue", "Stay", "Strive", "ONE priority 12S"],
+    explain: "Average students point to low resignation rates—like bankers locked in by five-year housing loans—as proof of deep employee engagement. In reality, financial handcuffs create 'bad glue' where staff Stay physically on payroll while giving zero advocacy and zero voluntary effort.",
+    picture: "Think of a miserable passenger stuck on a train only because the ticket is non-refundable—sitting quietly is not cheering for the driver.",
+    examPunchline: "Expose housing-loan 'bad glue' (high Stay, zero Strive) and commit strictly to ONE priority 12S driver instead of blaming all five.",
+    spokenScript: "Engagement trap alert! A banker staying five years only for a subsidized housing loan who ignores emails at five PM is not engaged—that is bad glue! High Stay with zero Say or Strive. And never write that all five twelve S drivers broke equally—pick one!",
+    keyTerms: ["bad glue", "five-year housing loans", "ONE priority 12S driver"],
     deepSheet: {
-      scholar: "Dharmasiri 12S Single-Driver Law; Macey & Schneider (2008)",
-      caseProof: "Unilever's 5-year housing loan trapped unengaged staff, whereas Katunayake's honest 2-week half-pay deal kept 100% of 150 loyal.",
-      challengeEdge: "Western 'attachment' clashes with Buddhist non-attachment locally—reframe Head engagement as purposeful 'association.'",
-      radarWarning: "Violating the Single-Driver Law or bundling Say/Stay/Strive loses easy 91+ structural marks."
+      scholar: "Dharmasiri 12S Single-Driver Law; Macey & Schneider (2008) Head–Heart–Hands",
+      caseProof: "Unilever's 5-year housing loan held disengaged staff on payroll, whereas Katunayake's honest 2-week half-pay offer earned 100% real loyalty.",
+      challengeEdge: "Locally, Western 'attachment' clashes with Buddhist non-attachment—reframe Head engagement smoothly as purposeful 'association.'",
+      radarWarning: "Writing 'all 5 drivers are broken' or bundling Say, Stay, and Strive into one line instantly costs structural marks."
     },
-    wrongLine: "All five 12S drivers failed equally, and low turnover proves employees are deeply engaged.",
-    rightLine: "Commit to ONE priority 12S driver, separate Say-Stay-Strive, and expose loan-trapped 'bad glue.'"
+    wrongLine: "All five 12S drivers failed equally, and low staff turnover proves employees are deeply engaged.",
+    rightLine: "Commit to ONE priority 12S driver, separate Say, Stay, and Strive, and expose loan-trapped 'bad glue' retention.",
+    whyItWorks: "Separating forced financial retention from true voluntary effort while picking one laser-focused driver signals top-tier analysis."
   },
   {
     id: "hr-21",
@@ -506,22 +440,19 @@ window.REELS_HRM = [
     type: "concept",
     tag: "#AMRDFormula",
     accent: "violet",
-    hook: "Multiply A×M×R×D: One Zero Ruins Everything",
+    hook: "Multiply A×M×R×D: One Zero Ruins All",
     bigStat: "A×M×R×D",
     visualChapId: "hrm-08",
-    beats: [
-      "Multiply Ability, Motivation, Resources, Direction: zeros cause Anxiety, Inefficiency, Frustration, Confusion.",
-      "Cascade three steps (KRAs, four Qs, Targets) plus Do/Don't KBIs via dated logs.",
-      "Crush six biases and five Fs using ten tips and Armstrong's four Cs."
-    ],
-    examPunchline: "✍️ Multiply A×M×R×D, name the exact blocker, and keep 360° feedback strictly developmental.",
-    spokenScript: "Always multiply A times M times R times D—never add! One zero brings Anxiety, Inefficiency, Frustration, or Confusion. Set four Q targets plus Do and Don't K B I s, beat six biases with dated logs, coach via four Cs, keeping three-sixty developmental!",
-    keyTerms: ["Anxiety, Inefficiency, Frustration, Confusion", "KBIs", "dated logs", "360°"],
+    explain: "Performance equals Ability times Motivation times Resources times Direction—ALWAYS multiply, never add, because any zero drags total output down to zero! Each zero tells you the exact human problem: no Ability causes Anxiety, no Motivation causes Inefficiency, no Resources causes Frustration, and no Direction causes Confusion.",
+    picture: "Think of multiplying four numbers like 9 times 8 times 8 times 0—one single missing clarity gear wipes out the entire score to zero.",
+    examPunchline: "Write P = A × M × R × D with multiplication signs, name the exact blocker emotion, and stop appraisal bias using continuous dated logbooks.",
+    spokenScript: "Always multiply Ability times Motivation times Resources times Direction—never add! One zero drops performance to zero and pinpoints the problem: Anxiety, Inefficiency, Frustration, or Confusion. Set clear behavior targets, fight six rating biases with dated logs, coach with four Cs, and keep three-sixty feedback developmental.",
+    keyTerms: ["Anxiety", "Inefficiency", "Confusion"],
     deepSheet: {
-      scholar: "Vroom/Blumberg A×M×R×D; Larson & Callahan (1990) 65%; Armstrong (2012) 4 Cs",
-      caseProof: "Edward squeezed melons for 2% profit (Confusion: D=0); Malika calmed defensive star Liam using dated teamwork logs in Session 9.",
-      challengeEdge: "Sri Lankan bosses dodge tough talks with soft 'fun praise' before issuing quiet HR warning letters, while forced curves breed hoarding.",
-      radarWarning: "Name all 4 Qs (Quality, Quantity, Quantum, Quote), 6 Biases, 5 Fs, and note Google (2014) & MS (2013) scrapped forced curves."
+      scholar: "Performance Formula; Larson & Callahan (1990) 65% dissatisfied; Armstrong (2012) 4 Cs",
+      caseProof: "In the Performing Manager video, Edward earned 2% instead of 6% squeezing melons purely from Confusion (Direction = 0); Malika calmed defensive Liam using dated logs.",
+      challengeEdge: "Local bosses dodge tough feedback via soft 'fun praise' before surprising staff with HR warnings, while forced ranking curves make stars hoard wins.",
+      radarWarning: "Crush 6 Biases (Halo/Horns, Leniency/Severity, Recency, Central Tendency, Clone, Spillover) and 5 Fallacies with dated logs; Google (2014) & Microsoft (2013) scrapped forced bell curves."
     }
   },
   {
@@ -530,22 +461,19 @@ window.REELS_HRM = [
     type: "lab",
     tag: "#AMRDLab",
     accent: "teal",
-    hook: "Test Lab: Watch One Zero Wipe Output!",
+    hook: "Play Lab: One Zero Wipes Out Output",
     bigStat: "🧪 A×M×R",
     labId: "amrd",
-    beats: [
-      "Slide Ability, Motivation, Resources, or Direction down to zero to see collapse.",
-      "Spot why training (Ability) wastes money when unclear Direction sparks Confusion.",
-      "Match each zero blocker straight to GROW, GIVE/GLUE, Tools, or three Steps."
-    ],
-    examPunchline: "✍️ Never prescribe classroom training when zero Motivation or unclear Direction is the real zero.",
-    spokenScript: "Play the interactive A times M times R times D simulator! Drag Direction or Resources down to zero and watch total output crash instantly. Notice why buying training wastes cash if someone already knows how—your job is fixing the exact zero blocker!",
-    keyTerms: ["Ability, Motivation, Resources", "Confusion", "zero"],
+    explain: "Test the multiplicative performance formula yourself by sliding any single gear—Ability, Motivation, Clarity, or Support—down to zero. Notice how sending an employee to expensive classroom training wastes cash completely if missing tools or unclear targets caused the breakdown.",
+    picture: "Think of buying a champion sprinter pricier running shoes when nobody actually showed them where the finish line sits.",
+    examPunchline: "Fix the exact zero factor in the formula instead of prescribing generic classroom training for unclear targets or missing tools.",
+    spokenScript: "Test the performance multiplier lab right here! Drag clarity or support down to zero and watch the total score collapse instantly to zero percent. See why buying classroom training wastes money when someone already knows how—your job is fixing whichever gear actually hit zero.",
+    keyTerms: ["zero", "classroom training", "unclear targets"],
     deepSheet: {
-      scholar: "Multiplicative Performance Equation (GLOW)",
-      caseProof: "Star Joan Jennings wrote romance novels by 11 AM until Direction jumped her tender target from 20% to 30%.",
-      challengeEdge: "Raters lazily blame Attitude (Motivation) first when broken tools (Resources) or fuzzy KPIs (Direction) caused the failure.",
-      radarWarning: "Writing '+' instead of '×' inside P = A × M × R × D destroys the entire mathematical logic."
+      scholar: "Multiplicative Performance Engine; 3 Steps to Heaven (Goals → 4 Qs → Targets)",
+      caseProof: "Star Joan Jennings spent mornings writing romance novels by 11 AM until clear Direction raised her tender-win target from 20% to 30%.",
+      challengeEdge: "Managers lazily blame worker Attitude (Motivation) first even when broken software or fuzzy goals caused the drop.",
+      radarWarning: "Writing '+' instead of '×' breaks the mathematical logic; in the exam always write the exact four words: Ability × Motivation × Resources × Direction."
     }
   },
   {
@@ -554,24 +482,22 @@ window.REELS_HRM = [
     type: "trap",
     tag: "#ExamExclusions",
     accent: "crimson",
-    hook: "Stop Cramming BARS, Statutes & 'Ongoing'!",
-    bigStat: "NO BARS",
-    beats: [
-      "Session 9 explicitly cut BARS scales and detailed Sri Lankan labour statute sections.",
-      "Never write '+' inside A×M×R×D or pay-link peer 360° ratings ('5-for-5').",
-      "Never put calendar dates or 'ongoing' inside IRTOO—always pick starting points."
-    ],
-    examPunchline: "✍️ Drop excluded BARS and Act numbers; use dated logs and Immediate/Short-term IRTOO starts.",
-    spokenScript: "Huge time-saver! Prof Dharmasiri cut B A R S scales and Sri Lankan labour statute sections in Session nine. Never write plus inside A times M times R times D, never pay-link three-sixty scores, and NEVER write ongoing in I R T O O!",
-    keyTerms: ["BARS", "statute sections", "A×M×R×D", "IRTOO"],
+    hook: "Stop Cramming BARS, Law Clauses & Math",
+    bigStat: "SKIP IT!",
+    explain: "Save hours tonight by cutting four topics Prof. Dharmasiri explicitly excluded from your exam: BARS rating scales, detailed Sri Lankan labour Act sections, payroll math calculations, and Chapters 8–12 as main central cases. Also watch formatting: never write 'ongoing' or calendar dates in your final action table.",
+    picture: "Think of emptying heavy bricks out of your backpack right before a marathon so you sprint faster on what actually earns marks.",
+    examPunchline: "Drop BARS scales, labour Act numbers, and salary math; write 'Immediate' or 'Short-term' starting points inside your action table.",
+    spokenScript: "Massive time saver! Prof Dharmasiri cut anchored B A R S rating scales, detailed Sri Lankan labour Act sections, and payroll arithmetic math from the exam. Never write plus in the performance formula, never link three-sixty ratings to pay, and never write ongoing in I R T O O!",
+    keyTerms: ["BARS", "payroll math", "ongoing"],
     deepSheet: {
-      scholar: "Prof. Dharmasiri Session 9 (`[00:39:26]`, `[01:30:47]`) & Session 10 Exclusions",
-      caseProof: "Deleting '3' from a 1-2-4-5 scale at one assembly plant failed to stop Central Tendency, and pre-January Negombo prawns distort Halo scores.",
-      challengeEdge: "Paper fixes like deleting scale midpoints or forcing bell curves collapse without continuous dated logs and frank feedback.",
-      radarWarning: "Zero marks for BARS rubrics, TEWA/IDA clause numbers, payroll math, or 'ongoing' in IRTOO."
+      scholar: "Prof. Dharmasiri Session 7 (`[00:16:35]`) & Session 9 (`[00:39:26]`, `[01:30:47]`) Exclusions",
+      caseProof: "Even deleting '3' from a 1-2-4-5 scale at an assembly plant failed to stop lazy scoring; only continuous dated logs and frank talks work.",
+      challengeEdge: "Pay-linked 360° ratings trigger '5-for-5' peer favor trading and fear from juniors, so keep multi-rater scores strictly for personal coaching.",
+      radarWarning: "Zero extra marks for anchored BARS rubrics, detailed termination or disputes Act clause numbers, provident fund math, or writing 'ongoing' in action tables."
     },
-    wrongLine: "Add A+M+R+D, memorize BARS and TEWA clauses, and set IRTOO timelines to 'Ongoing.'",
-    rightLine: "Multiply A×M×R×D, skip banned BARS and Act sections, and start IRTOO Immediate or Short-term."
+    wrongLine: "Add A+M+R+D, draw anchored BARS rating scales, cite labour termination (TEWA) Act sections, and set your IRTOO action table timeline to 'Ongoing.'",
+    rightLine: "Multiply A×M×R×D, skip banned anchored BARS scales and Act clauses, keep 360° developmental, and start your IRTOO action table 'Immediate' or 'Short-term.'",
+    whyItWorks: "Avoiding excluded trivia lets you pour all 180 minutes into high-scoring diagrams, case evidence, challenges, and valid starting-point IRTOO rows."
   },
   {
     id: "hr-24",
@@ -579,55 +505,49 @@ window.REELS_HRM = [
     type: "concept",
     tag: "#GUARDFence",
     accent: "amber",
-    hook: "Don't Starve Pavlo's Bear—Grow the Pizza!",
-    bigStat: "🍕 IR",
+    hook: "Don't Starve Pavlo's Bear: Grow Pizza",
+    bigStat: "🍕 UNION",
     visualChapId: "hrm-09",
-    beats: [
-      "Shift unions on Dessler's matrix from Compromise to Constructive Pizza Theory.",
-      "Respect employee-friendly SL law (7 workers unionize) via 3-Step 5-Day grievances.",
-      "Update 19 policies faster for Shadow AI; back rules with inner conscience CCTV."
-    ],
-    examPunchline: "✍️ Build Constructive Pizza Theory (or JCCs), 5-day grievance ladders, and Hot-Stove discipline.",
-    spokenScript: "Pavlo ran out of jellybeans and lost his car door! Manage unions on Dessler's grid toward Constructive Pizza Theory—or build J C C s without unions. Run three-step five-day grievances, Hot-Stove discipline, and faster policy updates for Shadow A I!",
-    keyTerms: ["Constructive Pizza Theory", "SL law", "3-Step 5-Day", "Shadow AI"],
+    explain: "When tourist Pavlo ran out of jellybeans, a roadside bear ripped off his car door—just like mismanaged unions punish companies. Gary Dessler's union matrix aims for Constructive 'Pizza Theory' (growing shared productivity gains together) backed by a 3-step, 5-working-day complaint ladder inside Sri Lanka's worker-protective laws and top leadership integrity.",
+    picture: "Think of baking a bigger pizza together so both union and company get larger slices instead of fighting angrily over one shrinking slice.",
+    examPunchline: "Target Constructive Pizza Theory with unions (or staff councils without unions), a 5-day complaint ladder, and Hot-Stove discipline.",
+    spokenScript: "When Pavlo's jellybeans ran out, the bear tore his car door off! Steer union talks toward Constructive Pizza Theory—growing shared productivity together—backed by a three-step five-day complaint ladder and Hot-Stove fairness. Remember Sri Lankan law protects workers strongly, and top integrity beats thick manuals.",
+    keyTerms: ["Pizza Theory", "5-working-day", "worker-protective laws"],
     deepSheet: {
-      scholar: "Dessler (2009) IR Matrix; Armstrong (2009; 2012); Drucker ('Culture eats strategy')",
-      caseProof: "CTC and its union jointly accepted the National Productivity Award; Siemens spent €200M–€420M in bribes despite glossy manuals.",
-      challengeEdge: "Adversarial union line caps (Unilever Vim 20 vs. 30 packs/min) speed up automation like Muratec's lightless robots.",
-      radarWarning: "Remember: 'comply then complain' on transfers, never meet a steward without the grievant, and screen probation tightly."
+      scholar: "Gary Dessler (2009) Industrial Relations Matrix; Michael Armstrong (2009; 2012); Peter Drucker",
+      caseProof: "Ceylon Tobacco Company and its union jointly accepted the National Productivity Award, whereas Siemens spent €200M–€420M in bribes despite glossy ethics manuals.",
+      challengeEdge: "Aggressive union line caps (like Unilever Vim 20 vs. 30 packs/min) push owners straight into automation—and old 3-year policy cycles lag behind hidden AI leaks.",
+      radarWarning: "Enforce the Hot-Stove Rule (immediate, clear warning, consistent, impersonal), never meet a union steward without the complaining worker, and screen probation tightly."
     }
   },
   {
     id: "hr-25",
     course: "hrm",
     type: "quiz",
-    tag: "#GUARDQuiz",
+    tag: "#UnionQuiz",
     accent: "cobalt",
-    hook: "Cozy Union Side-Deals: Smart Peace or Trap?",
+    hook: "Cozy Union Side-Deals: Peace or Trap",
     bigStat: "NO ACTS",
-    beats: [
-      "Management signs quiet union side-deals stopping strikes while capping plant output low.",
-      "Meanwhile Sri Lankan law protects permanent staff strictly—just 7 workers unionize.",
-      "Know what sits in Dessler's Matrix and what law trivia to skip."
-    ],
-    examPunchline: "✍️ Avoid Collusion and Adversarial fights—target Constructive Pizza Theory under SL's employee-friendly fence.",
-    spokenScript: "Guard quiz! A plant signs cozy backroom union deals that prevent strikes today yet freeze productivity dangerously low. Where does that land on Dessler's matrix, and how much Sri Lankan labour law detail do you actually need?",
-    keyTerms: ["Collusion", "Constructive Pizza Theory", "employee-friendly"],
+    explain: "In Dessler's union grid, management and unions interact across five states depending on Relationship Quality and Assertiveness. Cozy backroom deals avoid strikes today while quietly freezing factory output too low—and in Sri Lanka, remember just 7 workers can form a union under strongly protective labour laws.",
+    picture: "Think of paying a loud neighbor to stay quiet while letting your roof leak dangerously every rainy season.",
+    examPunchline: "Label cozy low-output side-deals as Collusion, target Constructive Pizza Theory, and note Sri Lankan law favors workers without citing Act numbers.",
+    spokenScript: "Union rules quiz! A plant signs quiet backroom side-deals with union leaders that stop strikes today yet cap factory output dangerously low. Where does that sit on Dessler's grid, and how much Sri Lankan labour law detail should you write on the exam?",
+    keyTerms: ["Collusion", "Pizza Theory", "7 workers"],
     deepSheet: {
-      scholar: "Dessler (2009) Management–Union Matrix; Session 9 Exclusion",
-      caseProof: "Commercial Bank applied Fisher & Ury principled bargaining, whereas Sri Lanka's CGR Railways carries 100+ unions for <100 locomotives.",
-      challengeEdge: "Cozy Collusion buys quiet afternoons yet erodes long-term survival, while Adversarial battles push owners toward automation.",
-      radarWarning: "Do NOT recite TEWA, IDA, or EPF section numbers—just note SL law is employee-friendly and 7 workers can unionize."
+      scholar: "Dessler (2009) Management–Union Matrix; Prof. Dharmasiri Session 9 Law Rule",
+      caseProof: "Commercial Bank applied principled bargaining cleanly, while Sri Lanka Railways (CGR) carries over 100 unions for fewer than 100 locomotives.",
+      challengeEdge: "Weak collusion buys quiet afternoons at the expense of long-term competitiveness, whereas bitter adversarial clashes speed up job-cutting automation.",
+      radarWarning: "EXPLICIT EXCLUSION: Do NOT memorize detailed labour Act clause numbers (like Termination or Industrial Disputes Acts)—just state local law is employee-friendly and 7 workers can unionize."
     },
-    question: "A plant signs cozy backroom deals with union chiefs to stay strike-free while accepting crippling productivity caps. How do you classify this for the exam?",
+    question: "A factory signs quiet backroom deals with union bosses to avoid strikes while accepting crippling low output caps. How should you analyze this in the exam?",
     options: [
-      "Constructive Pizza Theory; recite every TEWA and IDA Act section number.",
-      "Collusion (High Relationship, Low Assertiveness); note SL law is employee-friendly without Act numbers.",
-      "Passive Existence; remind markers 70 workers are required to register a union.",
-      "Compromise; recommend firing permanent staff immediately without domestic inquiry."
+      "Praise it as Constructive Pizza Theory and recite every section of Sri Lankan labour Acts (TEWA and IDA).",
+      "Classify it as Collusion (warm relationship, weak assertiveness) and note Sri Lankan law is worker-friendly without citing Act clauses.",
+      "Call it Passive Existence and remind markers that 70 workers are needed to form a union.",
+      "Recommend firing permanent staff immediately without a fair domestic inquiry."
     ],
     correctIdx: 1,
-    explanation: "Cozy low-assertiveness side-deals are Dessler's Collusion trap, and Prof. Dharmasiri explicitly excluded statute section cramming while noting 7 workers unionize."
+    explanation: "Cozy side-deals that sacrifice firm survival are Dessler's Collusion trap—and Prof. Dharmasiri cut detailed Act memorization while noting just 7 workers can unionize."
   },
   {
     id: "hr-26",
@@ -635,46 +555,40 @@ window.REELS_HRM = [
     type: "concept",
     tag: "#10GScorecard",
     accent: "emerald",
-    hook: "Step Outside the Gate: 10G & Scorecard",
-    bigStat: "10G+HRS",
+    hook: "Outside the Gate: 10G & HR Scorecard",
+    bigStat: "LEAD → LAG",
     visualChapId: "hrm-10",
-    beats: [
-      "A healthy tree burns if the forest does: Grapple, Grip, and Gratify.",
-      "Sort stakeholders via Mendelow and embed Lean–Seen–Green KPIs like MAS Thurulie.",
-      "Wire Leading HR Drivers in Common Language to Lagging BSC profits (+$40k/emp)."
-    ],
-    examPunchline: "✍️ Connect Leading HR Scorecard drivers (like cholesterol) to Lagging Business wins in Part B.",
-    spokenScript: "Even a tuned seven G tree burns if the forest catches fire! Step outside with ten G: Grapple rivals via coopetition, Grip macro forces, and Gratify stakeholders. Wire Leading H R Scorecard drivers in Common Language straight to Lagging business profits!",
-    keyTerms: ["Grapple, Grip, and Gratify", "Lean–Seen–Green", "Leading HR Drivers", "Lagging BSC"],
+    explain: "Even a healthy factory tree burns if the outside forest catches fire, so 10G adds industry partnerships, macro shocks, and global green trust around your firm. Meanwhile, Beatty, Huselid, and Schneier's HR Scorecard uses one Common Language to link early Leading HR drivers—like absenteeism and reskilling—straight to Lagging company profits.",
+    picture: "Think of checking blood pressure and cholesterol today (Leading HR metrics) so you prevent a fatal heart attack next year (Lagging financial drop).",
+    examPunchline: "Step outside via 10G and Green goals in Part B, wiring early Leading HR Scorecard metrics to Lagging Business Scorecard profits.",
+    spokenScript: "A healthy tree still burns if the outside forest catches fire! Step outside with ten G: partner across your industry, scan outside trends, and earn global green trust. Then use Beatty, Huselid, and Schneier's HR Scorecard so early Leading people metrics predict Lagging company profits.",
+    keyTerms: ["Common Language", "Leading HR drivers", "Lagging"],
     deepSheet: {
-      scholar: "Beatty, Huselid & Schneier (2003); Huselid (1995); Mendelow; Mitchell et al. (1997)",
-      caseProof: "Star Garments and MAS share R&D (Grapple); MAS Thurulie embeds 'Towards Zero' Green KPIs; aligned HR adds $40,000/employee vs. zero.",
-      challengeEdge: "Deming warns isolated HR polishing sub-optimizes the system, while Einstein reminds us not everything that counts can be counted.",
-      radarWarning: "Memorize Beatty, Huselid & Schneier (2003), Kaplan & Norton (1992/1996), and Uditha Liyanage (2005); use Ch. 10–12 for Part B only."
+      scholar: "Beatty, Huselid & Schneier (2003); Mark Huselid (1995); Mendelow; Kaplan & Norton",
+      caseProof: "Star Garments and MAS share R&D (industry cooperation), MAS Thurulie ties green goals into daily appraisals, and aligned HR adds $40,000 per employee vs. zero.",
+      challengeEdge: "Deming warns polishing one HR metric alone breaks the whole system, and Einstein reminds us not everything that counts can be counted.",
+      radarWarning: "Use 10G, Green HRM ('Be Lean, Be Seen, Be Green'), and the HR Scorecard as sharp Part B upgrades on your Chapter 1–7 exam case."
     }
   },
   {
     id: "hr-27",
     course: "hrm",
     type: "concept",
-    tag: "#5IRandExpat",
+    tag: "#5IRFuture",
     accent: "violet",
-    hook: "Robots, Storms & Suitcases: 5IR Future",
-    bigStat: "PDPA+5IR",
+    hook: "AI Speed, Data Privacy & Global Moves",
+    bigStat: "AI + PDPA",
     visualChapId: "hrm-11",
-    beats: [
-      "Separate GenAI from Agentic AI; Efficiency ≠ Engagement when bots hike quotas.",
-      "Climb four analytics stairs under PDPA Section 18 human review and SCARF.",
-      "Use Crisis shared sacrifice and Dowling's IToys spouse-repatriation checklist in Part B."
-    ],
-    examPunchline: "✍️ Weigh GenAI's 'more' side fairly, guard PDPA s.18 human checks, and protect expat spouses.",
-    spokenScript: "In five I R, A I builds capacity while humans build capability. Define Gen A I versus Agentic A I, check Agarwal's workload inflation and cold Cargills bonus letters, enforce P D P A section eighteen human review, and secure Hannah's Brazil buy-in!",
-    keyTerms: ["GenAI", "Agentic AI", "PDPA Section 18", "IToys"],
+    explain: "As Dave Ulrich teaches, AI builds capacity while human vision and empathy build capability—so efficiency never automatically creates engagement when bots raise quotas or send cold bonus letters. Always obey Sri Lanka's Personal Data Protection Act Section 18 (human review of automated scoring) and protect global expat spouses, language prep, and return roles.",
+    picture: "Think of letting a fast autopilot sort flight maps while keeping a human captain on the brakes—and never sending a family abroad without a return ticket.",
+    examPunchline: "Weigh both sides of AI around the word 'more' before picking one stance, mandate human review under data privacy law, and protect expat families.",
+    spokenScript: "In the fifth industrial era, AI builds capacity while human empathy builds capability. On AI debates, weigh speed gains against extra workload and cold automated letters before taking one clear stand. Enforce P D P A section eighteen human checks, and protect global expat spouses and return roles.",
+    keyTerms: ["capacity", "capability", "Section 18"],
     deepSheet: {
-      scholar: "Ulrich (5IR); Agarwal (2026); SL PDPA No. 9 of 2022 (s.18); Dowling et al. (2009)",
-      caseProof: "Dialog Flight Risk sparks 30-day human check-ins; Katunayake 2-week half-pay kept 150 loyal; IToys ignored Hannah's 4th move and Portuguese Brazil.",
-      challengeEdge: "Gallup (2026) finds 89% of execs see zero AI productivity lift, while Cargills' cold AI letters prove Efficiency ≠ Engagement.",
-      radarWarning: "Qualifier Trap: define both AI types, weigh 'more' both ways, take ONE stance—and NEVER make IToys the main exam case!"
+      scholar: "Dave Ulrich (5IR); Agarwal (2026) Workload Inflation; Sri Lanka Personal Data Protection Act (PDPA No. 9 of 2022, s.18); Dowling et al. (2009)",
+      caseProof: "Dialog's Flight Risk prediction triggers caring 30-day human check-ins (never punishment); IToys ignored wife Hannah's 4th move, 99% Portuguese Brazil prep, and return plans.",
+      challengeEdge: "Gallup (2026) found 89% of leaders see zero AI productivity gain, and Cargills' AI-written bonus letters proved Efficiency ≠ Engagement.",
+      radarWarning: "AI Qualifier Trap: define Generative AI (creates content) vs. Agentic AI (acts autonomously), weigh 'more helpful than harmful' both ways, commit to ONE side—and never treat IToys as a main case!"
     }
   },
   {
@@ -683,54 +597,48 @@ window.REELS_HRM = [
     type: "quiz",
     tag: "#PastPaper2020",
     accent: "amber",
-    hook: "Dec 2020 Past Paper: Telekom Malaysia Boss",
+    hook: "Past Paper Test: Telekom Malaysia 2020",
     bigStat: "2020 EXAM",
-    beats: [
-      "Telekom Malaysia runs Khazanah's GLC plan with Harizal Halim 12 months in.",
-      "Its four-stage talent filter ranks performance FIRST, then multi-rater potential plus IDPs.",
-      "Reviews mix 80% MAPS2 boss KPIs with 20% subjective 360° behavioral competencies."
-    ],
-    examPunchline: "✍️ Expose Telekom's monopoly entitlement culture and boss-only MAPS2 bias using 7G, SOM, and 9-Box.",
-    spokenScript: "Dec twenty-twenty past paper check! Telekom Malaysia fights rivals under Khazanah's G L C overhaul, with Harizal Halim twelve months in, eighty percent M A P S two boss ratings, and twenty percent three-sixty tools. How do you score ninety-one plus here?",
-    keyTerms: ["Telekom Malaysia", "four-stage talent", "MAPS2", "360°"],
+    explain: "In PIM's real December 2020 final exam, former state telecom monopoly Telekom Malaysia faced fierce rivals with new HR head Harizal Halim 12 months in and top executive backing only two years old. Its four-stage talent filter ranks current performance first, then potential, while appraisals mix 80% boss-only online targets with 20% three-sixty ratings.",
+    picture: "Think of putting a brilliant solo star striker straight into the head coach seat—great last season does not prove they can lead tomorrow.",
+    examPunchline: "Expose Telekom Malaysia's monopoly entitlement mindset, performance-first promotion trap, and boss-only rating bias using 7G, 9-Box, and 12S.",
+    spokenScript: "Real past paper check! In December twenty-twenty, Telekom Malaysia had new HR chief Harizal Halim twelve months in, filtering talent by current performance first, plus eighty percent boss-only targets and twenty percent three-sixty ratings. What earns ninety-one plus here? Tap the sharpest answer!",
+    keyTerms: ["Telekom Malaysia", "performance first", "boss-only"],
     deepSheet: {
-      scholar: "PIM MBA 510 Final (Dec 2020); 7G; SOM; Charan 9-Box; 12S; GLOW",
-      caseProof: "Compare Telekom Malaysia locally against Dialog Axiata (26-mo exits), a SL State Bank (Pizza Theory), and MAS Holdings (6 Bs).",
-      challengeEdge: "Filtering performance first mispromotes Mastery experts into Turn roles, while boss-only MAPS2 and recent buy-in breed 'tik-tik' box ticking.",
-      radarWarning: "Telekom Malaysia was Dec 2020—remember YOUR current central case pool is strictly Ch. 1–7 (Toyota to Xerox)!"
+      scholar: "PIM MBA 510 Final (Dec 2020); 7G Orchestra; Strategic Orientation Model; Charan 9-Box; Performance Management",
+      caseProof: "Compare Telekom Malaysia locally against Dialog Axiata (26-month tech exits), a Sri Lankan State Bank (Pizza Theory), and MAS Holdings.",
+      challengeEdge: "Filtering current performance first mispromotes steady technical experts into senior leadership failures, while legacy state entitlement slows change.",
+      radarWarning: "Telekom Malaysia was the 2020 case—remember YOUR central exam case comes strictly from Chapters 1–7 (Toyota through Xerox)!"
     },
-    question: "In the Dec 2020 Telekom Malaysia paper, what is the sharpest 91+ Challenge on its 4-Stage Talent Process and 80/20 MAPS2 appraisal?",
+    question: "In the Dec 2020 Telekom Malaysia exam case, what is the sharpest 91+ critique of its 4-Stage Talent Process and 80% boss-only targets (MAPS2) plus 20% multi-rater review?",
     options: [
-      "Replace all 80% MAPS2 KPIs with BARS scales and pay-link 360° peer scores.",
-      "Performance-first filtering traps Mastery experts in Turn failures, while boss-only MAPS2 and monopoly entitlement risk rater bias.",
-      "State telecoms have zero legacy entitlement culture once a CEO mentions Khazanah.",
-      "Tell Telekom Malaysia to copy Best Buy and outsource all HR to Accenture immediately."
+      "Replace all 80% MAPS2 targets with banned anchored rating scales (BARS) and tie 360° ratings directly to bonuses.",
+      "Performance-first filtering can mispromote current technical experts into leadership failures, while boss-only ratings and legacy entitlement risk bias.",
+      "Former state monopolies lose all entitlement mindset the day top executives announce a transformation plan.",
+      "Copy Best Buy by outsourcing 100% of Telekom Malaysia's HR staff to Accenture immediately."
     ],
     correctIdx: 1,
-    explanation: "Performance-first filtering mispromotes technical Mastery stars into leadership Turn roles, while recent 2-year buy-in leaves monopoly entitlement and boss-only MAPS2 bias active."
+    explanation: "Filtering purely by current performance promotes Mastery stars into Turn leadership traps, while legacy monopoly entitlement and one-boss MAPS2 ratings invite bias."
   },
   {
     id: "hr-29",
     course: "hrm",
     type: "concept",
-    tag: "#7CasesVault",
+    tag: "#7CasesAndIRTOO",
     accent: "violet",
-    hook: "All 7 Exam Cases & IRTOO Finale!",
-    bigStat: "7 CASES",
+    hook: "Your 7 Exam Cases & The IRTOO Table",
+    bigStat: "IRTOO",
     visualChapId: "hrm-12",
-    beats: [
-      "Main cases: Toyota, Zappos, Best Buy, MOL, Mercury, Fit Fab, and Xerox.",
-      "Draw 7G, SOM, Flowchart, Kirkpatrick, Lepak-Snell, 12S, A×M×R×D, IR Pizza, Scorecard blank.",
-      "Close every question with starting-point IRTOO timelines, tangible Outputs, and measurable Outcomes."
-    ],
-    examPunchline: "✍️ Combine Ch. 1–7 case proof, Ch. 8–12 Part B lenses, Theory Challenges, and IRTOO.",
-    spokenScript: "Your final battle vault! Central cases come strictly from Chapters one to seven: Toyota, Zappos, Best Buy, M O L, Mercury Hotel, Fit Fab, and Xerox. Draw diagrams blank, challenge Western assumptions locally, and close with starting-point I R T O O!",
-    keyTerms: ["Toyota, Zappos, Best Buy, MOL, Mercury, Fit Fab", "IRTOO", "Outputs", "Outcomes"],
+    explain: "Your central exam case comes strictly from seven Chapters 1–7 stories: Toyota, Zappos, Best Buy, MOL Group, The Mercury Hotel, The Fit Fab, and Xerox. Finish every question with an IRTOO Action Table—mapping each exact Issue to a Recommendation, a starting-point Timeline, a tangible Deliverable Output, and a measurable Business Outcome.",
+    picture: "Think of a doctor's prescription pad: exact illness, exact medicine, when to start taking it (never 'forever'), the bottle you hand over, and full recovery.",
+    examPunchline: "Pair Chapters 1–7 case numbers with Chapters 8–12 upgrades, challenge Western assumptions locally, and close with a starting-point IRTOO table.",
+    spokenScript: "Your final battle map! Know all seven Chapters one to seven cases cold: Toyota, Zappos, Best Buy, M O L Group, Mercury Hotel, Fit Fab, and Xerox. Practice drawing every core diagram on blank paper, challenge Western models locally, and finish with a crisp I R T O O action table.",
+    keyTerms: ["Toyota, Zappos, Best Buy", "IRTOO", "starting-point Timeline"],
     deepSheet: {
-      scholar: "Prof. Dharmasiri's 4 Mandatory Flagged Models + 7-Day Blank-Page Sprint",
-      caseProof: "Each Ch. 1–7 case triggers one primary G and model—then pulls Ch. 8–12 lenses (GLOW, GUARD, 10G, 5IR) cleanly into Part B.",
-      challengeEdge: "Textbook models break when family politics, union law, SME cash limits, seasonal ceteris paribus, or Gen Z flight collide.",
-      radarWarning: "Final check: 5-15-15 clock, legible pen, NO hedging, NO BARS/Acts/math, and NEVER write 'ongoing' in IRTOO!"
+      scholar: "Prof. Dharmasiri's 4 Mandatory Models + 7-Day Blank-Paper Drawing Sprint",
+      caseProof: "Each of the 7 cases anchors one primary HR G and diagram in Part A, then opens naturally into Part B upgrades like Scorecards, Unions, or AI.",
+      challengeEdge: "Always expose where clean Western models hit local friction: family ownership, employee-friendly union rules, startup cash crunch, or seasonal spikes.",
+      radarWarning: "Final check: 5-15-15 clock, legible pen, NO hedging, NO anchored BARS scales/statutes/math, and NEVER write 'ongoing' or calendar dates inside your IRTOO action table!"
     }
   },
   {
@@ -739,22 +647,19 @@ window.REELS_HRM = [
     type: "lab",
     tag: "#7CasesLab",
     accent: "cobalt",
-    hook: "Final Boss: Spin the 7-Case Roulette!",
+    hook: "Final Boss: Spin the 7-Case Roulette",
     bigStat: "🧪 7 CASE",
     labId: "cases",
-    beats: [
-      "Read a cold symptom clue and match the Ch. 1–7 case in seconds.",
-      "Pick its sharpest flagged model without falling for distractor textbook frameworks.",
-      "Inspect the exact 91+ IRTOO skeleton before walking into the exam hall."
-    ],
-    examPunchline: "✍️ Drill all seven Ch. 1–7 case clues until diagnosis and IRTOO flow automatically.",
-    spokenScript: "Final exam boss mode! Spin the seven-case roulette right here to match Toyota, Zappos, Best Buy, M O L Group, Mercury Hotel, The Fit Fab, and Xerox straight to their winning frameworks and I R T O O skeletons. You've got this—go crush ninety-one plus!",
-    keyTerms: ["Ch. 1–7", "IRTOO", "flagged model"],
+    explain: "Test yourself under real exam pressure by reading cold symptom clues from all seven guaranteed Chapters 1–7 cases. Match each story to its exact winning framework without falling for textbook decoys, then check its 91+ Action Table outcome before walking into the hall.",
+    picture: "Think of a pilot drilling all seven emergency checklists in a simulator until every switch moves automatically in the dark.",
+    examPunchline: "Drill all seven Chapter 1–7 clues until identifying the right case model and writing its IRTOO action table outcome feel effortless.",
+    spokenScript: "Final boss mode! Spin the seven-case roulette right below to match Toyota, Zappos, Best Buy, M O L Group, Mercury Hotel, Fit Fab, and Xerox straight to their winning frameworks and action plans. Guard your fifteen-minute clock tonight, sleep well, and go earn ninety-one plus!",
+    keyTerms: ["seven guaranteed Chapters 1–7 cases", "winning framework", "Action Table"],
     deepSheet: {
       scholar: "Complete MBA 510 Ch. 1–7 Case Vault & IRTOO Architecture",
-      caseProof: "Matches all 7 confirmed cases (pp. 13–180) to their exact models, critiques, and starting-point IRTOO rows.",
-      challengeEdge: "Always connect the primary Ch. 1–7 diagnosis to one sharp Sri Lankan parallel (MAS, Dialog, AIA, CTC, Katunayake) and Theory Challenge.",
-      radarWarning: "Read the case once, scan all 6 questions, re-read for clues, and execute 5 × (5-15-15) straight to minute 180!"
+      caseProof: "Covers all 7 confirmed cases (pp. 13–180) with exact clues, primary frameworks, distractors, and starting-point IRTOO rows.",
+      challengeEdge: "Connect each central Ch. 1–7 case to one vivid local Sri Lankan parallel (Dialog, MAS, AIA, CTC, Katunayake) plus one sharp Theory Challenge.",
+      radarWarning: "Inside the hall: spend minutes 0–5 scanning case and questions, commit to ONE stand, and run 5 × (5-15-15) straight through minute 180!"
     }
   }
 ];

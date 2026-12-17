@@ -314,19 +314,19 @@
     if (r.type === "trap") {
       const flipped = !!state.flippedTraps[r.id];
       middle = `
-        <div class="trap-box wrong">❌ B- Mistake: ${highlightTerms(r.wrongLine, r.keyTerms)}</div>
+        <div class="trap-box wrong"><div class="teach-label" style="color:#fecdd3;">❌ Don't Write This (Gets a B-)</div><div class="teach-text">${highlightTerms(r.wrongLine, r.keyTerms)}</div></div>
         ${
           flipped
-            ? `<div class="trap-box right">✅ 91+ A+ Fix: ${highlightTerms(r.rightLine, r.keyTerms)}</div>`
-            : `<button class="trap-flip-btn" data-flip-trap="${esc(r.id)}">⚡ Tap to Reveal 91+ A+ Upgrade (+20 XP)</button>`
+            ? `<div class="trap-box right"><div class="teach-label" style="color:#a7f3d0;">✅ Write This Instead (91+ A+)</div><div class="teach-text">${highlightTerms(r.rightLine, r.keyTerms)}</div>${r.whyItWorks ? `<div style="margin-top:8px;font-size:13px;opacity:0.92;">💡 <strong>Why:</strong> ${esc(r.whyItWorks)}</div>` : ""}</div>`
+            : `<button class="trap-flip-btn" data-flip-trap="${esc(r.id)}">⚡ Tap to See the Simple 91+ Fix (+20 XP)</button>`
         }
-        <div class="exam-pill-box">${highlightTerms(r.examPunchline, r.keyTerms)}</div>
+        ${r.picture ? `<div class="teach-card picture-card"><div class="teach-label">🧠 Think of It Like...</div><div class="teach-text">${highlightTerms(r.picture, r.keyTerms)}</div></div>` : ""}
       `;
     } else if (r.type === "quiz") {
       const ans = state.quizAns[r.id];
       const answered = ans !== undefined;
       middle = `
-        <div style="font-size:15px;font-weight:800;line-height:1.35;">${esc(r.question)}</div>
+        <div style="font-size:16px;font-weight:800;line-height:1.4;">${esc(r.question)}</div>
         <div class="rq-opts">
           ${(r.options || [])
             .map((o, oi) => {
@@ -336,19 +336,23 @@
             })
             .join("")}
         </div>
-        ${answered ? `<div class="rq-exp"><strong>${ans === r.correctIdx ? "✅ Spot on! (+25 XP)" : "💡 Catch:"}</strong> ${esc(r.explanation)}</div>` : ""}
+        ${answered ? `<div class="rq-exp"><strong>${ans === r.correctIdx ? "✅ Yes! (+25 XP)" : "💡 Here's why:"}</strong> ${esc(r.explanation)}</div>` : ""}
       `;
     } else if (r.type === "lab") {
       middle = `
+        ${r.explain ? `<div class="teach-card"><div class="teach-label">💬 What You're Testing</div><div class="teach-text">${highlightTerms(r.explain, r.keyTerms)}</div></div>` : ""}
         ${renderMiniLabHtml(r.labId, r.id)}
-        <div class="exam-pill-box">${highlightTerms(r.examPunchline, r.keyTerms)}</div>
+        <div class="exam-pill-box">✍️ ${highlightTerms(r.examPunchline, r.keyTerms)}</div>
       `;
     } else {
       middle = `
-        <div class="beats-stack">
-          ${(r.beats || []).map((b) => `<div class="beat-line">${highlightTerms(b, r.keyTerms)}</div>`).join("")}
-        </div>
-        <div class="exam-pill-box">${highlightTerms(r.examPunchline, r.keyTerms)}</div>
+        ${
+          r.explain
+            ? `<div class="teach-card"><div class="teach-label">💬 What It Actually Means</div><div class="teach-text">${highlightTerms(r.explain, r.keyTerms)}</div></div>`
+            : `<div class="beats-stack">${(r.beats || []).map((b) => `<div class="beat-line">${highlightTerms(b, r.keyTerms)}</div>`).join("")}</div>`
+        }
+        ${r.picture ? `<div class="teach-card picture-card"><div class="teach-label">🧠 Think of It Like...</div><div class="teach-text">${highlightTerms(r.picture, r.keyTerms)}</div></div>` : ""}
+        <div class="exam-pill-box">✍️ <strong>Exam Move:</strong> ${highlightTerms(r.examPunchline, r.keyTerms)}</div>
       `;
     }
 
@@ -544,7 +548,7 @@
           chime("good");
           saveState();
           updateStats();
-          flipBtn.outerHTML = `<div class="trap-box right">✅ 91+ A+ Fix: ${highlightTerms(r.rightLine, r.keyTerms)}</div>`;
+          flipBtn.outerHTML = `<div class="trap-box right"><div class="teach-label" style="color:#a7f3d0;">✅ Write This Instead (91+ A+)</div><div class="teach-text">${highlightTerms(r.rightLine, r.keyTerms)}</div>${r.whyItWorks ? `<div style="margin-top:8px;font-size:13px;opacity:0.92;">💡 <strong>Why:</strong> ${esc(r.whyItWorks)}</div>` : ""}</div>`;
         });
       }
 

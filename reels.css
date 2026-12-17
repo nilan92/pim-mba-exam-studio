@@ -496,3 +496,32 @@ kbd {
   .theater-bg { padding: 0; }
   .phone-shell { max-width: 100%; height: 100dvh; border-radius: 0; border: none; }
 }
+
+/* V6 CRYSTAL-CLEAR TEACHING CARDS INSIDE REELS */
+.teach-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-left: 4px solid var(--r-ac);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+.teach-card.picture-card {
+  background: rgba(255,255,255,0.06);
+  border-left-color: #fde047;
+}
+.teach-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--r-ac);
+  margin-bottom: 5px;
+}
+.teach-card.picture-card .teach-label { color: #fde047; }
+.teach-text {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.48;
+  color: #f8fafc;
+}

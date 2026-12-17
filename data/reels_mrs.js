@@ -5,22 +5,19 @@ window.REELS_MRS = [
     type: "concept",
     tag: "#5CentTrap",
     accent: "cobalt",
-    hook: "Why Two-Thirds of Ivy Leaguers Fail $1.10",
+    hook: "Why Smart Students Fail the $1.10 Puzzle",
     bigStat: "$0.05",
     visualChapId: "mrs-01",
-    beats: [
-      "Bat plus ball equals $1.10, bat costs $1.00 more—fast guts shout 10¢.",
-      "Slow science math solves 2(Ball) + $1.00 = $1.10, proving Ball costs $0.05.",
-      "Dr. RB picks 5 of 36 terms in Q4—testing manager HOW, never definitions."
-    ],
-    examPunchline: "✍️ Pause fast guesses and show HOW a functional manager solves one specific problem.",
-    spokenScript: "Bat and ball cost one dollar ten, and the bat costs one dollar more. Two-thirds of Ivy League students shouted ten cents. Slow down for five cents. On Question Four, Doctor Ravi awards zero for definitions—show how managers apply five of thirty-six terms.",
-    keyTerms: ["$0.05", "36", "HOW", "functional manager"],
+    explain: "When a bat and ball cost $1.10 together and the bat costs $1.00 more, fast gut thinking yells 10 cents—fooling two-thirds of Ivy League students! Slowing down to do the real math proves the ball costs $0.05, which matches Dr. Ravi's Question 4 rule: zero marks go to memorized definitions, only to showing HOW a working manager solves one specific problem.",
+    picture: "Imagine getting a driver's license by showing how you safely pass a Colombo bus in live traffic, instead of reciting the car's engine manual from memory.",
+    examPunchline: "Pause quick assumptions, speak as a hands-on Functional Manager (solving small leaks in-house and outsourcing huge 1,000-person surveys), and explain HOW each tool fixes one problem.",
+    spokenScript: "A bat and ball cost one dollar ten, and the bat costs one dollar more. Two-thirds of Ivy League students shouted ten cents, when calm math proves five cents. On Question Four, Doctor Ravi awards zero for definitions—always show how a functional manager applies five tools.",
+    keyTerms: ["$0.05", "HOW", "Functional Manager"],
     deepSheet: {
-      scholar: "Daniel Kahneman (System 1 vs. System 2); Dr. Ravi Bamunusinghe (Slide 4 Blue Definition)",
-      caseProof: "Two-thirds of Harvard and Stanford students failed the $0.05 math, just like Colombo bankers blindly copying dusty 2014 fixes.",
-      challengeEdge: "Challenge gut-feel executive intuition by separating controllable internal causes from external Porter's Five Forces that only allow mitigation.",
-      radarWarning: "RB Q4 Rule: 5 of ~36 bad words appear strictly for manager HOW—zero marks for memorized textbook definitions; Slide 4 blue text is fair game!"
+      scholar: "Daniel Kahneman (fast System 1 vs. slow System 2 thinking); Dr. Ravi Bamunusinghe (Slide 4 Blue Definition)",
+      caseProof: "Two-thirds of Harvard and Stanford students missed the $0.05 math, just like Colombo bankers blindly reusing a dusty 2014 retention fix.",
+      challengeEdge: "Separate internal causes a manager can control from external industry pressures (Porter's Five Forces) where you can only limit damage.",
+      radarWarning: "Dr. RB Rule: Question 4 pulls 5 of ~36 course concepts purely for manager HOW—and remember 'whatever is blue' on Slide 4 can be tested!"
     }
   },
   {
@@ -29,21 +26,18 @@ window.REELS_MRS = [
     type: "case",
     tag: "#NaiVsBankers",
     accent: "emerald",
-    hook: "How 16yo Nai Beat 20-Year Bankers",
+    hook: "How 16-Year-Old Nai Beat 20-Year Bankers",
     bigStat: "US$1M",
-    beats: [
-      "Thai teen Nai drilled six YouTube hours daily, winning US$1M and Jagger's praise.",
-      "LTL Transformers mined Customs HS codes to dodge Red Ocean export traps.",
-      "An LSE boss forced P&G mercenary pay, crashing into Sri Lanka's Network culture."
-    ],
-    examPunchline: "✍️ Challenge Western mercenary bonus models whenever Sri Lankan Network loyalty keeps CC above CD.",
-    spokenScript: "Sixteen-year-old Nai learned guitar on YouTube and won one million dollars, beating autopilot twenty-year bankers. Look at L T L Transformers mining Customs codes, or an L S E boss whose mercenary pay flopped inside Sri Lanka's family network culture where cognitive consonance wins.",
-    keyTerms: ["US$1M", "LTL Transformers", "Network", "CC"],
+    explain: "A Thai mason's daughter named Nai practiced guitar six hours daily on YouTube and won US$1 million, proving focused learning beats years on autopilot—even Dr. Ravi lost hundreds of millions despite building number-one Sri Lankan firms. That is why a London-educated (LSE) boss's aggressive Western commissions crashed here: Sri Lankan staff stay when work feels like a warm 'second home' rather than a cutthroat race.",
+    picture: "Imagine handing out fierce individual sales trophies at a close Sri Lankan family dinner—it creates awkward tension instead of loyalty.",
+    examPunchline: "Never assume years of tenure equal wisdom; test whether Western bonus models clash with Sri Lanka's supportive Network culture before changing pay.",
+    spokenScript: "Sixteen-year-old Nai learned guitar on YouTube and won one million dollars, beating bankers stuck on autopilot. Even Doctor Ravi lost millions despite experience. Look at the London-educated boss whose aggressive Western bonuses crashed into Sri Lanka's warm second-home network culture, where inner comfort beats cold competition.",
+    keyTerms: ["US$1 million", "second home", "Network"],
     deepSheet: {
-      scholar: "Goffee & Jones (Communal, Network, Mercenary, Fragmented); Festinger (Cognitive Consonance > Dissonance)",
-      caseProof: "RB's survey proved local staff rejected uncapped P&G-style Mercenary commissions for a 'second home' Network culture, while Deepal watched BMICH Se Palika buyers (LKR 3,500–4,500).",
-      challengeEdge: "Critique Western mercenary bonus theory locally by pairing transformational trust for Stars (5–10%) with clear boundaries for Hostages (30–40%).",
-      radarWarning: "RB Case Gold: Tenure is not wisdom (RB lost millions too!)—always test cultural fit and build a Second Curve around age 35–45."
+      scholar: "Goffee & Jones (Communal, Network, Mercenary, Fragmented cultures); Festinger (Cognitive Consonance > Dissonance)",
+      caseProof: "RB's survey proved local staff rejected uncapped Mercenary commissions for a 'second home' Network culture, while LTL Transformers mined Customs HS codes and Deepal watched BMICH queues buying Se Palika (LKR 3,500–4,500).",
+      challengeEdge: "Challenge Western commission theory locally by pairing trust-building leadership for Stars (5–10%) with clear boundaries for Hostages (30–40%) while keeping inner comfort above clash (Cognitive Consonance > Dissonance).",
+      radarWarning: "RB Case Gold: Tenure is never automatic wisdom—always test cultural fit and build a fresh Second Curve around age 35–45."
     }
   },
   {
@@ -54,29 +48,26 @@ window.REELS_MRS = [
     accent: "amber",
     hook: "Does a LKR 250M Maybach Pass Science?",
     bigStat: "8 GATES",
-    beats: [
-      "Purposiveness, Rigor, Testability, Replicability keep inquiry focused, structured, and repeatable.",
-      "Precision uses G*Power; Objectivity blocks MD ego; Generalizability avoids tiny guesses.",
-      "Parsimony picks calm 10-wheeler logistics over flashy LKR 250M Maybach SUVs every time."
-    ],
-    examPunchline: "✍️ Clear all 8 Hallmarks, hit PIM's 5 A+ Beats, and keep answers Parsimonious.",
-    spokenScript: "Sekaran and Bougie enforce eight science gates before trusting any finding. Stay purposeful, rigorous, testable, replicable, precise with G Power, objective against the boss's ego, generalizable, and parsimonious. Never buy a two-hundred-fifty million rupee Maybach when a simple calm solution solves the exact business leak.",
-    keyTerms: ["G*Power", "Objectivity", "Parsimony", "8 Hallmarks"],
+    explain: "Before trusting any business study, Sekaran and Bougie require eight common-sense checks: clear purpose, careful method, testable claims, repeatable steps, proper sample sizing (using calculators like G*Power), neutral objectivity against the boss's ego, fair generalizability, and parsimony—meaning simple beats flashy. Chatting with five office buddies and buying an extravagant campaign breaks half those rules.",
+    picture: "Think of Parsimony like choosing a calm, dependable 10-wheeler lorry to haul cargo instead of buying a flashy 250-million-rupee Maybach SUV.",
+    examPunchline: "Clear Sekaran and Bougie's eight science checks—using G*Power for fair sample size, blocking executive ego with objectivity, and picking simple fixes over bloated spending.",
+    spokenScript: "Sekaran and Bougie require eight science checks before trusting any study. Stay purposeful, careful, testable, and repeatable. Size your sample fairly using G Power, stay objective against your boss's ego, generalize honestly, and choose simple fixes over flashy spending like a two-hundred-fifty-million-rupee Maybach.",
+    keyTerms: ["G*Power", "objectivity", "parsimony"],
     deepSheet: {
       scholar: "Uma Sekaran & Roger Bougie (2016/2018) — 8 Scientific Hallmarks",
-      caseProof: "Generalizing five hallway chats to 500 staff fails Generalizability, while buying a LKR 200–250M Maybach or 'Sellam na' truck slogans violates Parsimony.",
-      challengeEdge: "Remind examiners that absolute laboratory rigor bends in real firms, yet G*Power sizing and Objectivity still override executive bias.",
-      radarWarning: "PIM 5 A+ Beats (91+): Aim, named Scholars, Sri Lankan Example, Challenge theory, concrete Outputs & Outcomes—plus hand-written notes beat the 30% 3-hour recall drop!"
+      caseProof: "Generalizing five hallway chats to 500 staff fails Generalizability, while buying a LKR 200–250M Maybach or painting dramatic 'Sellam na' lorry slogans violates Parsimony.",
+      challengeEdge: "Acknowledge that real companies rarely achieve sterile laboratory perfection, yet proper G*Power sample sizing and Objectivity must still override executive ego.",
+      radarWarning: "PIM 5 A+ Beats (91+): crisp Aim, named Scholars, local Example, Theory Challenge, and concrete Outputs & Outcomes—plus handwritten notes beat the 30% 3-hour memory drop!"
     },
-    question: "An MD rejects a G*Power sample of 150, insists on 5 quick chats with friends, and orders a flashy LKR 250M Maybach PR campaign. Which Sekaran & Bougie hallmarks did he violate?",
+    question: "A Managing Director skips a proper G*Power sample of 150 staff, chats informally with five friendly managers instead, and orders a flashy LKR 250M Maybach PR campaign. Which science rules did he break?",
     options: [
       "Testability and Replicability only",
-      "Precision/Confidence, Generalizability, Objectivity, and Parsimony",
-      "Purposiveness and Ethical Consent forms",
-      "Cronbach's alpha and Reverse Coding"
+      "Precision (sample sizing), Generalizability, Objectivity, and Parsimony (simplicity)",
+      "Purposiveness and signed Ethics consent forms",
+      "Cronbach's alpha consistency and Reverse Coding"
     ],
     correctIdx: 1,
-    explanation: "Five friendly chats wreck Precision (no G*Power), Generalizability, and Objectivity (MD ego), while a flashy LKR 250M Maybach violates Parsimony (simple beats bloated)."
+    explanation: "Five friendly chats lack G*Power sample precision, cannot represent 500 staff (Generalizability), and serve boss ego (Objectivity), while a flashy LKR 250M Maybach breaks Parsimony—simple always beats bloated."
   },
   {
     id: "mr-04",
@@ -84,24 +75,22 @@ window.REELS_MRS = [
     type: "trap",
     tag: "#ZeroDefTrap",
     accent: "crimson",
-    hook: "Memorizing Definitions Scores Zero on Question Four",
+    hook: "Defining Terms Scores Zero on Question 4",
     bigStat: "0 MARKS",
-    beats: [
-      "Dr. RB gives zero marks for textbook definitions in Q4's 36-to-5 test.",
-      "Formal Research Ethics on Slide 8 is confirmed excluded from your final exam.",
-      "Write as a Functional Manager solving one minor in-house or outsourced n=1,000 study."
-    ],
-    examPunchline: "✍️ Skip Ethics essays and textbook definitions—walk through HOW a functional manager acts.",
-    spokenScript: "Stop memorizing glossary definitions tonight. On Question Four, Doctor Ravi gives zero marks for definitions and confirmed Slide Eight Ethics is excluded. Answer at functional manager level, explain step by step how the tool fixes a real business leak, and skip ethics completely.",
-    keyTerms: ["Ethics", "definitions", "HOW", "functional manager"],
+    explain: "Dr. Ravi gives zero marks for writing memorized textbook definitions in Question 4—he only rewards showing HOW a Functional Manager uses five of the ~36 course concepts on a real leak. Even better, formal Research Ethics from Slide 8 is confirmed NOT tested, so don't waste exam minutes writing consent-form essays.",
+    picture: "Imagine a cooking exam where you spend 20 minutes reciting the dictionary meaning of 'salt' instead of actually seasoning the curry.",
+    examPunchline: "Skip memorized definitions and excluded Slide 8 Ethics essays completely—walk step-by-step through HOW a Functional Manager applies each tool.",
+    spokenScript: "Save yourself huge exam stress tonight. On Question Four, Doctor Ravi awards zero marks for memorized definitions, and Slide Eight Research Ethics is officially excluded. Answer as a functional manager, walk step-by-step through how each tool fixes a real business leak, and skip ethics completely.",
+    keyTerms: ["HOW", "Functional Manager", "Ethics"],
     deepSheet: {
-      scholar: "Dr. Ravi Bamunusinghe (Session 1, Slide 6 & Slide 8 Rules)",
-      caseProof: "Writing 'Correlation measures co-variation' scores near zero, whereas explaining how a manager stops confusing r with causation before altering pay earns A+.",
-      challengeEdge: "Explain WHY functional managers separate minor internal diagnostics from major n = 1,000 studies outsourced to external agencies (Slide 6 #1).",
-      radarWarning: "CONFIRMED EXCLUDED: Ethics (Slide 8, S1) is NOT tested! Never pitch answers at clerk or board-philosopher level."
+      scholar: "Dr. Ravi Bamunusinghe (Session 1, Slide 6 & Slide 8 Exam Rules)",
+      caseProof: "Writing 'Correlation measures co-variation' scores near zero, while showing how a manager stops confusing co-movement with cause before changing shift pay earns A+.",
+      challengeEdge: "Explain why Functional Managers solve minor internal diagnostics in-house while outsourcing major 1,000-person national studies to vetted agencies (Slide 6 #1).",
+      radarWarning: "CONFIRMED EXCLUDED: Formal Research Ethics (Slide 8, S1) is NOT tested! Never pitch answers at clerk or ivory-tower board level."
     },
-    wrongLine: "Management research is an organized, systematic inquiry. Also researchers must sign Slide 8 Ethics consent forms first.",
-    rightLine: "As a functional manager, apply [Concept] step-by-step via HOW to diagnose one internal flaw—skipping excluded Slide 8 Ethics."
+    wrongLine: "Management research is an organized, systematic inquiry into a problem. Researchers must also prepare formal Slide 8 Ethics consent forms first.",
+    rightLine: "Acting as a Functional Manager, show HOW to apply each tool step-by-step on one live company issue—skipping excluded Slide 8 Ethics.",
+    whyItWorks: "Dr. Ravi gives zero marks for textbook definitions or excluded Slide 8 Ethics essays—marks go purely to manager action (HOW)."
   },
   {
     id: "mr-05",
@@ -109,21 +98,18 @@ window.REELS_MRS = [
     type: "case",
     tag: "#Dhammika30s",
     accent: "amber",
-    hook: "Thirty Seconds to Prove Your Business Gap",
+    hook: "Thirty Seconds to Prove Your Business Problem",
     bigStat: "30 SEC",
-    beats: [
-      "Dhammika Perera gives 30 seconds: prove 18% minus 10% turnover costs LKR 38M.",
-      "Ishikawa 5 Whys traced dinner fights past LKR 1,550 takeout to helper wages.",
-      "Dr. SD's sewing-operator PhD exposed reception ISO plaques hiding angry factory floors."
-    ],
-    examPunchline: "✍️ Trace Ishikawa 5 Whys to root causes and verify frontline workers before trusting bosses.",
-    spokenScript: "Dhammika Perera holds up three fingers: thirty seconds to prove the gap. A software firm bled thirty-eight million across an eight percent churn gap, while five whys traced dinner fights to underpaid helper wages. And Doctor Sakunthala proved sewing operators contradicted cozy manager praise.",
-    keyTerms: ["LKR 38M", "5 Whys", "sewing", "ISO"],
+    explain: "Investor Dhammika Perera holds up three fingers and gives you 30 seconds to prove the real problem—like a software firm losing LKR 38 million from an 8% turnover gap, or a 7:30 PM Colombo dinner fight traced by asking 'Why?' five times past greasy LKR 1,550 takeout to an underpaid helper leaving early. Meanwhile, Dr. Sakunthala proved factory managers praise their own budgets while sewing operators actually hate condescending basic training.",
+    picture: "Like buying greasy restaurant takeout every night instead of noticing your kitchen helper quit at 4:30 PM over a tiny pay shortfall.",
+    examPunchline: "Ask 'Why?' down to the controllable root cause, quantify the rupee gap in 30 seconds, and verify reality directly with frontline workers before trusting manager praise.",
+    spokenScript: "Dhammika Perera gives you thirty seconds to prove the gap. A software firm bled thirty-eight million rupees across an eight percent turnover gap, while asking why five times traced dinner fights to underpaid helper wages. And Doctor Sakunthala proved sewing operators contradicted cozy manager praise.",
+    keyTerms: ["30 seconds", "LKR 38 million", "sewing operators"],
     deepSheet: {
-      scholar: "Kaoru Ishikawa (1960s Fishbone & 5 Whys); Dr. Sakunthala (Apparel PhD Study)",
-      caseProof: "Freedom21 bled a 3% gap (5% vs. 2% = LKR 90M), Polishing unit churn hid behind averages, and O/L–A/L sewing operators felt insulted by condescending basic TQM training.",
-      challengeEdge: "Critique idealized 5-Why empowerment when root causes climb more than one rank level above the shop floor or when boss-biased surveys mask frontline truth.",
-      radarWarning: "Always stop 5 Whys around five steps (or one rank above) and triangulate secondary logs plus observation before handing out questionnaires!"
+      scholar: "Kaoru Ishikawa (1960s Fishbone & Five Whys); Dr. Sakunthala (Apparel PhD Study)",
+      caseProof: "Freedom21 lost a 3% gap (5% vs. 2% = LKR 90M), turnover hid inside one Polishing unit, and high-school educated (O/L–A/L) sewing operators felt insulted by basic training while ISO plaques hung in reception.",
+      challengeEdge: "Critique idealized Five Whys teamwork whenever root causes sit more than one rank level above the factory floor or boss-biased surveys hide worker reality.",
+      radarWarning: "Stop Five Whys around five steps (or one rank level above), and always check exit logs and watch the floor before handing out surveys!"
     }
   },
   {
@@ -135,19 +121,16 @@ window.REELS_MRS = [
     hook: "Never Put Numbers Inside Problem Statements",
     bigStat: "7 PARTS",
     visualChapId: "mrs-02",
-    beats: [
-      "Prove DIP across 3+ dates: Direction (unit), Intensity (LKR), Persistence (trend).",
-      "Draw 7 Chart parts: X, Y-axis, Legend, Trend, Mean, Industry, Double Bracket.",
-      "Keep Problem Statements number-free; put hard numbers inside PIM SMART 'To...' Objectives."
-    ],
-    examPunchline: "✍️ Put hard numbers in your 7-part Chart and SMART ROs—zero numbers inside Problem Statements.",
-    spokenScript: "Before claiming a problem, prove Direction, Intensity, and Persistence across three dates. Draw all seven Critical Chart parts, especially the Y axis label and double bracket students miss. Keep numbers and solutions out of your Problem Statement, then put hard targets inside SMART Objectives.",
-    keyTerms: ["DIP", "Y-axis", "Problem Statements", "SMART"],
+    explain: "Before calling anything a problem, prove DIP across three or more dates: Direction (which unit hurts), Intensity (rupees or percentage lost), and Persistence (not a one-day blip), then draw all seven parts of the Critical Chart—never forgetting the vertical Y-axis label! Keep your Problem Statement simple enough for a five-year-old with zero numbers and zero hidden solutions, saving exact numeric targets for your SMART Objectives.",
+    picture: "Think of a doctor describing chest pain cleanly without sneaking 'take 2 pills to cut pain 40%' into the diagnosis—numbers belong inside the target plan.",
+    examPunchline: "Put numbers in your 7-part Critical Chart (Actual Mean minus Industry Standard) and SMART 'To...' Objectives—never inside your Problem Statement.",
+    spokenScript: "Before naming a problem, prove direction, intensity, and persistence across three dates. Draw all seven Critical Chart parts, especially the vertical Y axis label students forget. Keep numbers and solutions completely out of your Problem Statement, then put hard numeric targets inside your SMART objectives.",
+    keyTerms: ["Y-axis", "Problem Statement", "SMART Objectives"],
     deepSheet: {
-      scholar: "Dr. Ravi Bamunusinghe (Session 2 Diagnostic & RFP Governance); Vilfredo Pareto (80/20)",
-      caseProof: "Plotting 2018–2021 turnover (15%, 19%, 18%, 20%) against a 10% standard makes the 8% Polishing gap instant; clothing complaints collapsed into 4 Pareto buckets = 80%.",
-      challengeEdge: "Textbook Slides 12/14 omit numbers in Research Objectives—which fails PIM's SMART rubric—and outsourced consultant studies fail without a 3-agency RFP and back-checks.",
-      radarWarning: "RB Exam Radar: ZERO numbers or disguised solutions ('to reduce...') in PS! Invite 3 agencies via RFP with field audits; remember Galen (1881) Rational/Emotional/Action."
+      scholar: "Dr. Ravi Bamunusinghe (Session 2 Diagnostic & Outsource Governance); Vilfredo Pareto (80/20 rule)",
+      caseProof: "Plotting 2018–2021 turnover (15%, 19%, 18%, 20% = 18% mean vs. 10% standard) shows the 8% gap instantly; 4 Pareto buckets explained 80% of clothing complaints.",
+      challengeEdge: "Textbook Slides 12/14 omit numbers in Research Objectives—which fails PIM's numeric SMART rule—and big outsourced studies fail without a 3-agency Request for Proposals (RFP) plus field audits.",
+      radarWarning: "RB Exam Radar: ZERO numbers or disguised fixes ('to reduce...') in Problem Statements! Note Galen (1881): Rational/Emotional love for a BMW vs. negative Action ('can't afford')."
     }
   },
   {
@@ -159,19 +142,16 @@ window.REELS_MRS = [
     hook: "Stop Treating Fever—Prove All Four Gaps",
     bigStat: "4 GAPS",
     visualChapId: "mrs-03",
-    beats: [
-      "Symptoms sit above water; root causes hide below the Symptom Iceberg.",
-      "Prove PELT: Performance drop, Empirical local gap, Literature clash, Theoretical missing link.",
-      "Connect academic rigor with factory KPIs through Straus and CIHR's two loops."
-    ],
-    examPunchline: "✍️ Quantify Performance, Empirical, Literature (+/-), and Theoretical gaps using Booth's three-part funnel.",
-    spokenScript: "Falling sales are fever above the Symptom Iceberg. Prove four gaps. Performance shows flat one point one percent share. Empirical shows missing local small-firm proof. Literature shows clashing studies. Theoretical exposes missing mediators inside Barney's model, feeding the C I H R loop.",
-    keyTerms: ["Symptom Iceberg", "Performance", "Literature", "Theoretical"],
+    explain: "Falling sales are just fever on top of an iceberg—to justify a serious study, Dr. Sakunthala wants four quantified gaps (PELT): a real Performance drop in company numbers, an Empirical gap missing Sri Lankan data, a Literature gap where published studies disagree, and a Theoretical gap where classic theory omits a key step. Linking those gaps back to floor action completes the two-loop academic-and-practice bridge.",
+    picture: "Like opening four locked doors before prescribing medicine: prove the patient's fever, missing local tests, doctors disagreeing, and the missing step in the textbook.",
+    examPunchline: "Quantify Performance, Empirical, conflicting Literature, and Theoretical gaps using ranked journals, Booth's Topic-Question-Why intro, and 1-to-1 alignment across Aim, RQs, and Objectives.",
+    spokenScript: "Falling sales are just fever above the iceberg. Prove four gaps for Doctor Sakunthala. Performance shows flat one point one percent export share. Empirical shows missing local small-firm proof. Literature shows studies disagreeing. Theoretical exposes missing steps in classic models, connecting campus rigor with factory fixes.",
+    keyTerms: ["Performance", "Empirical", "Literature"],
     deepSheet: {
-      scholar: "Straus et al. (2011) CIHR Two-Loop; Booth, Colomb & Williams (2008); Barney (1991) RBV",
-      caseProof: "SL apparel share stuck at 1.1% since 2000 & WEF fell 79→84 (P); zero SL SME data (E); Mechling 1995 vs. Varukolu 2009 export clashes (L); RBV omits tech mediation (T).",
-      challengeEdge: "Never fake data when a hypothesis gets rejected on the ground—explain honestly in Chapter 5 why Sri Lankan context broke Western assumptions.",
-      radarWarning: "SD Rule: Keep 1 broad Aim aligned 1-to-1 across Problem Statement, RQs, and Objectives, and frame introductions cleanly via Booth et al.'s three-part sentence."
+      scholar: "Straus et al. (2011) CIHR Two-Loop Knowledge Model; Booth, Colomb & Williams (2008); Barney (1991) Resource-Based View",
+      caseProof: "Sri Lankan apparel stuck at 1.1% global share since 2000 & World Economic Forum (WEF) rank fell 79→84 (Performance); zero local small-business (SME) data (Empirical); Mechling 1995 vs. Varukolu 2009 export clashes (Literature); Barney's Resource-Based View (RBV) omits tech mediation (Theoretical).",
+      challengeEdge: "Never fake data when a hypothesis fails in the field—explain honestly in Chapter 5 why local reality broke textbook expectations.",
+      radarWarning: "Dr. SD Rule: Keep 1 broad Aim aligned 1-to-1 across Problem Statement, Research Questions, and Objectives using Booth et al.'s three-part funnel."
     }
   },
   {
@@ -180,24 +160,22 @@ window.REELS_MRS = [
     type: "trap",
     tag: "#EmeraldIsNot",
     accent: "crimson",
-    hook: "Three Instant Fails in Dr. SD Projects",
+    hook: "Three Instant Fails in Dr. Sakunthala Projects",
     bigStat: "NO HIKE",
-    beats: [
-      "Emerald is a publishing house, NEVER a journal name on your reference list.",
-      "Dictionaries and random blogs fail academic rigor—cite Scopus, ABDC, or SLJM.",
-      "Never recommend 'raise salaries' or 'hire 10 staff' inside MBA Skills Projects."
-    ],
-    examPunchline: "✍️ Never cite dictionaries or 'Emerald Journal', and fix rosters or TNAs instead of salary hikes.",
-    spokenScript: "Three fast ways to fail Doctor Sakunthala. First, calling Emerald a journal when it is a publisher. Second, quoting dictionaries or blogs instead of Scopus, A B D C, or S L J M. Third, proposing pay raises instead of fixing rosters and training.",
-    keyTerms: ["Emerald", "Scopus", "raise salaries", "rosters"],
+    explain: "Students lose instant marks with Dr. Sakunthala in three ways: calling Emerald a journal (it is a publisher that prints many different journals!), quoting dictionaries or random blogs instead of peer-reviewed journals, and proposing lazy budget wishes like 'raise salaries' or 'hire ten staff' in a Skills Project.",
+    picture: "Calling Emerald a journal is like telling your boss you read the news inside 'Penguin Books' instead of naming the actual book or newspaper.",
+    examPunchline: "Cite vetted academic journal lists (Scopus, ABDC, or SLJM—never dictionaries or 'Emerald Journal'), and fix controllable levers like shift rosters and practical training.",
+    spokenScript: "Avoid three instant fails in Doctor Sakunthala's projects. First, Emerald is a publisher, never a journal name. Second, ban dictionaries and blogs, citing Scopus, A B D C, or S L J M papers instead. Third, never recommend raising salaries—fix shift rosters, training needs, and exit logs.",
+    keyTerms: ["publisher", "Scopus", "rosters"],
     deepSheet: {
       scholar: "Dr. Sakunthala (Session 3 & 4 Project Vetting Rules)",
-      caseProof: "Replacing 'give 25% raises and hire 10 QA staff' with practical O/L–A/L operator Training Needs Analyses, overtime roster audits, and exit logs wins full Skills Project marks.",
-      challengeEdge: "Executives cannot conjure payroll budgets at functional manager level, so controllable operational fixes outperform lazy budget wish-lists.",
-      radarWarning: "SD Hard Bans: ZERO dictionaries, ZERO blogs/predatory 4-day journals, NEVER write 'Published in Emerald Journal', NEVER propose pay hikes or hiring 10 staff!"
+      caseProof: "Swapping 'give 25% pay raises and hire 10 quality-check (QA) staff' for practical floor-level Training Needs Analyses, overtime roster audits, and exit logs wins full Skills Project marks.",
+      challengeEdge: "Functional managers rarely control company payroll budgets, so controllable process fixes outperform lazy budget wish-lists.",
+      radarWarning: "SD Hard Bans: ZERO dictionaries, ZERO blogs or 4-day predatory outlets, NEVER write 'Published in Emerald Journal', NEVER propose pay hikes or hiring 10 staff!"
     },
-    wrongLine: "According to the Oxford Dictionary in Emerald Journal, raise salaries 25% and hire 10 more QA inspectors immediately.",
-    rightLine: "Cite vetted ABDC/Scopus/SLJM studies (Emerald is a publisher!) and fix controllable rosters, onboarding TNAs, and exit logs."
+    wrongLine: "According to the Oxford Dictionary and a paper in Emerald Journal, management must raise operator salaries by 25% and hire 10 more QA staff.",
+    rightLine: "Cite vetted Scopus, ABDC, or SLJM journals (Emerald is a publisher, not a journal) and fix controllable levers like shift rosters, onboarding training, and exit logs.",
+    whyItWorks: "Dr. SD bans dictionaries, blogs, calling Emerald a journal, and lazy salary-hike wishes in Skills Projects—fix operations you can actually control."
   },
   {
     id: "mr-09",
@@ -207,29 +185,26 @@ window.REELS_MRS = [
     accent: "cobalt",
     hook: "Spot the Only Passing Problem Statement",
     bigStat: "0 NUMS",
-    beats: [
-      "A Problem Statement must read crystal clear to a five-year-old child.",
-      "Keep Problem Statements free of numbers, question marks, and disguised 'to reduce' fixes.",
-      "Save numeric targets like '18% to 10%' strictly for SMART Research Objectives."
-    ],
-    examPunchline: "✍️ Strip numbers, questions, and action fixes out of your Problem Statement completely.",
-    spokenScript: "Quick trap check. Doctor Ravi reads your Problem Statement like a hawk. Sneak a percent sign inside, ask a question, or hide a fix like must retrain clerks, and you drop marks immediately. Keep pain pure and simple, and move numeric targets into SMART objectives.",
-    keyTerms: ["Problem Statement", "numbers", "SMART", "disguised"],
+    explain: "Dr. Ravi wants a Problem Statement so clear a five-year-old child understands what hurts—with zero numbers, zero question marks, and zero disguised fixes like 'must retrain' or 'to reduce.' Save exact percentages and numeric deadlines for your SMART Research Objectives.",
+    picture: "Think of your Problem Statement like saying 'The roof leaks whenever it rains'—never 'Let's spend LKR 50,000 buying blue tiles tomorrow.'",
+    examPunchline: "Keep every percentage, rupee amount, question mark, and action fix completely out of your Problem Statement.",
+    spokenScript: "Quick exam trap check. Doctor Ravi reads your Problem Statement like a hawk. Slip a percent sign inside, end with a question mark, or hide a fix like must retrain clerks, and you lose marks immediately. State pure pain simply, and save numbers for SMART objectives.",
+    keyTerms: ["zero numbers", "Problem Statement", "SMART"],
     deepSheet: {
       scholar: "Dr. Ravi Bamunusinghe (Session 2 Statement & Objective Architecture)",
-      caseProof: "'Persistent voluntary employee departures in the Polishing Department undermine operational continuity' passes, while adding '18%' or 'raise pay' fails instantly.",
-      challengeEdge: "Separating pure problem symptom/pain from action verbs stops teams from jumping straight to LKR 1,550/day band-aids before root diagnosis.",
-      radarWarning: "5W2H Research Questions must name the Unit of Analysis (both leavers and stayers per Ajan at Union Bank); Objectives always begin with 'To...' plus hard numbers."
+      caseProof: "'Persistent voluntary employee departures in the Polishing Department undermine operational continuity' passes cleanly, while adding '18%' or 'raise pay' loses marks.",
+      challengeEdge: "Separating pure problem pain from disguised action verbs prevents teams from buying quick LKR 1,550/day band-aids before finding root causes.",
+      radarWarning: "What/Why/Who/Where (5W2H) Research Questions must state who is studied (both leavers and stayers per Ajan at Union Bank); Objectives always begin with 'To...' plus hard numbers."
     },
-    question: "Which Problem Statement obeys every single Dr. RB rule for the MBA 511 exam?",
+    question: "Which Problem Statement obeys every single Dr. Ravi rule for the closed-book exam?",
     options: [
-      "Turnover jumped from 15% to 20%, so HR must raise salaries to retain operators.",
-      "To reduce annual Polishing Department churn from 18% to 10% within 12 months.",
-      "Persistent voluntary employee departures across Western Province branches erode operational continuity.",
-      "Is low supervisor support causing 175 resignations worth LKR 38 million?"
+      "Staff turnover jumped from 15% to 20%, so HR must raise salaries to keep workers.",
+      "To reduce annual Polishing Department resignations from 18% to 10% within 12 months.",
+      "Persistent voluntary employee departures across Western Province branches erode service continuity.",
+      "Is weak supervisor support causing 175 exits worth LKR 38 million?"
     ],
     correctIdx: 2,
-    explanation: "Only Option C avoids numbers ('15%', '18%', '38M'), avoids disguised solutions ('must raise', 'To reduce'), and is a clean statement rather than a question."
+    explanation: "Only Option C contains zero numbers (no 15%, 18%, or 38M), zero disguised fixes ('must raise' or 'To reduce'), and is written as a clear statement rather than a question."
   },
   {
     id: "mr-10",
@@ -240,19 +215,16 @@ window.REELS_MRS = [
     hook: "Put Two Giants on One Witness Stand",
     bigStat: "< 30%",
     visualChapId: "mrs-04",
-    beats: [
-      "Never list 'Smith said X, Lee said Y'—synthesize themes via a Synthesis Matrix.",
-      "Put Dependent Variable FIRST (4+ pages), making 2+ giants debate via 5 C's.",
-      "Hit ≥12 ABDC/Scopus/SLJM papers (5+ recent), <30% Turnitin, zero bullets, Adopt validated scales."
-    ],
-    examPunchline: "✍️ Sequence your DV first, apply the 5 C's across 2+ giants, and Adopt validated scales.",
-    spokenScript: "Stop transcribing like a stenographer. Build a Synthesis Matrix, put your Dependent Variable first, and make two ranked giants argue using the five Cs. Vet twelve A B D C or Scopus papers, stay below thirty percent Turnitin, ban bullets, and adopt validated scales.",
-    keyTerms: ["Synthesis Matrix", "Dependent Variable", "5 C's", "validated scales"],
+    explain: "Listing 'Smith (2020) found X. Perera (2021) found Y' is acting like a passive note-taker—instead, build a Synthesis Matrix, write about your Dependent Variable (the problem you are trying to solve) FIRST, and make two or more ranked scholars debate in every paragraph using the 5 C's (Cite, Compare, Contrast, Critique, Connect). Also never invent survey questions yourself: adopt proven published scales so you don't accidentally measure weight on a thermometer.",
+    picture: "Instead of copying witness statements one by one like a clerk, act like a courtroom judge putting two scholars on the stand to argue in your own voice.",
+    examPunchline: "Introduce your Dependent Variable first across at least 12 vetted journals (under 30% Turnitin, zero bullet lists), apply the 5 C's, and adopt validated survey scales.",
+    spokenScript: "Stop copying papers like a stenographer. Build a synthesis matrix, put your Dependent Variable first, and make two ranked scholars debate using the five Cs: cite, compare, contrast, critique, and connect. Use twelve vetted journals, stay under thirty percent Turnitin, ban bullets, and adopt proven scales.",
+    keyTerms: ["Dependent Variable", "5 C's", "validated survey scales"],
     deepSheet: {
-      scholar: "Diana Ridley (2012, p. 2) 5 Functions; Johnson (2008) Connectors; Prof. Ajantha Scale",
-      caseProof: "Ranasinghe (MBA/23/6699) started with DV Task Performance before Knowledge Hiding, while Brent (2011) single-site bias contrasted cleanly against James (2014) longitudinal rigor.",
-      challengeEdge: "Balance seminal classics like Levitt (1960) against 5+ recent 3–5 year studies covering AI disruption, and NEVER invent quantitative Likert questions yourself.",
-      radarWarning: "SD Lit Quotas (20% + 5% APA 7th): ≥12 ABDC/Scopus Q1–Q2/SLJM sources (5+ recent); ≤30% Turnitin (incl. cover); ZERO bullets; 1-to-1 APA Reference list!"
+      scholar: "Diana Ridley (2012, p. 2) 5 Functions; Johnson (2008) Connectors; Prof. Ajantha's PIM Engagement Scale",
+      caseProof: "Ranasinghe (MBA/23/6699) started with Task Performance (the outcome) before Knowledge Hiding, while Brent (2011) single-site bias contrasted cleanly against James (2014) longitudinal rigor.",
+      challengeEdge: "Balance seminal classics like Levitt (1960) against 5+ recent studies covering AI shifts—and never invent quantitative survey items on a whiteboard.",
+      radarWarning: "SD Quotas (20% + 5% APA 7th): ≥12 top-ranked (ABDC, Scopus Q1–Q2, SLJM) sources (5+ recent), ≤30% Turnitin (incl. cover), ZERO bullets, 1-to-1 APA Reference list, and Dependent Variable FIRST (≥4 pages/construct)!"
     }
   },
   {
@@ -261,22 +233,19 @@ window.REELS_MRS = [
     type: "concept",
     tag: "#ToothpasteTest",
     accent: "cobalt",
-    hook: "Roll From the Bottom or Squeeze Middle",
+    hook: "Bottom-Roll Numbers vs. Middle-Squeeze Stories",
     bigStat: "2+2=?",
     visualChapId: "mrs-05",
-    beats: [
-      "Positivism rolls from the bottom (2+2=4): Deductive Quant uses Respondents and Correlations.",
-      "Constructivism squeezes middle (2+2=3 or 5): Inductive Qual uses Informants and Patterns.",
-      "Pair Core Q12 (4.0 benchmark) with 6-person rank-equal FGDs that log pauses."
-    ],
-    examPunchline: "✍️ Corroborate Quant (Respondents/Correlations) with Qual (Informants/Patterns)—never write 'correlation' in Qual!",
-    spokenScript: "Take the Toothpaste Test. Roll from the bottom for Positivism where two plus two equals four, using Respondents and Correlations. Squeeze the middle for Constructivism where two plus two equals three or five, using Informants and Patterns. Never write correlation inside qualitative sections.",
-    keyTerms: ["Positivism", "Constructivism", "Informants", "Core Q12"],
+    explain: "Positivism is the number-based approach believing one objective truth can be tested neatly (like rolling a toothpaste tube neatly from the bottom, gathering survey Respondents and Correlations). Constructivism is the story-based approach recognizing people see reality differently across social context (like squeezing toothpaste from the middle with Informants and Patterns)—pair both on the Wheel of Science using Gallup's 12-question check (Core Q12, 4.0 benchmark) and six-person equal-rank focus groups.",
+    picture: "Checking numbers without talking to staff is like seeing a falling bank balance without asking why—numbers show What happened, stories explain Why.",
+    examPunchline: "Pair Positivist surveys (Respondents and Correlations) with Constructivist focus groups (Informants and Patterns), never write 'correlation' in qualitative sections, and skip excluded philosophy definitions.",
+    spokenScript: "Take the toothpaste test. Positivism rolls neatly from the bottom, testing one objective truth using numbers, respondents, and correlations. Constructivism squeezes from the middle, exploring human stories using informants and patterns. Combine both on the Wheel of Science, and never write correlation inside qualitative sections.",
+    keyTerms: ["Positivism", "Constructivism", "Patterns"],
     deepSheet: {
-      scholar: "Wallace (Wheel of Science); Gallup Core Q12 (Action Standard = 4.0); Michelin 360 KPI",
-      caseProof: "Local MBA Core Q12 passed Basic Needs (4.1) while failing Teamwork (3.5, Q10 lowest) and Growth (3.6)—paired with two 6-person FGDs saving 3–40M LKR over ELM agencies.",
-      challengeEdge: "Remember self-serving bias (FGDs rate themselves 8–10/10 vs. peers 7–8/10) and Mala's 5/10 score proving AI transcripts erase pauses hiding real stress.",
-      radarWarning: "CONFIRMED EXCLUDED (RB S8): Ontology, Epistemology, Axiology definitions & Pragmatism are NOT tested! Never say 'correlation' in Qual; watch Melissa's pizza (Deductive vs Inductive)."
+      scholar: "Wallace (Wheel of Science); Gallup Core Q12 (Action Standard = 4.0); Michelin 360 check-in KPIs",
+      caseProof: "Local MBA Core Q12 batches cleared Basic Needs (4.1) while failing Teamwork (3.5, Q10 lowest) and Growth (3.6)—paired with two 6-person focus groups saving LKR 3–40M over external consulting (ELM) agencies.",
+      challengeEdge: "Watch out for self-serving bias (focus groups rate themselves 8–10/10 vs. peers 7–8/10) and log silent pauses manually (Mala's 5/10 score came from learning stress, not pay).",
+      radarWarning: "CONFIRMED EXCLUDED (RB S8): Abstract definitions of Ontology, Epistemology, Axiology, and Pragmatism are NOT tested! Never say 'correlation' in qualitative writing; remember Melissa's pizza (Deductive vs. Inductive)."
     }
   },
   {
@@ -285,31 +254,28 @@ window.REELS_MRS = [
     type: "quiz",
     tag: "#QualTrapQuiz",
     accent: "violet",
-    hook: "Which Exam Line Fails Dr. RB Instantly?",
+    hook: "Which Exam Sentence Loses Marks Instantly?",
     bigStat: "4.0 MIN",
-    beats: [
-      "Quant pairs Respondents + Interviewer + Hypotheses + statistical Correlations.",
-      "Qual pairs Informants + Moderator + Propositions + behavioral Patterns and logged pauses.",
-      "When Basic Needs hit 4.2 yet Teamwork hits 3.2, run homogeneous 6-person FGDs."
-    ],
-    examPunchline: "✍️ Pair Core Q12 gaps under 4.0 with two 6-informant homogeneous FGDs—banning 'qualitative correlation'.",
-    spokenScript: "Vocabulary radar check. Quant surveys pair Respondents with Interviewers testing Correlations. Qualitative groups pair Informants with Moderators uncovering Patterns. When Basic Needs clear four point zero while Teamwork drops to three point two, two equal-rank six-person focus groups uncover why cheaply.",
-    keyTerms: ["Informants", "Patterns", "4.0", "homogeneous"],
+    explain: "Dr. Ravi enforces strict wording rules between number studies and story studies: surveys use Respondents, Interviewers, Hypotheses, and statistical Correlations, whereas qualitative focus groups use Informants, Moderators, Propositions, and behavioral Patterns. When Gallup Core Q12 Teamwork drops below the 4.0 benchmark, run two equal-rank six-person focus groups and log silent pauses manually.",
+    picture: "Calling a focus-group observation a 'correlation' is like bringing a cricket bat onto a football pitch—wrong game, instant referee whistle.",
+    examPunchline: "Follow up sub-4.0 Core Q12 teamwork gaps with two equal-rank six-informant focus groups that log hesitations—and ban 'correlation' in qualitative text.",
+    spokenScript: "Watch this classic vocabulary trap. Quantitative surveys use respondents and correlations. Qualitative focus groups use informants, moderators, and patterns. When basic needs pass four point zero while teamwork drops to three point two, two equal-rank six-person focus groups uncover why cheaply without hiring pricey agencies.",
+    keyTerms: ["Informants", "Patterns", "focus groups"],
     deepSheet: {
       scholar: "Dr. Ravi Bamunusinghe (Session 3 & 8 Qualitative Language Rules)",
-      caseProof: "Sri Lankan teams often clear Basic Needs (>4.0) while showing <10% appreciation vs. 50%+ criticism—explaining why Q10 ('best friend at work') always sinks lowest.",
-      challengeEdge: "Avoid mixing directors and clerks in one focus group or outsourcing to LKR 20–40M ELM agencies when lean in-house Q12 + two FGDs fix it.",
-      radarWarning: "RB Radar [00:10:19]: Saying 'our focus group found a strong correlation' triggers an instant mark deduction—always write 'pattern' or 'relationship' in Qual!"
+      caseProof: "Sri Lankan teams often pass Basic Needs (>4.0) while showing <10% appreciation vs. 50%+ criticism, sinking Q10 ('best friend at work') lowest every time.",
+      challengeEdge: "Avoid mixing directors and clerks in one focus group (juniors freeze in fear) or outsourcing to LKR 20–40M agencies when lean internal tools fix it.",
+      radarWarning: "RB Radar [00:10:19]: Writing 'our focus group found a strong correlation' triggers an instant mark penalty—always write 'pattern' or 'relationship' in qualitative sections!"
     },
-    question: "A student runs Core Q12 across 60 clerks: Basic Needs = 4.2, Contributions = 3.5, Teamwork = 3.2 (Q10 lowest), Growth = 3.4. Which follow-up avoids RB's fatal traps?",
+    question: "A company scores Basic Needs = 4.2 on Gallup Core Q12, yet Teamwork drops to 3.2 and Growth to 3.4. What should the functional manager do next without breaking Dr. Ravi's rules?",
     options: [
-      "Run a 15-person mixed boss-and-clerk focus group and report strong qualitative correlations",
-      "Write a 4-page Ontology and Axiology essay before hiring a LKR 30M ELM agency",
-      "Run two rank-homogeneous 6-informant FGDs, build warmth before recording, and log pauses to uncover behavioral patterns",
-      "Stop inquiry immediately because Basic Needs cleared the 4.0 Action Standard"
+      "Run a 15-person mixed boss-and-clerk focus group and report 'strong qualitative correlations'",
+      "Write a four-page Ontology and Axiology essay before hiring a LKR 30M external agency",
+      "Run two equal-rank 6-informant focus groups, build warmth before recording, and log silent pauses to uncover behavioral patterns",
+      "Stop investigating immediately because Basic Needs cleared the 4.0 benchmark"
     ],
     correctIdx: 2,
-    explanation: "Basic Needs >4.0 with Teamwork/Growth <4.0 flags a transformational gap. Two 6-informant homogeneous FGDs avoid 'qualitative correlation', boss intimidation, and costly ELM bills."
+    explanation: "Basic Needs >4.0 paired with Teamwork <4.0 signals pay is fine while leadership and trust hurt. Equal-rank 6-informant focus groups avoid boss intimidation, skip the banned word 'correlation,' and save millions."
   },
   {
     id: "mr-13",
@@ -317,22 +283,19 @@ window.REELS_MRS = [
     type: "concept",
     tag: "#20MarkWire",
     accent: "amber",
-    hook: "MOD Hits Wire, MED Wears Its H-Hat",
+    hook: "Moderator Hits Wire, Mediator Wears H-Hat",
     bigStat: "20 MARKS",
     visualChapId: "mrs-06",
-    beats: [
-      "Guaranteed 20 marks (10+10): underline scenario terms and invent zero variables.",
-      "Place DV far right, IVs left, straight arrows pointing right—MOD hits the WIRE!",
-      "Put t₂ MED mid-path with H-hat ON TOP of box; write non-directional H1–H3."
-    ],
-    examPunchline: "✍️ Aim MOD onto WIRE, put MED's H-hat atop box, and match non-directional H1–H3.",
-    spokenScript: "Lock in Doctor Sakunthala's twenty marks. Underline paragraph terms only—zero invented variables. Put your Dependent Variable far right, predictors left, with straight arrows. Moderator hits the wire, Mediator wears its H hat atop its box, matching H one to H three.",
-    keyTerms: ["MOD hits", "WIRE", "H-hat", "non-directional"],
+    explain: "For Dr. Sakunthala's guaranteed 20-mark Conceptualisation question (10 diagram + 10 hypotheses), underline exact names from the plain paragraph only—put your Dependent Variable (final outcome) far right, Independent Variables (drivers) left, straight pointed arrows, a Moderator (a factor that strengthens or weakens a link) aiming onto the connecting WIRE, and any Mediator (a middle step at time t₂ showing how the effect travels) wearing its H-number ON TOP of its box. Match every numbered arrow 1-to-1 with neutral ('There is a relationship...') hypotheses.",
+    picture: "Picture a dimmer switch clamped onto the power wire (that's the Moderator changing brightness) and a middle relay runner wearing its H-number like a hat on top of its head (that's the Mediator).",
+    examPunchline: "Underline scenario words only, aim Moderators onto the connecting wire, put Mediator H-labels atop the box, write 1-to-1 neutral hypotheses, and challenge 'all else equal' (ceteris paribus).",
+    spokenScript: "Lock in Doctor Sakunthala's guaranteed twenty marks. Underline scenario variables only—never invent extra boxes. Put your final outcome far right and drivers left with straight arrows. Aim moderators straight onto the connecting wire, put each mediator's H label atop its box, and match hypotheses one to one.",
+    keyTerms: ["connecting wire", "H-number", "ceteris paribus"],
     deepSheet: {
-      scholar: "Uma Sekaran & Roger Bougie (2018, pp. 74–83); Sutha (2017) Controls; Bandara (2022)",
-      caseProof: "In Davis's (1989) TAM (H1–H14), Attitude (MED) sits mid-path wearing H atop its box while Age (MOD) hits the wire; adding Retention flips Loyalty from DV to MED.",
-      challengeEdge: "Challenge Causality Rule #3 (ceteris paribus): real Colombo traffic, family duties (Control variables), and age 60+ constraints break tidy textbook causality.",
-      radarWarning: "SD 20-Mark Guarantee: NO bold font cues on exam! NO theory-name recall required! Keep 'High/Low' out of boxes; sweep hypotheses 1-to-1 top-left downward!"
+      scholar: "Uma Sekaran & Roger Bougie (2018, pp. 74–83); Sutha (2017) Control Variables; Bandara (2022)",
+      caseProof: "In Davis's (1989) Technology Acceptance Model (TAM, H1–H14), Attitude (Mediator) sits in the middle with H atop its box while Age (Moderator) hits the wire; adding Retention shifts Loyalty from outcome to middle Mediator.",
+      challengeEdge: "Challenge textbook Causality Rule #3 (ceteris paribus, meaning 'all other things held equal'): real Colombo traffic, family duties (Control variables), and age 60+ limits disrupt neat classroom arrows.",
+      radarWarning: "SD 20-Mark Guarantee: NO bold font cues on exam! NO theory-name recall required! Sweep hypotheses 1-to-1 top-left downward!"
     }
   },
   {
@@ -344,19 +307,16 @@ window.REELS_MRS = [
     accent: "emerald",
     hook: "Snap the Moderator Onto the Exact Wire",
     bigStat: "LAB 1/4",
-    beats: [
-      "Toggle Mediator on or off and watch H-number land atop the MED box.",
-      "Test aiming Moderator into a box vs. clamping straight onto the IV→DV wire.",
-      "Verify every arrow points rightward so diagram numbers match hypotheses 1-to-1."
-    ],
-    examPunchline: "✍️ Practice on the 20-Mk Wire Canvas until Moderator-on-Wire and MED H-hat become automatic muscle memory.",
-    spokenScript: "Lab one is live. Open the twenty-mark Wire Canvas right now. Toggle the Mediator box and watch its H label land directly on top of the box. Test aiming the Moderator onto the wire versus hitting a box, and lock down those twenty guaranteed marks.",
-    keyTerms: ["wire", "MED", "Moderator", "1-to-1"],
+    explain: "Practice Dr. Sakunthala's #1 diagram rule hands-on: compare aiming a Moderator arrow into the right-hand Dependent Variable box (which falsely turns it into an ordinary driver and loses instant marks) versus clamping cleanly onto the connecting line.",
+    picture: "Think of clamping jumper cables straight onto the wire carrying current between battery and headlight—never onto the headlight glass itself.",
+    examPunchline: "Drill the 20-Mark Wire Canvas until aiming Moderators strictly onto the connecting line becomes effortless exam muscle memory.",
+    spokenScript: "Lab one is live. Open the twenty-mark wire canvas right now. Tap between hitting the outcome box, which costs instant diagram marks, versus clamping cleanly onto the connecting wire. Make that wire snap automatic muscle memory before walking into your exam hall.",
+    keyTerms: ["Moderator", "connecting line", "muscle memory"],
     deepSheet: {
       scholar: "Dr. Sakunthala (Session 6 Guaranteed 20-Mark Diagram Rules)",
-      caseProof: "In the Accounting smartboard case, 'Experience in bookkeeping → Timely action' moderated Confusion → Problems directly on the middle-to-right wire.",
-      challengeEdge: "Check embedded moderation carefully—sometimes a moderating variable alters IV→MED rather than MED→DV, changing your hypothesis numbering completely.",
-      radarWarning: "One arrow aimed at a box turns a Moderator into a plain IV and drops diagram marks immediately!"
+      caseProof: "In the Accounting smartboard case, 'Experience in bookkeeping → Timely corrective action' moderated Confusion → Problems directly on the middle-to-right connecting line.",
+      challengeEdge: "Watch closely for embedded moderation—sometimes a moderator changes the first half (driver → middle step) rather than the second half, shifting your numbering.",
+      radarWarning: "One arrow touching a variable box turns a Moderator into a plain driver and loses instant diagram marks!"
     }
   },
   {
@@ -367,19 +327,16 @@ window.REELS_MRS = [
     accent: "teal",
     hook: "He Taught Zero Words—Yet Changed Marks",
     bigStat: "MOD ≠ IV",
-    beats: [
-      "Dr. SD's scripts spilled in exam hall; supervisor Prasad Ganta calmed her panic.",
-      "He never altered study hours or clarity (MED), yet moderated Clarity → Marks.",
-      "In Supermarket Morale, Supplemental side income weakens ONLY the Pay → Morale wire."
-    ],
-    examPunchline: "✍️ Prove Moderator status whenever a variable alters link strength without sitting at t₂.",
-    spokenScript: "When Doctor Sakunthala's exam pages spilled across the floor, supervisor Prasad Ganta calmly let her reorder them. He never changed her study hours or clarity, yet he moderated whether clarity turned into marks. Just like supplemental side income weakens only pay-to-morale inside Colombo supermarkets.",
-    keyTerms: ["Prasad Ganta", "Supermarket", "moderated", "Morale"],
+    explain: "When Dr. Sakunthala's loosely tied exam sheets spilled in the hall, Chief Supervisor Prasad Ganta calmly told her to take her time—teaching zero words and changing neither her study hours (driver) nor her clarity (middle step), yet deciding whether clarity turned into passing marks (outcome). That makes him a living Moderator, just like extra side income weakens ONLY how strongly pay raises lift morale inside Colombo supermarkets.",
+    picture: "Like calm weather on race day: it didn't train the runner or build their stamina, yet it changes how strongly that training turns into a medal.",
+    examPunchline: "Spot a Moderator whenever an outside factor alters link strength without sitting as a middle step—aiming its arrow strictly onto that exact connecting wire.",
+    spokenScript: "When Doctor Sakunthala's exam sheets spilled on the floor, supervisor Prasad Ganta calmly told her to take her time. He taught nothing, yet moderated whether her clarity became marks. Just like supplemental side income weakens only the pay-to-morale wire inside Colombo supermarkets.",
+    keyTerms: ["Prasad Ganta", "Moderator", "side income"],
     deepSheet: {
       scholar: "Dr. Sakunthala (MBA Exam Hall Case & Colombo Supermarket Blueprint)",
-      caseProof: "Supermarket Morale has 3 left IVs (Working conditions, Pay scales, Vacation benefits) → Morale (right DV), with Supplemental side income striking ONLY Pay scales → Morale; PIM blind double-marking removes examiner moderation.",
-      challengeEdge: "Show how Fear appeals → Insurance intention is moderated by Anxiety, or SOP manuals → Rejects by Attitude—never guessing relationships outside the unbolded text.",
-      radarWarning: "Write safe Non-directional phrasing: 'Supplemental side income moderates the relationship between Pay scales and Morale'—matching H4 on your wire!"
+      caseProof: "Supermarket Morale puts 3 drivers left (Working conditions, Pay scales, Vacation benefits) → Morale (right outcome), with Supplemental side income striking ONLY Pay scales → Morale; PIM blind double-marking removes examiner moderation.",
+      challengeEdge: "Also check Fear appeals → Insurance intention (moderated by Anxiety) and standard rule manuals (SOPs) → Rejects (moderated by Attitude)—never drawing arrows outside the scenario text.",
+      radarWarning: "Write safe neutral moderation wording: 'Supplemental side income moderates the relationship between Pay scales and Morale'—matching H4 on your wire!"
     }
   },
   {
@@ -388,24 +345,22 @@ window.REELS_MRS = [
     type: "trap",
     tag: "#BoxHitTrap",
     accent: "crimson",
-    hook: "Aiming MOD at a Box Kills 10 Marks",
+    hook: "Moderator Hitting a Box Loses 10 Marks",
     bigStat: "10→0 PTS",
-    beats: [
-      "Students lose instant marks inventing 'Job Satisfaction' from memory outside the text.",
-      "Putting 'High Pay' in boxes or curving lines breaks SD's diagram rules.",
-      "Writing H2 on the arrow leaving Mediator violates her H-hat placement rule."
-    ],
-    examPunchline: "✍️ Ban invented variables, directional words in boxes, curved lines, and MOD hitting boxes.",
-    spokenScript: "Fastest way to blow easy Question One marks. Never invent Job Satisfaction from memory if the paragraph never names it. Never write High Pay inside a box, never curve crossing arrows, never aim a Moderator into a box, and never put H on Mediator arrows.",
-    keyTerms: ["invented", "boxes", "H-hat", "MOD"],
+    explain: "Four avoidable mistakes wreck easy Question 1 marks: inventing extra variables like 'Job Satisfaction' from memory, putting words like 'High' or 'Low' inside boxes, drawing curved crossing lines without arrowheads, or aiming a Moderator arrow into a box instead of the connecting wire.",
+    picture: "Think of your exam paragraph like a sealed LEGO bag: only build with the exact variable bricks named inside the paragraph—never smuggle extra bricks from home.",
+    examPunchline: "Use paragraph-only variable names (no 'High/Low'), straight pointed arrows, Moderators on the wire, and Mediator H-labels atop their box.",
+    spokenScript: "Avoid the four quickest ways to blow Question One. Never invent variables missing from the paragraph. Never write high or low inside a box. Never curve arrows or skip arrowheads. And never aim a moderator into a box—hit the wire, and keep mediator labels atop the box.",
+    keyTerms: ["invent", "wire", "box"],
     deepSheet: {
       scholar: "Dr. Sakunthala (Session 6 Top Exam Deductions)",
-      caseProof: "Aiming Supplemental side income directly into the Morale box falsely turns it into a fourth IV instead of moderating Pay scales → Morale.",
-      challengeEdge: "Default to Non-directional ('There is a relationship between...') rather than risky '+' or '−' directional claims unless the scenario explicitly dictates direction.",
-      radarWarning: "Checklist before turning the page: Straight arrows? Arrowheads present? Zero invented names? MOD on wire? MED H-number directly above/below MED box?"
+      caseProof: "Aiming Supplemental side income directly into the Morale box falsely turns it into a fourth driver instead of moderating Pay scales → Morale.",
+      challengeEdge: "Default to neutral ('There is a relationship between...') wording unless the scenario explicitly dictates positive or negative direction.",
+      radarWarning: "Final check before turning the page: straight lines, arrowheads on every arrow, zero invented names, Moderator on wire, Mediator H-number directly above or below its box!"
     },
-    wrongLine: "Draw [High Pay] and invented [Job Satisfaction], curve Moderator into Morale box, and write H2 on the MED arrow.",
-    rightLine: "Use underlined text only (no 'High'), straight arrowheads, MOD striking the Pay→Morale wire, and H-hat atop MED box."
+    wrongLine: "Draw [High Pay] and invented [Job Satisfaction], curve the Moderator arrow directly into the Morale box, and write H2 on the Mediator arrow.",
+    rightLine: "Use underlined paragraph names only (no 'High'), straight pointed arrows, Moderator hitting the Pay-to-Morale wire, and H-label atop the Mediator box.",
+    whyItWorks: "Only scenario-named variables count, words like 'High' break neutral boxes, and touching a box turns a Moderator into a plain driver."
   },
   {
     id: "mr-17",
@@ -413,22 +368,19 @@ window.REELS_MRS = [
     type: "concept",
     tag: "#ACTechFix",
     accent: "cobalt",
-    hook: "Why a 100% Happy Office Screams Danger",
+    hook: "Why a 100% Happy Survey Screams Danger",
     bigStat: "5/5 FEAR",
     visualChapId: "mrs-07",
-    beats: [
-      "Unanimous 5/5 praise screams 85% fear (Rodney Rocha Columbia, Dieselgate, Trust ~3.0).",
-      "Invert Saunders' Onion to match Quant (2) or Qual (Epoché, Ratnapala, Yin) first.",
-      "Apply Edmondson's Stage–Invite–Respond toolkit and finish with pure AC-technician fixes."
-    ],
-    examPunchline: "✍️ Treat 5/5 praise as fear, invite voice via Braintrust, and write AC-technician fixes.",
-    spokenScript: "If everyone ticks five out of five, celebrate nothing. Eighty-five percent workplace silence hid Shuttle Columbia and Dieselgate, while local trust sits near three. Invert Saunders' Onion, deploy Amy Edmondson's Stage, Invite, and Respond toolkit, and end with pure A C technician directives—zero waffle.",
-    keyTerms: ["5/5", "Saunders", "Edmondson", "AC-technician"],
+    explain: "When every worker ticks 5 out of 5 on a survey, celebrate nothing—it usually signals 85% fear-driven silence, like NASA's silent Shuttle Columbia engineers or local firms averaging 3.0 trust. Flip Saunders' Research Onion upside down to pick the right strategy for your problem first, use Amy Edmondson's three fearless steps (Set the Stage, Invite Voice, Respond Productively), and write closing recommendations like an AC technician fixing a unit—pure action, zero academic fluff.",
+    picture: "An AC repairman says 'change the condenser and refill the gas'—he never wastes your time giving a three-page lecture on the history of cooling.",
+    examPunchline: "Treat unanimous 5/5 praise as workplace fear, invite honest voice through blame-free team huddles, and write concrete AC-technician fixes with zero citations or waffle.",
+    spokenScript: "If every employee ticks five out of five, don't celebrate—fear creates eighty-five percent workplace silence, just like Shuttle Columbia. Use Amy Edmondson's fearless toolkit: set the stage, invite honest voice through safe huddles, and respond constructively. End recommendations like an A C technician: pure action, zero waffle.",
+    keyTerms: ["5 out of 5", "Edmondson", "AC technician"],
     deepSheet: {
-      scholar: "Amy C. Edmondson (2019); Saunders et al. (2015); Goffman (1957); Mead ('I'/'Me'); Putnam",
-      caseProof: "Prof. Ratnapala lived in Maharagama beggar rags (Ethnography), Lion Brewery ran 30-yr bar observation (92% share), and Pixar Braintrust + Anglo American lekgotla (2007) broke fear.",
-      challengeEdge: "Audit top-down PowerPoint fixes using Mead's 'I' vs. 'Me' (RB's collarless shirt at ITC Ratnadipa) and Putnam's Social Capital so staff don't fake 'Me' compliance.",
-      radarWarning: "RB 500-Word Recommendation Rule: ZERO intro, ZERO background, ZERO academic citations—pure operational WHO/WHAT/WHEN like an AC technician!"
+      scholar: "Amy C. Edmondson (2019); Saunders et al. (2015) Inverted Onion; Goffman (1957); Mead ('I'/'Me'); Putnam",
+      caseProof: "Prof. Ratnapala lived in Maharagama beggar rags (Ethnography), Lion Brewery watched bars for 30 years (92% share), VW Dieselgate silenced 40+ engineers, while Pixar Braintrust and Anglo American lekgotla circles broke fear.",
+      challengeEdge: "Check whether top-down PowerPoint fixes force fake polite 'Me' compliance instead of genuine buy-in (like RB wearing a collarless shirt at ITC Ratnadipa or Sahaspura neighbors sharing chairs).",
+      radarWarning: "RB 500-Word Recommendation Rule: ZERO intro, ZERO background, ZERO academic citations—pure WHO/WHAT/WHEN operational directives!"
     }
   },
   {
@@ -437,21 +389,18 @@ window.REELS_MRS = [
     type: "case",
     tag: "#MorningTea",
     accent: "amber",
-    hook: "Never Ask a Spouse to Rate Love 1–5",
+    hook: "Measure Love With a Morning Cup of Tea",
     bigStat: "6AM TEA",
-    beats: [
-      "Break abstract Love down C→D→E into morning bedside tea and caring during sickness.",
-      "Michelin turns 'tire quality' into 60,000+ km durability and zero wet-road skids.",
-      "Anuradhapura Prostinor-2 needed Snowball referrals; Ranatunga proved Equity beats Equality."
-    ],
-    examPunchline: "✍️ Decompose abstract drivers down C→D→E into daily habits, and deploy Snowball when taboo breaks frames.",
-    spokenScript: "Ask your spouse to rate love one to five and sleep on the couch. Turn love down C to D to E into morning bedside tea, like Michelin measuring tire durability. In Anuradhapura, Doctor Ravi used Snowball referrals when stigma broke official frames.",
-    keyTerms: ["C→D→E", "morning bedside tea", "Snowball", "Equity"],
+    explain: "You cannot measure abstract feelings straight off a checklist—ask your spouse to rate love 1 to 5 and you'll sleep on the couch! Instead, step abstract concepts down the CDIS ladder (Concept → Dimension → observable daily Indicator → Scale) into morning bedside tea or Michelin's 60,000-km tire durability; and when stigma breaks official lists like Family Planning Association's (FPA) Prostinor-2 study in Anuradhapura, use Snowball referral chains while remembering Ranatunga's rule that tailored Equity beats flat Equality.",
+    picture: "Love isn't a score on paper—it's bringing hot bedside tea at 6 AM; and Snowball sampling works like trusted friends introducing shy buyers no official list could ever find.",
+    examPunchline: "Break abstract concepts down Concept → Dimension → Indicator → Scale into visible daily habits, apply tailored Equity, and use Snowball referrals when stigma destroys official lists.",
+    spokenScript: "Ask your spouse to rate love one to five and you will sleep on the couch. Turn abstract concepts down into visible habits like morning bedside tea, or Michelin's tire durability. When taboo breaks official lists like Anuradhapura's study, Snowball referrals uncover hidden buyers fairly.",
+    keyTerms: ["morning bedside tea", "Snowball", "Equity"],
     deepSheet: {
-      scholar: "Dr. Ravi Bamunusinghe (Sessions 7 & 8: Michelin, Ranatunga & FPA Prostinor-2)",
-      caseProof: "Arjuna Ranatunga fired up Chaminda Vaas differently from gentle 'Malli' care for Murali (Equity ≠ Equality), while Anuradhapura Snowball uncovered O/L boys & 'wise girls' umbrella signals.",
-      challengeEdge: "Contrast Snowball necessity under stigma against Ilshan's lazy shirt-color class pick (which fails SRS) and supermarket Systematic sampling (every 10th of 600 shoppers).",
-      radarWarning: "Never confuse Convenience 'friends in canteen' sampling with Purposive Snowball referral chains used strictly when formal sampling frames fail!"
+      scholar: "Dr. Ravi Bamunusinghe (Sessions 7 & 8: Michelin, Arjuna Ranatunga, & FPA Prostinor-2)",
+      caseProof: "Arjuna Ranatunga fired up Chaminda Vaas differently from gentle 'Malli' care for Murali (tailored Equity ≠ flat Equality), while Anuradhapura Snowball uncovered O/L boys and 'wise girls' umbrella signals.",
+      challengeEdge: "Contrast genuine Snowball referral chains under stigma against Ilshan picking classmates lazily by shirt color (failing Simple Random Sampling) and supermarket Systematic sampling (every 10th of 600 shoppers).",
+      radarWarning: "Never confuse lazy 'friends in the canteen' convenience picks with Purposive Snowball referrals used strictly when official frames fail!"
     }
   },
   {
@@ -460,22 +409,19 @@ window.REELS_MRS = [
     type: "concept",
     tag: "#NOIR4Stairs",
     accent: "violet",
-    hook: "Climb NOIR Without Breaking Interval Spacing",
+    hook: "Climb the Four NOIR Steps Without Breaking Math",
     bigStat: "NOIR 4",
     visualChapId: "mrs-08",
-    beats: [
-      "Nominal codes (1=Female, 2=Male) are pure labels—compute modes or χ², never means.",
-      "Ordinal ranks steps unequally: 5-point/7-point Likert and coded Education 1–7 stay Ordinal.",
-      "Interval demands equal gaps (PandA's 5/10-yr brackets broke it); Ratio adds true zero."
-    ],
-    examPunchline: "✍️ Keep Likert and Education 1–7 Ordinal, guard uniform Interval brackets, and capture Ratio metrics raw.",
-    spokenScript: "Climb the four N O I R stairs cleanly. Nominal covers named buckets like gender. Ordinal covers unequal ranks like Likert items and education one to seven. Interval demands equal spacing—PandA Banking broke it mixing five and ten year brackets. Ratio adds true zero.",
-    keyTerms: ["Nominal", "Ordinal", "Interval", "Ratio"],
+    explain: "NOIR stands for four measurement steps: Nominal (pure name tags like gender or shift—never average these!), Ordinal (ranked steps with unequal gaps, including 1-to-5 agreement Likert scales and Education coded 1–7), Interval (equal spacing without a true zero, like temperature or uniform 5-year age brackets), and Ratio (equal spacing plus a real zero like rupees or years worked). Mixing 5-year and 10-year age brackets in PandA Banking broke Interval spacing and wrecked their math.",
+    picture: "Nominal is like football jersey numbers (number 10 isn't 'twice' number 5); Ratio is your wallet balance where 0 rupees literally means empty.",
+    examPunchline: "Keep Likert agreement items and Education 1–7 strictly Ordinal, guard uniform bracket widths so Interval holds, and collect raw Ratio pay and tenure numbers before grouping.",
+    spokenScript: "Climb the four N O I R measurement steps cleanly. Nominal covers pure labels like gender. Ordinal covers unequal rankings like Likert surveys and education one to seven. Interval demands equal gaps—PandA Banking broke it mixing five and ten year brackets. Ratio adds a true zero.",
+    keyTerms: ["Ordinal", "Interval", "Ratio"],
     deepSheet: {
-      scholar: "S. S. Stevens NOIR Scales; PandA 15-District Banking Survey Audit",
-      caseProof: "PandA's 15-district survey mixed 15–19 (5 yrs) with 25–34 (10 yrs)—destroying Interval math—while Dushan's height (5'11\") and LKR salary preserve true Ratio zero.",
-      challengeEdge: "While business researchers often average multi-item Likert constructs, strictly acknowledge Ordinal step inequality (and Ahn & Ettner's 1–8 card ranks) to defend non-parametric caution.",
-      radarWarning: "RB Pet Peeve [01:40:25]: Dr. RB rejects students boasting 500 surveys who misclassify NOIR scales or Education 1–7 in SPSS Variable View!"
+      scholar: "S. S. Stevens NOIR Measurement Ladder; PandA 15-District Banking Survey Audit",
+      caseProof: "PandA's 15-district survey mixed 15–19 (5 yrs) with 25–34 (10 yrs)—breaking Interval math—while Dushan's height (5'11\") and LKR salary keep a true Ratio zero.",
+      challengeEdge: "Even though managers often average multi-item Likert constructs, note their unequal Ordinal spacing (like Ahn & Ettner's forced 1–8 leadership card rankings).",
+      radarWarning: "RB Pet Peeve [01:40:25]: Dr. Ravi rejects students boasting 500 surveys who misclassify NOIR levels or Education 1–7 inside SPSS Variable View (where each column's data type is set)!"
     }
   },
   {
@@ -485,21 +431,18 @@ window.REELS_MRS = [
     labId: "noir",
     tag: "#NOIRLab",
     accent: "teal",
-    hook: "Sort Eight Survey Questions Across NOIR",
+    hook: "Sort Eight Questions Across the NOIR Ladder",
     bigStat: "LAB 2/4",
-    beats: [
-      "Test Gender (1/2) and Department buckets to prove why means break Nominal data.",
-      "Audit Education 1–7 and Likert 1–5 to lock in why ranks stay Ordinal.",
-      "Contrast uniform 5-year cohorts (Interval) against raw tenure and LKR salary (Ratio)."
-    ],
-    examPunchline: "✍️ Verify every survey item's NOIR level in Variable View before running a single SPSS mean.",
-    spokenScript: "Lab two is ready. Open the N O I R Scale Sorter and classify all eight live questions. Spot why department buckets stay Nominal, why education one through seven stays Ordinal, why equal five-year cohorts stay Interval, and why raw salary unlocks Ratio power.",
-    keyTerms: ["NOIR", "Ordinal", "Interval", "Ratio"],
+    explain: "Practice sorting eight live survey items across Nominal, Ordinal, Interval, and Ratio—catching why averaging department codes makes nonsense and why capturing raw rupees or tenure years gives your analysis maximum power.",
+    picture: "Think of SPSS Variable View like setting spreadsheet column formats (text tag vs. rupee currency) before typing a single row of answers.",
+    examPunchline: "Verify every question's NOIR measurement level in SPSS Variable View before running any average or test.",
+    spokenScript: "Lab two is ready. Open the N O I R scale sorter and classify eight real survey questions. Spot why department buckets stay Nominal, why education one through seven stays Ordinal, why equal five-year bands stay Interval, and why raw salary unlocks Ratio power.",
+    keyTerms: ["Nominal", "Ordinal", "Ratio"],
     deepSheet: {
       scholar: "Dr. Ravi Bamunusinghe (Session 8A Variable View NOIR Checklist)",
-      caseProof: "Collecting raw Ratio tenure (0.5, 3.0, 6.0 yrs) and income in LKR before grouping preserves full SPSS regression variance.",
-      challengeEdge: "Catch questionnaires that bracket income or age unevenly mid-instrument—once brackets lose uniform width, Interval statistics downgrade to Ordinal.",
-      radarWarning: "Never compute an 'average department = 2.41' because Variable View mislabeled Nominal codes 1–4 as Scale!"
+      caseProof: "Collecting raw Ratio tenure (0.5, 3.0, 6.0 yrs) and LKR income before grouping keeps full precision for regression tests.",
+      challengeEdge: "Catch surveys that change age or income bracket widths halfway down the page—uneven gaps instantly downgrade Interval data to Ordinal.",
+      radarWarning: "Never print an 'average department = 2.41' table because Variable View accidentally labeled Nominal codes 1–4 as Scale!"
     }
   },
   {
@@ -508,22 +451,19 @@ window.REELS_MRS = [
     type: "concept",
     tag: "#Broken37C",
     accent: "crimson",
-    hook: "A Broken Thermometer Can Still Read Consistently",
+    hook: "A Broken Thermometer Can Still Stay Consistent",
     bigStat: "37°C",
     visualChapId: "mrs-09",
-    beats: [
-      "Declare Unit of Analysis first (both leavers and stayers, never confuse with informant).",
-      "Outer Onion = Validity (πr²h; 37°C fails); Inner = Reliability (62/71/58 kg; DIG).",
-      "Justify n≥30, K&M (378), or G*Power; demand α≥0.70 while distrusting doctored 0.90+."
-    ],
-    examPunchline: "✍️ Lock Unit of Analysis across leavers and stayers, and separate Validity (πr²h) from Reliability (h).",
-    spokenScript: "Declare your Unit of Analysis first—checking both leavers and stayers, never confusing companies with interviewed bosses. On Saunders' Onion, outer Validity picks the right formula while inner Reliability stops Census bribery at a retired D I G's gate. Demand alpha zero point seven zero.",
-    keyTerms: ["Unit of Analysis", "Validity", "Reliability", "G*Power"],
+    explain: "Lock down your Unit of Analysis first—stating who your claim covers (such as whole companies, or both leavers and stayers—never confusing them with the boss interviewed), and size samples via proven rules like at least 30 people (n ≥ 30), Krejcie & Morgan tables, or G*Power. On Saunders' Onion, outer Validity checks whether you picked the right tool (like choosing volume πr²h instead of a 37°C broken thermometer), while inner Reliability checks steady execution (broken when a scared 2023 Census worker skipped a retired police chief's (DIG) gate and bribed Dr. Ravi).",
+    picture: "Like a broken thermometer reading 37°C every single morning even when you have a burning fever—super consistent (Reliable), completely measuring the wrong truth (Invalid)!",
+    examPunchline: "Match Unit of Analysis to your claim (including both leavers and stayers), separate outer Validity from inner Reliability, and skip excluded manual variance math.",
+    spokenScript: "Declare your unit of analysis first—studying both leavers and stayers, never confusing companies with interviewed bosses. Validity checks if your tool measures the right thing, unlike a broken thirty-seven degree thermometer. Reliability checks steady execution, wrecked when a scared census worker bribed outside a retired D I G's gate.",
+    keyTerms: ["Unit of Analysis", "Validity", "Reliability"],
     deepSheet: {
-      scholar: "Saunders et al. (2015) Onion; Krejcie & Morgan (25,000 → 378); Lee Cronbach",
-      caseProof: "A 37°C broken thermometer / 37.2°C scale fails Validity (wrong tool); jumping 62/71/58 kg & the 2023 Census enumerator bribing RB outside a retired DIG's gate fail Reliability.",
-      challengeEdge: "Separate dal-salt Causality (X → Y) from mutual Correlation (X ↔ Y), and interpret SD alongside Mean—noting zero hand variance (n−1) math hits the exam.",
-      radarWarning: "CONFIRMED EXCLUDED (S8): Manual Mean, Variance (n−1), and SD arithmetic are NOT tested! Focus 100% on Unit, n≥30/K&M/G*Power, Validity vs. Reliability, and α ≥ 0.70!"
+      scholar: "Saunders et al. (2015) Onion; Krejcie & Morgan (25,000 → 378); Ajan (Union Bank)",
+      caseProof: "A 37.2°C weight scale fails Validity (wrong tool); jumping 62/71/58 kg readings and the 2023 Census worker paying RB outside a retired DIG's gate fail Reliability.",
+      challengeEdge: "Separate dal-salt Causality (too much salt ruins curry) from mutual Correlation (two partners caring equally), and read Standard Deviation (SD) as spread alongside Mean.",
+      radarWarning: "CONFIRMED EXCLUDED (S8): Manual Mean, Variance (n−1), and Standard Deviation arithmetic are NOT tested—focus purely on Unit, sampling, Validity vs. Reliability!"
     }
   },
   {
@@ -535,19 +475,16 @@ window.REELS_MRS = [
     accent: "cobalt",
     hook: "Hit Bullseye Validity and Tight Reliability",
     bigStat: "LAB 3/4",
-    beats: [
-      "Inspect High Reliability + Low Validity: four darts grouped tightly off-center (37°C trap).",
-      "Spot Wobbly shots (scattered around center) vs. Trash (scattered completely off target).",
-      "Pair Good Both bullseye shots with Cronbach α ≥ 0.70 consistency checks."
-    ],
-    examPunchline: "✍️ Prove both outer construct Validity and inner measurement Reliability before trusting any correlation.",
-    spokenScript: "Jump into Lab Three: the Dartboard and Alpha Gate. Click through all four quadrants to see why four darts stuck tightly off-center equal the broken thirty-seven degree thermometer—reliable yet invalid. Only tight center bullseyes pass both outer Validity and inner Reliability together.",
-    keyTerms: ["Validity", "Reliability", "37°C", "α ≥ 0.70"],
+    explain: "Toggle between the broken 37°C thermometer (tight darts stuck off-center) and a true bullseye, then slide Cronbach's alpha—a 0-to-1 score showing whether survey questions on one topic agree consistently—past the 0.70 passing gate.",
+    picture: "Four darts clustered tightly on the corner wall miss the bullseye completely—consistent aim (Reliability), totally wrong target (zero Validity)!",
+    examPunchline: "Prove both valid construct design and reliable execution (Cronbach's alpha at least 0.70) before trusting any chart.",
+    spokenScript: "Jump into Lab three, the dartboard and alpha gate. Toggle between tight shots stuck off-center—our broken thirty-seven degree thermometer—and a true bullseye. Slide Cronbach's alpha past zero point seven zero to see why consistency and validity must both pass before trusting results.",
+    keyTerms: ["Validity", "Cronbach's alpha", "0.70"],
     deepSheet: {
       scholar: "Dr. Ravi Bamunusinghe & Dr. Sakunthala (Dartboard + Bathroom Scale Rigor Model)",
-      caseProof: "High Cronbach α (consistency) on self-invented or wrongly scoped questions creates a 'precise 37°C thermometer'—consistently measuring the wrong construct!",
-      challengeEdge: "Explain why clean field execution (fixed pay instead of census piece-rate incentives) protects inner Reliability as much as questionnaire wording protects outer Validity.",
-      radarWarning: "Remember Saunders' glass metaphor: Validity = picking volume formula πr²h instead of surface 2πrh; Reliability = measuring h accurately every single time!"
+      caseProof: "High Cronbach's α on self-made or mis-scoped questions builds a 'precise 37°C thermometer'—consistently measuring the wrong concept!",
+      challengeEdge: "Replacing piece-rate census perks with fixed pay protects inner Reliability just as adopting validated scales protects outer Validity.",
+      radarWarning: "Remember Saunders' glass metaphor: Validity = choosing cylinder volume πr²h instead of surface 2πrh; Reliability = measuring height h accurately every time!"
     }
   },
   {
@@ -556,24 +493,22 @@ window.REELS_MRS = [
     type: "trap",
     tag: "#ReverseCode",
     accent: "emerald",
-    hook: "Why Three-Hour Surveys Turn to Junk",
+    hook: "Why 3-Hour Surveys Turn Straight to Junk",
     bigStat: "7 → 1",
-    beats: [
-      "Screen CBSL, DCS, and Customs data via TARC before printing any primary survey.",
-      "Three-hour surveys turn to straight-line junk after 30 minutes—cap forms under 30.",
-      "Warm up before FGD consent, edit logically, and Reverse Code 7→1 BEFORE α."
-    ],
-    examPunchline: "✍️ Screen TARC first, keep surveys under 30 minutes, and Reverse Code negative items before α.",
-    spokenScript: "Three-hour imported surveys turn into straight-line garbage after thirty minutes in Sri Lanka. Screen secondary data via T A R C first, pilot under thirty minutes with back-check audits, build rapport before hitting record, log pauses, and reverse code seven to one before alpha.",
-    keyTerms: ["TARC", "30 minutes", "Reverse Code", "α"],
+    explain: "Screen free public TARC records (Timeliness, Accuracy, Relevance, Cost) before printing surveys, and keep forms under 30 minutes—imported 3-hour questionnaires turned into mindless straight-line junk after minute 30 in Sri Lanka. Warm up focus groups before asking permission to record, log pauses, and Reverse Code negatively worded items (flipping 7 down to 1) BEFORE running Cronbach's alpha.",
+    picture: "Think of Reverse Coding like flipping upside-down golf scores before adding them to bowling points—otherwise negative items cancel positive ones right out.",
+    examPunchline: "Check TARC public data first, cap surveys under 30 minutes with field audits, warm up before recording, and Reverse Code negative items (7→1) before running alpha.",
+    spokenScript: "Three-hour foreign surveys turned into straight-line garbage after thirty minutes in Sri Lanka. Check free T A R C records first, keep surveys under thirty minutes with field audits, build warmth before hitting record, and flip negative items seven to one before computing Cronbach's alpha.",
+    keyTerms: ["30 minutes", "TARC", "Reverse Code"],
     deepSheet: {
       scholar: "Sekaran & Bougie (Logical Data Editing); PandA Back-Checked/Scrutinised Field Audits",
-      caseProof: "Inferring marital status from two listed children's ages cleans logical blanks, while Transform/Recode (7–1 → 1–7) stops negative items like 'I dread work' from destroying α.",
-      challengeEdge: "Automated AI FGD transcripts erase uncomfortable silences that reveal hierarchy fear, and unpiloted foreign items induce mindless courtesy bias among office friends.",
+      caseProof: "Inferring marriage from two listed kids' ages cleans logical blanks, while Transform/Recode (7–1 → 1–7) stops negative items like 'I dread work' from crashing α.",
+      challengeEdge: "AI focus-group transcripts erase awkward pauses that expose workplace fear, and unpiloted foreign items trigger mindless courtesy ticks.",
       radarWarning: "RB Field Rule: NEVER flash a recorder cold before rapport warm-up! Lock NOIR types in Variable View and Reverse Code negative items BEFORE running Cronbach's α!"
     },
-    wrongLine: "Hand a 3-hour foreign survey to buddies, hit Record at second one, and run Cronbach's α without reverse coding.",
-    rightLine: "Audit TARC first, cap forms <30 min with Back-check audits, log pauses after warm-up, and Reverse Code 7→1 BEFORE α."
+    wrongLine: "Hand a 3-hour foreign survey to office friends, hit Record at second one, and run Cronbach's alpha without flipping negative items.",
+    rightLine: "Check TARC public data first, cap forms under 30 minutes with field audits, warm up before recording, and Reverse Code negative items (7→1) before alpha.",
+    whyItWorks: "Fatigue past 30 minutes produces straight-line junk, and unflipped negative statements move backwards and destroy reliability."
   },
   {
     id: "mr-24",
@@ -581,31 +516,28 @@ window.REELS_MRS = [
     type: "quiz",
     tag: "#CleanQuiz",
     accent: "amber",
-    hook: "Why Did Cronbach Alpha Crash to 0.18?",
+    hook: "Why Did Cronbach's Alpha Crash to 0.18?",
     bigStat: "α = 0.18",
-    beats: [
-      "Negative statements pull upside down against positive items, crashing α toward 0.18.",
-      "Transform/Recode flips 7-to-1 into 1-to-7 before averaging or computing reliability.",
-      "Mixed supervisor-clerk FGDs plus unconsented cold recordings poison qualitative truth."
-    ],
-    examPunchline: "✍️ Run Transform/Recode (7–1 → 1–7) on negative items and enforce homogeneous FGD rank before analyzing.",
-    spokenScript: "Watch out for the zero point one eight alpha crash. When a scale mixes positive items with I dread coming to work each morning, skipping reverse coding cancels out the score. Flip negative items inside S P S S first, and keep focus groups rank-equal.",
-    keyTerms: ["0.18", "Transform/Recode", "negative", "FGD"],
+    explain: "Cronbach's alpha checks whether all survey items inside one topic agree in the same direction (0.70 or higher passes). When positive items mix with a negative statement like 'I dread coming to work each morning,' forgetting to flip the negative score (7 down to 1) inside SPSS makes scores cancel out and crashes alpha toward 0.18.",
+    picture: "Imagine measuring a basketball team's height while one player stands upside down—averaging without flipping their number ruins the whole score.",
+    examPunchline: "Always lock NOIR levels in Variable View and Transform/Recode negatively worded items (7–1 → 1–7) before calculating Cronbach's alpha.",
+    spokenScript: "Watch out for the zero point one eight alpha crash. When positive questions mix with a negative line like I dread coming to work, skipping reverse coding makes answers cancel each other out. Flip negative items inside S P S S first, and keep focus groups rank-equal.",
+    keyTerms: ["Cronbach's alpha", "0.18", "flip"],
     deepSheet: {
       scholar: "Dr. Ravi Bamunusinghe (Session 8C/9A SPSS Data View & Cleaning Protocol)",
-      caseProof: "In a 5-item Job Satisfaction scale (1–7), forgetting to reverse-code Item 4 ('I dread work') collapses internal consistency from ≥0.70 down to 0.18.",
-      challengeEdge: "Even after reverse coding, watch for suspiciously perfect 0.94+ alphas indicating straight-lined fatigue from surveys running past Sri Lanka's 30-minute cliff.",
-      radarWarning: "Two mandatory field checks: Variable View NOIR verification + Transform/Recode BEFORE Cronbach's α!"
+      caseProof: "In a 5-item Job Satisfaction scale (1–7), skipping reverse coding on Item 4 ('I dread work') collapses reliability from ≥0.70 down to 0.18.",
+      challengeEdge: "Even after flipping negative items, treat suspiciously uniform 0.94+ alphas as a clue of straight-lined fatigue from overly long forms.",
+      radarWarning: "Two mandatory pre-analysis gates: Variable View NOIR check + Transform/Recode BEFORE Cronbach's α!"
     },
-    question: "An analyst averages five Job Satisfaction items (1–7), including 'I dread coming to work each morning', and Cronbach's α crashes to 0.18. What essential cleaning step was skipped?",
+    question: "A Human Resources (HR) analyst averages five Job Satisfaction questions (1–7 scale), including 'I dread coming to work each morning,' and Cronbach's alpha crashes to 0.18. Which cleaning step was skipped?",
     options: [
-      "Running Kruskal-Wallis instead of a two-tailed t-test",
-      "Transforming and reverse-coding negatively worded items (7–1 → 1–7) before computing α",
-      "Checking TARC accuracy on Central Bank inflation figures",
-      "Turning Ordinal Likert ratings into Nominal department codes"
+      "Running Kruskal-Wallis instead of an independent t-test",
+      "Reverse coding the negatively worded item (flipping 7 down to 1) before calculating Cronbach's alpha",
+      "Checking TARC timeliness on Central Bank economic (GDP) figures",
+      "Converting Ordinal Likert scores into Nominal department buckets"
     ],
     correctIdx: 1,
-    explanation: "Negative statements pull against positive ones; failing to run Transform/Recode (7–1 → 1–7) cancels out variance and crushes Cronbach's alpha down toward 0.18."
+    explanation: "Negative statements pull opposite to positive items; failing to flip (Transform/Recode 7–1 → 1–7) cancels out variance and collapses Cronbach's alpha down toward 0.18."
   },
   {
     id: "mr-25",
@@ -613,45 +545,39 @@ window.REELS_MRS = [
     type: "case",
     tag: "#NDAPlant",
     accent: "cobalt",
-    hook: "SPSS Killed Gossip and Exposed Evening Shift",
-    bigStat: "n = 174",
-    beats: [
-      "NDA Plant (N=360, n=174): 60.9% of exits hit Production, Sales, and Marketing core.",
-      "Gender t-test p=0.461 cleared bias yet hid a dismal 2.38/5 Distributive Justice mean.",
-      "Shift ANOVA (F=3.327, p=0.038) isolated Evening Shift while rank and contracts cleared."
-    ],
-    examPunchline: "✍️ Look behind non-significant p=0.461 tests to spot dismal 2.38/5 means and the p=0.038 Evening Shift.",
-    spokenScript: "Inside N D A Plant, one hundred seventy-four surveys showed sixty point nine percent of exits hit Porter's revenue core. Gender p equals zero point four six one hid two point three eight pay pain, while zero point zero three eight exposed Evening Shift.",
-    keyTerms: ["60.9%", "p=0.461", "2.38/5", "p=0.038"],
+    hook: "How Real Stats Exposed NDA's Evening Shift",
+    bigStat: "p = 0.038",
+    explain: "Think of the p value as the chance a survey gap happened by pure coin-flip luck—anything under 0.05 (under 5% odds of luck) means the pattern is real! At NDA manufacturing plant (174 workers out of 360), 60.9% of exits hit core money-making teams (Production, Sales, Marketing); the shift test scored p = 0.038 (real Evening Shift pain!), while Gender scored p = 0.461 (over 0.05—meaning men and women felt equally underpaid at a dismal 2.38 out of 5!).",
+    picture: "If two roommates both starve equally (p = 0.461), having zero difference between them doesn't mean anyone ate—check their 2.38 out of 5 hunger score!",
+    examPunchline: "Use p < 0.05 to confirm real gaps like the Evening Shift (p = 0.038), and always check raw averages against midpoint 3.0 so p = 0.461 never hides 2.38/5 pay pain.",
+    spokenScript: "Think of p under zero point zero five as proving a gap is real, not luck. At N D A Plant, most exits hit revenue teams. Shift testing hit zero point zero three eight, exposing Evening Shift, while gender zero point four six one hid two point three eight pay pain.",
+    keyTerms: ["p = 0.038", "2.38 out of 5", "60.9%"],
     deepSheet: {
-      scholar: "Dr. Ravi Bamunusinghe (Session 9B NDA Plant Case, n = 174 of N = 360); Michael Porter",
-      caseProof: "Production (28.1%) + Sales (25.3%) + Marketing (7.5%) = 60.9% Valid %; 39% seniors (>6 yrs) vs. 41% newcomers (<3 yrs); Designation p=0.288 & Shift×Contract χ² p=0.314 cleared excuses.",
-      challengeEdge: "Statistical parity (p=0.461) does NOT equal organizational health—2.379/5 sits far below midpoint 3.0, explaining Vimala-style contractor 'work-to-rule' friction.",
-      radarWarning: "Read Valid % (ignoring blanks) onto Porter's Value Chain, never dismiss p>0.05 without checking raw Means against 3.0, and focus on Evening Shift lighting/transport/supervision!"
+      scholar: "Dr. Ravi Bamunusinghe (Session 9B NDA Plant Case, n = 174 of N = 360); Michael Porter (Value Chain)",
+      caseProof: "Production (28.1%) + Sales (25.3%) + Marketing (7.5%) = 60.9% Valid Percent (ignoring blank rows) in Porter's primary revenue core, with 39% seniors (>6 yrs) clashing against 41% newcomers (<3 yrs); Designation (p=0.288) and Contract Chi-Square (p=0.314) cleared excuses.",
+      challengeEdge: "Statistical parity between genders (p = 0.461) never equals workplace health—2.379/5 sits far below midpoint 3.0, explaining Vimala-style contractor slowdowns.",
+      radarWarning: "Read Valid % (after removing blanks) onto Porter's Value Chain, never ignore raw Means below 3.0 behind p > 0.05, and fix Evening Shift lighting, canteen, and transport!"
     }
   },
   {
     id: "mr-26",
     course: "mrs",
     type: "concept",
-    tag: "#R2Mystery",
+    tag: "#CorrVsCause",
     accent: "violet",
-    hook: "Significance Hides a 70 Percent Blind Spot",
-    bigStat: "70% GONE",
+    hook: "Moving Together (r) Does Not Prove Cause",
+    bigStat: "r ≠ β",
     visualChapId: "mrs-11",
-    beats: [
-      "All 4 correlated (Job Sat r=-0.535), yet regression dropped 3 leaving only β=-0.371.",
-      "F=16.717 (p=0.0001) scored R²=0.300—meaning 70% of turnover drivers lie OUTSIDE the model.",
-      "Pitch Knaflic's clutter-free Big Idea to the COO—zero SPSS syntax or hand math."
-    ],
-    examPunchline: "✍️ Separate r from β and pitch R²=0.300's 70% missing clue via Knaflic's Big Idea.",
-    spokenScript: "Job Satisfaction correlated at negative zero point five three five, yet regression kept only beta negative zero point three seven one. Even with R squared equal to zero point three zero zero, seventy percent sits outside—like migration and overtime. Pitch Knaflic's clutter-free Big Idea.",
-    keyTerms: ["r=-0.535", "β=-0.371", "R²=0.300", "Big Idea"],
+    explain: "Pearson r checks whether two numbers merely move together in a pair—for example, lower Job Satisfaction (r = −0.535) moves alongside higher quitting—yet moving together never proves cause, and overlapping suspects double-count each other. Putting all four suspects into Multiple Regression together measures each one's own remaining pull (beta, β), dropping three overlapping variables and leaving Job Satisfaction (β = −0.371) as the main modeled driver (after verifying Cronbach's alpha ≥ 0.70, while distrusting suspiciously perfect 0.90+ alphas!).",
+    picture: "Ice cream sales and sunburns climb together every summer (high r!), yet ice cream never burns skin—regression puts heat, sun, and ice cream in one room to isolate the real pull.",
+    examPunchline: "Never treat Pearson r as proof of cause; read Multiple Regression beta weights to isolate unique drivers—and flag suspiciously uniform 0.90+ alphas as fatigue or doctored data.",
+    spokenScript: "Correlation r only shows two numbers moving together, like ice cream sales and sunburns—never proof of cause. When all four suspects enter regression together, three overlapping guesses drop out, leaving Job Satisfaction beta at negative zero point three seven one. Also trust alphas above zero point seven zero, yet question ninety-plus.",
+    keyTerms: ["Pearson r", "Multiple Regression", "beta"],
     deepSheet: {
-      scholar: "Cole Nussbaumer Knaflic (2020/2022); Nancy Duarte (2010) Big Idea (POV + stakes + 1 sentence)",
-      caseProof: "At NDA Plant, Pearson r (-0.535, -0.357 Justice, +0.328 Burnout, -0.274 Job Char) collapsed in multiple regression (p > 0.14 for 3 items), leaving 70% variance to external migration/overtime pay.",
-      challengeEdge: "Explain why F=16.717 (p=0.0001) creates false board certainty—funding only internal workshops ignores the 70% external market pull.",
-      radarWarning: "CONFIRMED EXCLUDED (S9): ZERO SPSS syntax or coding tested on exam! Pitch Knaflic's 6 steps directly to the decision-maker (e.g., Head of Retail or Plant COO)."
+      scholar: "Dr. Ravi Bamunusinghe (Session 9B Analysis Proper Steps 1, 4 & 5)",
+      caseProof: "At NDA Plant, all 4 bivariate correlations hit (Job Sat −0.535, Justice −0.357, Burnout +0.328, Job Char −0.274), yet regression dropped 3 suspects (p > 0.14) leaving only Job Satisfaction (β = −0.371, p = 0.000).",
+      challengeEdge: "Explain why messy Sri Lankan survey data naturally produces α = 0.65–0.85, whereas repeated α ≥ 0.90 across every scale signals straight-lined fatigue or fabricated sheets.",
+      radarWarning: "CONFIRMED EXCLUDED (S9): ZERO SPSS syntax or coding tested on the exam—interpret the numbers like a Chief Operating Officer (COO)!"
     }
   },
   {
@@ -663,45 +589,40 @@ window.REELS_MRS = [
     accent: "emerald",
     hook: "Decode Six Live NDA Plant Output Cards",
     bigStat: "LAB 4/4",
-    beats: [
-      "Step through α≥0.70 (≠0.90+), 60.9% Valid %, and 2.379/5 hiding behind p=0.461.",
-      "Compare H2 Evening Shift (p=0.038) against Pearson r=-0.535 and β=-0.371.",
-      "Read R²=0.300 as a 70% external gap and prescribe Monday AC-technician actions."
-    ],
-    examPunchline: "✍️ Walk RB's 5 Analysis Proper gates cleanly to convert SPSS tables into Monday operational action.",
-    spokenScript: "Final lab: S P S S Detective. Read six live N D A Plant cards without coding. Spot fake zero point nine alphas, rescue the sixty point nine percent core, catch two point three eight pay pain, fix Evening Shift, and solve seventy percent.",
-    keyTerms: ["60.9%", "2.379/5", "p=0.038", "R²=0.300"],
+    explain: "Read all six executive NDA Plant tables like a Chief Operating Officer—catching fake 0.90+ alphas, protecting the 60.9% revenue core, spotting 2.38/5 pain behind p = 0.461, fixing the Evening Shift (p = 0.038), separating r from beta, and acting on the 70% gap outside R² = 0.300—with zero SPSS code needed.",
+    picture: "Like reading warning lights on your car dashboard and pulling over to fix the engine—zero computer programming required.",
+    examPunchline: "Follow Dr. Ravi's five executive checks cleanly so every SPSS table turns straight into Monday operational fixes.",
+    spokenScript: "Final lab, S P S S Detective. Step through six live N D A Plant tables without writing one line of code. Catch fake ninety-plus alphas, protect the sixty point nine percent revenue core, spot hidden pay pain, fix the evening shift, and act on the missing seventy percent.",
+    keyTerms: ["60.9%", "Evening Shift", "70%"],
     deepSheet: {
       scholar: "Dr. Ravi Bamunusinghe (5-Step Analysis Proper Executive Pipeline)",
-      caseProof: "Each SPSS card maps statistical evidence directly to AC-technician steps: equalize Evening Shift facilities, launch external salary/overtime benchmarks, and pair >6-yr seniors with <3-yr newcomers.",
-      challengeEdge: "Contrast bivariate r overlap against unique regression β weights so managers stop funding redundant drivers.",
-      radarWarning: "Never end any SPSS answer with vague 'political talk' or 'more research is needed'—specify exact Monday deliverables!"
+      caseProof: "Each SPSS card connects table evidence straight to Monday AC-technician moves: equalize Evening Shift facilities, launch external salary/overtime benchmarks, and pair >6-yr seniors with <3-yr newcomers.",
+      challengeEdge: "Contrast overlapping bivariate r correlations against unique regression β weights so executives stop funding duplicate workshops.",
+      radarWarning: "Never end an SPSS answer with vague 'political talk' or 'more research is needed'—give specific Monday actions!"
     }
   },
   {
     id: "mr-28",
     course: "mrs",
     type: "trap",
-    tag: "#DoMoreTrap",
+    tag: "#R2MysteryTrap",
     accent: "crimson",
-    hook: "Never End Saying Do More Research",
-    bigStat: "NO SYNTAX",
-    beats: [
-      "Saying 'p=0.461 means pay is fine' misses universal 2.38/5 pain across both genders.",
-      "Writing SPSS syntax or hand SD math wastes time on confirmed excluded mechanics.",
-      "Ending an SPSS memo with 'do more research' fails RB's AC-technician rubric."
-    ],
-    examPunchline: "✍️ Skip SPSS syntax and 'do more research' clichés—deliver Monday shift, pay-audit, and pairing actions.",
-    spokenScript: "Stop falling for three S P S S traps. Never claim p equals zero point four six one proves fair pay when the mean sits at two point three eight. Never memorize SPSS syntax or hand math. And never end saying do more research.",
-    keyTerms: ["p=0.461", "2.38/5", "syntax", "do more research"],
+    hook: "R² = 0.30 Leaves 70% Outside Your Model",
+    bigStat: "70% OUT",
+    explain: "Even when a regression looks statistically significant, R² (R-squared) reveals how much of the problem your survey actually captured: R² = 0.30 means your questions only explain 30% of quitting, leaving 70% driven by outside realities like Sri Lankan overseas migration and overtime pay! Never end an SPSS memo saying 'do more research'—pitch Knaflic's clutter-free Big Idea with immediate Monday actions directly to the Chief Operating Officer (COO).",
+    picture: "Like shining a small flashlight across 30% of a dark warehouse—great for the leak you lit up, yet warning you that 70% of the room sits outside your beam!",
+    examPunchline: "Read R² = 0.30 as 30% explained and 70% missing outside the model, pitch Knaflic's 1-sentence Big Idea to the boss, and never say 'do more research.'",
+    spokenScript: "Stop falling for the R squared trap. Even when a regression looks statistically significant, R squared equal to zero point three zero means your survey only explains thirty percent—seventy percent sits outside, like migration and overtime pay. Pitch Knaflic's clear Big Idea with Monday fixes, and never say do more research.",
+    keyTerms: ["R² = 0.30", "70%", "do more research"],
     deepSheet: {
-      scholar: "Dr. Ravi Bamunusinghe (Session 9B Executive Action & Exam Exclusions)",
-      caseProof: "Replacing 'do more research' with equalizing Evening Shift canteen/lighting/transport, commissioning an external salary/overtime audit, and senior-newcomer pods flips a C+ memo to 91+.",
-      challengeEdge: "Distinguish statistical significance (does group A differ from B?) from practical significance (are both groups drowning below midpoint 3.0?).",
-      radarWarning: "RB Exam Gold: ZERO SPSS syntax! ZERO manual variance/SD math! STRICT BAN on 'do more research'!"
+      scholar: "Cole Nussbaumer Knaflic (2020/2022) Storytelling with Data; Nancy Duarte (2010) Big Idea (Point of View + stakes + 1 sentence); Dr. RB S9B",
+      caseProof: "NDA Plant's Model Summary (F = 16.717, p = 0.0001, R² = 0.300) creates false certainty if leaders fund only morale workshops and ignore the 70% external market pull.",
+      challengeEdge: "Explain why Knaflic cuts 30 noisy tables down to one decision-maker visual (like pitching a $500 3-month retail pilot directly to the Head of Retail).",
+      radarWarning: "CONFIRMED EXCLUDED (S9): ZERO SPSS syntax or hand math! STRICT BAN on ending answers with 'do more research'!"
     },
-    wrongLine: "H1 p=0.461 proves pay is fair, R²=0.300 means 70% error, and management should do more research next quarter.",
-    rightLine: "p=0.461 hides universal 2.38/5 pay pain, R²=0.300 flags 70% external causes—equalize Evening Shifts and audit market pay Monday."
+    wrongLine: "H1 p = 0.461 proves pay is fair, our significant model explains turnover, and management should do more research next quarter.",
+    rightLine: "p = 0.461 hides universal 2.38/5 pay pain, and R² = 0.30 leaves 70% outside (migration and overtime)—pitch Knaflic's Big Idea with Monday Evening Shift and market-pay fixes.",
+    whyItWorks: "R² = 0.30 explains just 30% of quitting (warning you 70% sits outside), and Dr. Ravi bans ending answers with 'do more research' or wasting time on excluded SPSS code."
   },
   {
     id: "mr-29",
@@ -712,19 +633,16 @@ window.REELS_MRS = [
     hook: "Cross the Valley and Expose Thirteen CEOs",
     bigStat: "16 PTS",
     visualChapId: "mrs-12",
-    beats: [
-      "Valley of Death splits theory and CEOs (Lost Before/In)—bridge via Mode 2 co-production.",
-      "Ahn & Ettner fail n=13 CEOs (<30), Western bias, and 1–8 Ordinal cards.",
-      "Budget 35 minutes per question (3-min pencil skeleton) across all 5 exam questions."
-    ],
-    examPunchline: "✍️ Bridge the Valley via Mode 2, run RB's 16-Point Critique, and respect the 35-minute clock.",
-    spokenScript: "Professors seek truth while CEOs seek profit—creating the Valley of Death. Cross it via Mode Two co-production. On Ahn and Ettner, run Doctor Ravi's sixteen-point critique: thirteen CEOs fail thirty, Virgil brings Western bias, and forced cards are Ordinal. Budget thirty-five minutes each.",
-    keyTerms: ["Valley of Death", "Mode 2", "Ordinal", "35 minutes"],
+    explain: "The 'Valley of Death' is the wide canyon separating ivory-tower professors chasing academic equations from busy CEOs needing Monday profit—crossed best via Mode 2 Co-Production, where scholars and managers frame and solve live problems side by side. Auditing Ahn and Ettner's (2014) leadership paper through Dr. Ravi's 16-Point Critique catches three flaws: just 13 US CEOs (way under 30), Western Virgil cultural bias, and forced 1-to-8 ranking cards that lack equal Ordinal steps—while on exam day, you protect 35 minutes strictly per question.",
+    picture: "Instead of professors throwing dense papers across a canyon at CEOs, Mode 2 builds a shared bridge from both banks at once—and your 35-minute timer stops Question 1 from stealing Question 5's marks.",
+    examPunchline: "Bridge the Valley via Mode 2 co-production, critique Ahn & Ettner's 13 CEOs, Western bias, and 1–8 Ordinal cards, and budget 35 minutes per question (3-min pencil outline first).",
+    spokenScript: "Academics chase dense truth while CEOs chase profit, creating the Valley of Death. Cross it via Mode Two co-production, building fixes together. Doctor Ravi's sixteen-point critique exposes Ahn and Ettner's tiny thirteen CEOs, Western bias, and forced ordinal cards. On exam day, guard thirty-five minutes per question.",
+    keyTerms: ["Valley of Death", "Mode 2", "35 minutes"],
     deepSheet: {
       scholar: "De Frutos-Belizón et al. (2019); Tranfield & Starkey (1998) Mode 2; Ahn & Ettner (2014)",
-      caseProof: "Ahn & Ettner coded Virgil's Aeneid (Integrity #1; Jim Burke 1982 Tylenol & Matsushita 400-yr) across 13 US CEOs (Kruskal-Wallis) vs. 137 MBAs (t-tests), while PIM's MSRP builds live Mode 2 bridges.",
-      challengeEdge: "Challenge Kieser & Leiner (2009/2012) silos and Leiden Manifesto (Hicks et al., 2015) publish-or-perish bias by co-producing G*Power (n≥30) 7-point interval Sri Lankan studies (checking SL trust ~3.0 vs. Umana).",
-      radarWarning: "S10 Clock Rule: Five 15/20 answers crush two 19s and three 6s! Pencil Aim → Scholars → SL Example → Challenge → Outputs/Outcomes in the first 3 minutes!"
+      caseProof: "Ahn & Ettner coded Virgil's Aeneid (Integrity #1; Jim Burke 1982 Tylenol & Matsushita 400-yr) across 13 CEOs (Kruskal-Wallis non-parametric ranks) vs. 137 MBAs (t-tests), while PIM's MBA Skills Research Projects (MSRP) build live Mode 2 bridges.",
+      challengeEdge: "Challenge Kieser & Leiner silos and Leiden Manifesto publish-or-perish barriers by co-producing G*Power (n≥30) 7-point Likert Sri Lankan studies checking local trust (~3.0) and Eastern Umana values.",
+      radarWarning: "S10 Clock Rule: Five 15/20 answers crush two 19s and three 6s! Spend the first 3 minutes penciling Aim → Scholars → Local Example → Challenge → Outputs & Outcomes!"
     }
   },
   {
@@ -735,28 +653,25 @@ window.REELS_MRS = [
     accent: "amber",
     hook: "Clear the Final Boss Before Exam Day",
     bigStat: "91+ A+",
-    beats: [
-      "Exclusions locked: NO Ethics, NO Ontology jargon, NO hand SD or SPSS syntax.",
-      "Mode 2 Co-Production solves problems jointly—unlike siloed Mode 1 or Mode 1.5 translation.",
-      "16-Point Critique spots n=13 CEOs, Western Aeneid bias, and unequal 1–8 Ordinal cards."
-    ],
-    examPunchline: "✍️ Run the 16-Point Critique fluently, build Mode 2 bridges, and leave excluded topics outside.",
-    spokenScript: "Final exam check before walking into the hall. Lock your three exclusions: Slide Eight Ethics, Ontology and Epistemology definitions, and hand math or S P S S syntax. Cross the Valley with Mode Two co-production, and critique Ahn and Ettner's thirteen CEOs on sixteen points.",
-    keyTerms: ["Mode 2", "16-Point Critique", "n=13", "Ordinal"],
+    explain: "Before walking into the closed-book hall, lock in three final exam wins: leave confirmed exclusions at the door (Slide 8 Ethics, Ontology/Epistemology definitions, manual variance math, and SPSS syntax), cross the Valley of Death through shared Mode 2 co-production, and nail Ahn and Ettner's flaws—tiny sample of 13 CEOs, Western Aeneid bias, and forced 1–8 Ordinal cards analyzed asymmetrically.",
+    picture: "Like checking your passport, ticket, and gate before takeoff—leave banned baggage (Ethics, Ontology, hand SD math) outside the hall.",
+    examPunchline: "Run Dr. Ravi's 16-Point Critique fluently, recommend Mode 2 co-production, and stick strictly to tested material across all five 35-minute questions.",
+    spokenScript: "Final check before the exam hall. Leave three excluded items at the door: Slide Eight Ethics, ontology definitions, and manual math or S P S S code. Bridge the Valley of Death with Mode Two co-production, and critique Ahn and Ettner's thirteen CEOs, Western bias, and ordinal cards.",
+    keyTerms: ["Mode 2", "13 CEOs", "Ordinal"],
     deepSheet: {
       scholar: "De Frutos-Belizón et al. (2019); Van Aken (2004); DeNisi et al. (2014); Dr. RB S10 Blueprint",
-      caseProof: "Upgrading Ahn & Ettner via G*Power Sri Lankan CEO/MBA cohorts on 7-point interval Likert scales avoids unequal Kruskal-Wallis vs. t-test asymmetry and yields Monday 360 scorecards.",
-      challengeEdge: "Acknowledge regulatory limits on CEOs (DeNisi et al., 2014) alongside airport fad risks (Van Aken, 2004) so Mode 2 interventions remain realistic.",
-      radarWarning: "Final 5-Q Blueprint: (1) SD 20-Mk Conceptualisation; (2) RB Q4 '5 of 36 HOW'; (3) DIP/7-Pt Chart/RFP; (4) Lit Review/4 Gaps; (5) SPSS COO + 16-Pt Critique!"
+      caseProof: "Upgrading Ahn & Ettner via G*Power Sri Lankan CEO and MBA samples using 7-point interval Likert scales avoids uneven Kruskal-Wallis vs. t-test power and builds Monday 360 scorecards.",
+      challengeEdge: "Keep Mode 2 recommendations realistic by noting CEO regulatory constraints (DeNisi et al., 2014) and avoiding flashy airport fads (Van Aken, 2004).",
+      radarWarning: "5-Question Blueprint: (1) SD 20-Mk Conceptualisation; (2) RB Q4 '5 of 36 HOW'; (3) DIP/7-Pt Chart/RFP; (4) Lit Review/4 Gaps; (5) SPSS Reading + 16-Pt Critique!"
     },
-    question: "Using Dr. RB's 16-Point Critique on Ahn & Ettner (2014) plus Session 10 Valley theory, which diagnosis earns 91+ A+?",
+    question: "Using Dr. Ravi's 16-Point Critique on Ahn & Ettner (2014) and Valley of Death theory, which exam answer earns 91+ A+?",
     options: [
-      "Praise the study uncritically and include a long Slide 8 Ethics and Ontology appendix",
-      "Expose n=13 CEOs (<30 Gaussian), Western Aeneid bias, and forced 1–8 Ordinal cards—upgrading via Mode 2 co-production and 7-point interval Likert scales",
-      "Calculate manual variance (n−1) of the 137 MBAs and write SPSS syntax for Kruskal-Wallis",
-      "Recommend Kieser & Leiner's non-collaborative silos so Sri Lankan CEOs ignore academic rigor"
+      "Praise the study uncritically and attach a long Slide 8 Ethics and Ontology appendix",
+      "Expose tiny n=13 CEOs (under 30), Western Aeneid bias, and unequal 1–8 Ordinal cards—upgrading via shared Mode 2 co-production and 7-point Likert scales",
+      "Compute manual variance (n−1) for all 137 MBAs by hand and write SPSS Kruskal-Wallis syntax",
+      "Agree with Kieser & Leiner that professors and Sri Lankan CEOs should stay permanently separate"
     ],
     correctIdx: 1,
-    explanation: "RB's 16-Point Critique targets tiny n=13 CEOs (<30/G*Power), Western Aeneid bias (missing SL trust/Umana), and forced 1–8 Ordinal cards, bridged via Mode 2 co-production—while Ethics, Ontology, hand variance, and SPSS syntax are excluded."
+    explanation: "Exposing n=13 CEOs (<30/G*Power), Western Aeneid bias (missing SL trust/Umana), and forced 1–8 Ordinal cards upgraded via Mode 2 co-production hits 91+ A+, while Ethics, Ontology, hand variance, and SPSS syntax are confirmed excluded."
   }
 ];
